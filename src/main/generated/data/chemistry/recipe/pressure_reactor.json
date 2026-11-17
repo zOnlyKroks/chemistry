@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "P": "chemistry:plate_iron",
+    "R": "chemistry:chemical_reactor",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "PRP",
+    "PDP"
+  ],
+  "result": {
+    "id": "chemistry:pressure_reactor"
+  }
+}

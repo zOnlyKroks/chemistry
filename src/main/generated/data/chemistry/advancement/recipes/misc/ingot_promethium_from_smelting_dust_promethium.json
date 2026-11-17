@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_promethium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_promethium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:ingot_promethium_from_smelting_dust_promethium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_promethium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:ingot_promethium_from_smelting_dust_promethium"
+    ]
+  }
+}

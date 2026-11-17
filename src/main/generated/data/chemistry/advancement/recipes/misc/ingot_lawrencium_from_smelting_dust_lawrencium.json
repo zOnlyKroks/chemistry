@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_lawrencium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_lawrencium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:ingot_lawrencium_from_smelting_dust_lawrencium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_lawrencium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:ingot_lawrencium_from_smelting_dust_lawrencium"
+    ]
+  }
+}

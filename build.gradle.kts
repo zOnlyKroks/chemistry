@@ -4,6 +4,15 @@ plugins {
 }
 
 repositories {
+	maven {
+		name = "BlameJared"
+		url = uri("https://maven.blamejared.com/")
+		content {
+			includeGroup("mezz.jei")
+			includeGroup("net.mezzdev.config")
+		}
+	}
+
 	// Add repositories to retrieve artifacts from in here.
 	// You should only use this when depending on other mods because
 	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
@@ -36,6 +45,14 @@ dependencies {
 
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation("net.fabricmc.fabric-api:fabric-api:${providers.gradleProperty("fabric_api_version").get()}")
+
+	implementation("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
+	include("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
+
+	// JEI is optional at runtime: the plugin only compiles against its API and is loaded by JEI itself.
+	add("clientCompileOnly", "mezz.jei:jei-26.3-common-api:${providers.gradleProperty("jei_version").get()}")
+	add("clientCompileOnly", "mezz.jei:jei-26.3-fabric-api:${providers.gradleProperty("jei_version").get()}")
+	runtimeOnly("mezz.jei:jei-26.3-fabric:${providers.gradleProperty("jei_version").get()}")
 }
 
 tasks.processResources {

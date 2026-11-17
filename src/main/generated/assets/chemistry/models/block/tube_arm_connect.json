@@ -1,0 +1,6 @@
+{
+  "parent": "chemistry:block/template_tube_arm",
+  "textures": {
+    "texture": "chemistry:block/tube"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:dust_ammonium_nitrate",
+    "chemistry:dust_ammonium_nitrate",
+    "chemistry:dust_ammonium_nitrate",
+    "chemistry:dust_ammonium_nitrate",
+    "chemistry:dust_ammonium_nitrate",
+    "chemistry:dust_carbon"
+  ],
+  "result": {
+    "id": "minecraft:tnt"
+  }
+}

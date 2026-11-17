@@ -1,0 +1,6 @@
+{
+  "parent": "chemistry:block/template_tube_straight",
+  "textures": {
+    "texture": "chemistry:block/pressure_tube"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "chemistry:plate_copper",
+    "I": "chemistry:ingot_iron"
+  },
+  "pattern": [
+    "C C",
+    "CIC",
+    "C C"
+  ],
+  "result": {
+    "id": "chemistry:heat_shunt"
+  }
+}

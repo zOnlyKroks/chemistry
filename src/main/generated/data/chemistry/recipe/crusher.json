@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": "minecraft:furnace",
+    "I": "chemistry:ingot_iron",
+    "P": "chemistry:plate_iron",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "IFI",
+    "PIP"
+  ],
+  "result": {
+    "id": "chemistry:crusher"
+  }
+}

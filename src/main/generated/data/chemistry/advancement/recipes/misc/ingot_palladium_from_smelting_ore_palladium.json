@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ore_palladium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:ore_palladium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:ingot_palladium_from_smelting_ore_palladium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ore_palladium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:ingot_palladium_from_smelting_ore_palladium"
+    ]
+  }
+}

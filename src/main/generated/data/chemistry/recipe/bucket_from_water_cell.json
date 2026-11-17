@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:cell_water"
+  ],
+  "result": {
+    "id": "minecraft:water_bucket"
+  }
+}

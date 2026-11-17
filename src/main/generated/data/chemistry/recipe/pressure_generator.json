@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "chemistry:plate_copper",
+    "I": "chemistry:ingot_iron",
+    "P": "chemistry:plate_iron",
+    "R": "minecraft:redstone_block",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "CRC",
+    "PIP"
+  ],
+  "result": {
+    "id": "chemistry:pressure_generator"
+  }
+}

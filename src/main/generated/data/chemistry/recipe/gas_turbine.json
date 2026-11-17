@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:blast_furnace",
+    "C": "chemistry:plate_copper",
+    "I": "chemistry:ingot_iron",
+    "P": "chemistry:plate_iron",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "CBC",
+    "PIP"
+  ],
+  "result": {
+    "id": "chemistry:gas_turbine"
+  }
+}

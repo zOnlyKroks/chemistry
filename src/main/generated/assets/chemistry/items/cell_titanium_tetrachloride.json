@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/cell_titanium_tetrachloride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1513240
+      }
+    ]
+  }
+}

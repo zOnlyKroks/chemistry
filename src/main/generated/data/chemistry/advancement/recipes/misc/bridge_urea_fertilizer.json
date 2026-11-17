@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_urea_fertilizer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_urea_fertilizer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_urea"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_urea_fertilizer"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_urea_fertilizer"
+    ]
+  }
+}

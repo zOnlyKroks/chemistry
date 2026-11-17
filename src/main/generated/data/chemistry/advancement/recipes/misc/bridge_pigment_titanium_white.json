@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pigment_titanium_white": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_titanium_dioxide"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_pigment_titanium_white"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pigment_titanium_white"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_pigment_titanium_white"
+    ]
+  }
+}

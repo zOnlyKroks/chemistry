@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:ingot_copper",
+    "chemistry:ingot_copper",
+    "chemistry:ingot_copper",
+    "chemistry:ingot_copper",
+    "chemistry:ingot_copper",
+    "chemistry:ingot_copper",
+    "chemistry:ingot_copper",
+    "chemistry:ingot_tin"
+  ],
+  "result": {
+    "count": 8,
+    "id": "chemistry:ingot_bronze"
+  }
+}

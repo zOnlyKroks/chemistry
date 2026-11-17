@@ -1,0 +1,7 @@
+bb{
+  "variants": {
+    "": {
+      "model": "minecraft:block/water"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_alloy_bronze": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:ingot_copper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_alloy_bronze"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_alloy_bronze"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_alloy_bronze"
+    ]
+  }
+}

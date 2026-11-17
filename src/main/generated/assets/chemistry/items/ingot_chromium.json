@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/ingot_chromium",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3878692
+      }
+    ]
+  }
+}

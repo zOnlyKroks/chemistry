@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/cell_bromine",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -6669538
+      }
+    ]
+  }
+}

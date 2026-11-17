@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "P": "chemistry:plate_iron"
+  },
+  "pattern": [
+    "PBP",
+    "B B",
+    "PPP"
+  ],
+  "result": {
+    "id": "chemistry:gas_vent"
+  }
+}

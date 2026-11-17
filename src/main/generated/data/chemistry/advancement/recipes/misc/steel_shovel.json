@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_steel_shovel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:ingot_steel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:steel_shovel"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_steel_shovel"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:steel_shovel"
+    ]
+  }
+}

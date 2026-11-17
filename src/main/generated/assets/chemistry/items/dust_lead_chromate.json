@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_lead_chromate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -999392
+      }
+    ]
+  }
+}

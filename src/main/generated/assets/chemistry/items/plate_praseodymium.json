@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/plate_praseodymium",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4675190
+      }
+    ]
+  }
+}

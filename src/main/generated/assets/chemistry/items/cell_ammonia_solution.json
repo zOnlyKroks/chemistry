@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/cell_ammonia_solution",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3612432
+      }
+    ]
+  }
+}

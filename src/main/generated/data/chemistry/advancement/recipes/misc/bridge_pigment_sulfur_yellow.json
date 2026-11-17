@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pigment_sulfur_yellow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_sulfur"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_pigment_sulfur_yellow"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pigment_sulfur_yellow"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_pigment_sulfur_yellow"
+    ]
+  }
+}

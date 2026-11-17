@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_plate_minecart": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:plate_iron"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:plate_minecart"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_plate_minecart"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:plate_minecart"
+    ]
+  }
+}

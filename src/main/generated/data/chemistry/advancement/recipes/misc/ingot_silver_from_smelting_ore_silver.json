@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ore_silver": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:ore_silver"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:ingot_silver_from_smelting_ore_silver"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ore_silver"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:ingot_silver_from_smelting_ore_silver"
+    ]
+  }
+}

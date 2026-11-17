@@ -1,0 +1,1703 @@
+[
+ {
+  "id": "water_synthesis",
+  "inputs": {
+   "hydrogen": 2,
+   "oxygen": 1
+  },
+  "outputs": {
+   "water": 1
+  },
+  "temperature": 800,
+  "type": "thermal"
+ },
+ {
+  "id": "water_electrolysis",
+  "inputs": {
+   "water": 1
+  },
+  "outputs": {
+   "hydrogen": 2,
+   "oxygen": 1
+  },
+  "temperature": 298,
+  "type": "electrolysis"
+ },
+ {
+  "id": "brine_electrolysis",
+  "inputs": {
+   "sodium_chloride": 2,
+   "water": 2
+  },
+  "outputs": {
+   "sodium_hydroxide": 2,
+   "chlorine": 2,
+   "hydrogen": 2
+  },
+  "temperature": 298,
+  "type": "electrolysis"
+ },
+ {
+  "id": "haber_process",
+  "inputs": {
+   "hydrogen": 3,
+   "nitrogen": 1
+  },
+  "outputs": {
+   "ammonia": 1
+  },
+  "temperature": 650,
+  "catalyst": "iron",
+  "type": "thermal",
+  "max_temperature": 800,
+  "min_pressure": 150
+ },
+ {
+  "id": "methane_combustion",
+  "inputs": {
+   "methane": 1,
+   "oxygen": 4
+  },
+  "outputs": {
+   "carbon_dioxide": 1,
+   "water": 2
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "propane_combustion",
+  "inputs": {
+   "propane": 1,
+   "oxygen": 10
+  },
+  "outputs": {
+   "carbon_dioxide": 3,
+   "water": 4
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "sulfur_combustion",
+  "inputs": {
+   "sulfur": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "sulfur_dioxide": 1
+  },
+  "temperature": 500,
+  "type": "thermal"
+ },
+ {
+  "id": "sulfur_dioxide_oxidation",
+  "inputs": {
+   "sulfur_dioxide": 1,
+   "oxygen": 1
+  },
+  "outputs": {
+   "sulfur_trioxide": 1
+  },
+  "temperature": 650,
+  "catalyst": "platinum",
+  "type": "thermal",
+  "max_temperature": 750
+ },
+ {
+  "id": "sulfuric_acid_formation",
+  "inputs": {
+   "sulfur_trioxide": 1,
+   "water": 1
+  },
+  "outputs": {
+   "sulfuric_acid": 1
+  },
+  "temperature": 350,
+  "type": "thermal"
+ },
+ {
+  "id": "hydrogen_chloride_synthesis",
+  "inputs": {
+   "hydrogen": 1,
+   "chlorine": 1
+  },
+  "outputs": {
+   "hydrogen_chloride": 1
+  },
+  "temperature": 500,
+  "type": "thermal"
+ },
+ {
+  "id": "hydrogen_fluoride_synthesis",
+  "inputs": {
+   "hydrogen": 1,
+   "fluorine": 1
+  },
+  "outputs": {
+   "hydrogen_fluoride": 1
+  },
+  "temperature": 300,
+  "type": "thermal"
+ },
+ {
+  "id": "hydrogen_sulfide_synthesis",
+  "inputs": {
+   "hydrogen": 2,
+   "sulfur": 1
+  },
+  "outputs": {
+   "hydrogen_sulfide": 1
+  },
+  "temperature": 600,
+  "type": "thermal"
+ },
+ {
+  "id": "salt_synthesis",
+  "inputs": {
+   "sodium": 1,
+   "chlorine": 1
+  },
+  "outputs": {
+   "sodium_chloride": 1
+  },
+  "temperature": 300,
+  "type": "thermal"
+ },
+ {
+  "id": "neutralisation_naoh_hcl",
+  "inputs": {
+   "sodium_hydroxide": 1,
+   "hydrogen_chloride": 1
+  },
+  "outputs": {
+   "sodium_chloride": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "neutralisation_koh_hcl",
+  "inputs": {
+   "potassium_hydroxide": 1,
+   "hydrogen_chloride": 1
+  },
+  "outputs": {
+   "potassium_chloride": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "sodium_nitrate_formation",
+  "inputs": {
+   "sodium_hydroxide": 1,
+   "nitric_acid": 1
+  },
+  "outputs": {
+   "sodium_nitrate": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "soda_ash_acid",
+  "inputs": {
+   "sodium_carbonate": 1,
+   "hydrogen_chloride": 2
+  },
+  "outputs": {
+   "sodium_chloride": 2,
+   "water": 1,
+   "carbon_dioxide": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "sodium_bicarbonate_formation",
+  "inputs": {
+   "sodium_hydroxide": 1,
+   "carbon_dioxide": 1
+  },
+  "outputs": {
+   "sodium_bicarbonate": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "calcination",
+  "inputs": {
+   "calcium_carbonate": 1
+  },
+  "outputs": {
+   "calcium_oxide": 1,
+   "carbon_dioxide": 1
+  },
+  "temperature": 1100,
+  "type": "thermal",
+  "max_temperature": 1250
+ },
+ {
+  "id": "lime_slaking",
+  "inputs": {
+   "calcium_oxide": 1,
+   "water": 1
+  },
+  "outputs": {
+   "calcium_hydroxide": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "magnesium_combustion",
+  "inputs": {
+   "magnesium": 1,
+   "oxygen": 1
+  },
+  "outputs": {
+   "magnesium_oxide": 1
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "incomplete_carbon_combustion",
+  "inputs": {
+   "carbon": 1,
+   "oxygen": 1
+  },
+  "outputs": {
+   "carbon_monoxide": 1
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "complete_carbon_combustion",
+  "inputs": {
+   "carbon": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "carbon_dioxide": 1
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "hematite_reduction",
+  "inputs": {
+   "iron_iii_oxide": 1,
+   "carbon_monoxide": 3
+  },
+  "outputs": {
+   "iron": 2,
+   "carbon_dioxide": 3
+  },
+  "temperature": 900,
+  "type": "thermal",
+  "max_temperature": 1600
+ },
+ {
+  "id": "thermite",
+  "inputs": {
+   "iron_iii_oxide": 1,
+   "aluminium": 2
+  },
+  "outputs": {
+   "aluminium_oxide": 1,
+   "iron": 2
+  },
+  "temperature": 2500,
+  "type": "thermal"
+ },
+ {
+  "id": "copper_oxide_reduction",
+  "inputs": {
+   "copper_oxide": 1,
+   "hydrogen": 2
+  },
+  "outputs": {
+   "copper": 1,
+   "water": 1
+  },
+  "temperature": 500,
+  "type": "thermal"
+ },
+ {
+  "id": "zinc_oxide_reduction",
+  "inputs": {
+   "zinc_oxide": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "zinc": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1200,
+  "type": "thermal",
+  "max_temperature": 1400
+ },
+ {
+  "id": "copper_sulfate_formation",
+  "inputs": {
+   "copper_oxide": 1,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "copper_sulfate": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "type": "thermal",
+  "max_temperature": 380
+ },
+ {
+  "id": "pyrite_roasting",
+  "inputs": {
+   "iron_disulfide": 2,
+   "oxygen": 11
+  },
+  "outputs": {
+   "iron_iii_oxide": 1,
+   "sulfur_dioxide": 4
+  },
+  "temperature": 1000,
+  "type": "thermal",
+  "max_temperature": 1250
+ },
+ {
+  "id": "ostwald_ammonia_oxidation",
+  "inputs": {
+   "ammonia": 2,
+   "oxygen": 5
+  },
+  "outputs": {
+   "nitric_oxide": 2,
+   "water": 3
+  },
+  "temperature": 1050,
+  "catalyst": "platinum",
+  "type": "thermal",
+  "max_temperature": 1250
+ },
+ {
+  "id": "nitric_oxide_oxidation",
+  "inputs": {
+   "nitric_oxide": 1,
+   "oxygen": 1
+  },
+  "outputs": {
+   "nitrogen_dioxide": 1
+  },
+  "temperature": 300,
+  "type": "thermal"
+ },
+ {
+  "id": "nitric_acid_formation",
+  "inputs": {
+   "nitrogen_dioxide": 3,
+   "water": 1
+  },
+  "outputs": {
+   "nitric_acid": 2,
+   "nitric_oxide": 1
+  },
+  "temperature": 300,
+  "type": "thermal"
+ },
+ {
+  "id": "ammonium_nitrate_formation",
+  "inputs": {
+   "ammonia": 1,
+   "nitric_acid": 1
+  },
+  "outputs": {
+   "ammonium_nitrate": 1
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "ammonium_nitrate_decomposition",
+  "inputs": {
+   "ammonium_nitrate": 1
+  },
+  "outputs": {
+   "nitrous_oxide": 1,
+   "water": 2
+  },
+  "temperature": 500,
+  "type": "thermal",
+  "max_temperature": 600
+ },
+ {
+  "id": "hydrogen_peroxide_synthesis",
+  "inputs": {
+   "hydrogen": 2,
+   "oxygen": 2
+  },
+  "outputs": {
+   "hydrogen_peroxide": 1
+  },
+  "temperature": 300,
+  "type": "thermal",
+  "max_temperature": 330,
+  "catalyst": "palladium"
+ },
+ {
+  "id": "ethene_hydration",
+  "inputs": {
+   "ethylene": 1,
+   "water": 1
+  },
+  "outputs": {
+   "ethanol": 1
+  },
+  "temperature": 570,
+  "type": "thermal",
+  "max_temperature": 600,
+  "catalyst": "phosphoric_acid",
+  "min_pressure": 60
+ },
+ {
+  "id": "glucose_fermentation",
+  "inputs": {
+   "glucose": 1
+  },
+  "outputs": {
+   "ethanol": 2,
+   "carbon_dioxide": 2
+  },
+  "temperature": 300,
+  "type": "thermal",
+  "max_temperature": 315
+ },
+ {
+  "id": "chalcopyrite_roasting",
+  "inputs": {
+   "chalcopyrite": 2,
+   "oxygen": 13
+  },
+  "outputs": {
+   "copper_oxide": 2,
+   "iron_iii_oxide": 1,
+   "sulfur_dioxide": 4
+  },
+  "temperature": 900,
+  "max_temperature": 1200,
+  "type": "thermal"
+ },
+ {
+  "id": "galena_roasting",
+  "inputs": {
+   "galena": 1,
+   "oxygen": 3
+  },
+  "outputs": {
+   "lead_oxide": 1,
+   "sulfur_dioxide": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1200,
+  "type": "thermal"
+ },
+ {
+  "id": "lead_smelting",
+  "inputs": {
+   "lead_oxide": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "lead": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "sphalerite_roasting",
+  "inputs": {
+   "sphalerite": 1,
+   "oxygen": 3
+  },
+  "outputs": {
+   "zinc_oxide": 1,
+   "sulfur_dioxide": 1
+  },
+  "temperature": 1100,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "cassiterite_smelting",
+  "inputs": {
+   "cassiterite": 1,
+   "carbon": 2
+  },
+  "outputs": {
+   "tin": 1,
+   "carbon_monoxide": 2
+  },
+  "temperature": 1300,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "magnetite_reduction",
+  "inputs": {
+   "magnetite": 1,
+   "carbon_monoxide": 4
+  },
+  "outputs": {
+   "iron": 3,
+   "carbon_dioxide": 4
+  },
+  "temperature": 900,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "cinnabar_roasting",
+  "inputs": {
+   "cinnabar": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "mercury": 1,
+   "sulfur_dioxide": 1
+  },
+  "temperature": 800,
+  "max_temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "pyrolusite_reduction",
+  "inputs": {
+   "manganese_dioxide": 1,
+   "carbon": 2
+  },
+  "outputs": {
+   "manganese": 1,
+   "carbon_monoxide": 2
+  },
+  "temperature": 1500,
+  "max_temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "molybdenite_roasting",
+  "inputs": {
+   "molybdenite": 1,
+   "oxygen": 7
+  },
+  "outputs": {
+   "molybdenum_trioxide": 1,
+   "sulfur_dioxide": 2
+  },
+  "temperature": 800,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "molybdenum_reduction",
+  "inputs": {
+   "molybdenum_trioxide": 1,
+   "hydrogen": 6
+  },
+  "outputs": {
+   "molybdenum": 1,
+   "water": 3
+  },
+  "temperature": 1000,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "ilmenite_smelting",
+  "inputs": {
+   "ilmenite": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "iron": 1,
+   "titanium_dioxide": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1600,
+  "max_temperature": 1900,
+  "type": "thermal"
+ },
+ {
+  "id": "titanium_chlorination",
+  "inputs": {
+   "titanium_dioxide": 1,
+   "carbon": 2,
+   "chlorine": 4
+  },
+  "outputs": {
+   "titanium_tetrachloride": 1,
+   "carbon_monoxide": 2
+  },
+  "temperature": 1100,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "kroll_process",
+  "inputs": {
+   "titanium_tetrachloride": 1,
+   "magnesium": 2
+  },
+  "outputs": {
+   "titanium": 1,
+   "magnesium_chloride": 2
+  },
+  "temperature": 1100,
+  "max_temperature": 1300,
+  "type": "thermal",
+  "catalyst": "argon"
+ },
+ {
+  "id": "fluorite_digestion",
+  "inputs": {
+   "fluorite": 1,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "calcium_sulfate": 1,
+   "hydrogen_fluoride": 2
+  },
+  "temperature": 450,
+  "max_temperature": 550,
+  "type": "thermal"
+ },
+ {
+  "id": "apatite_digestion",
+  "inputs": {
+   "apatite": 1,
+   "sulfuric_acid": 5
+  },
+  "outputs": {
+   "phosphoric_acid": 3,
+   "calcium_sulfate": 5,
+   "hydrogen_fluoride": 1
+  },
+  "temperature": 350,
+  "max_temperature": 450,
+  "type": "thermal"
+ },
+ {
+  "id": "magnesite_calcination",
+  "inputs": {
+   "magnesite": 1
+  },
+  "outputs": {
+   "magnesium_oxide": 1,
+   "carbon_dioxide": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1100,
+  "type": "thermal"
+ },
+ {
+  "id": "salt_cake_first_stage",
+  "inputs": {
+   "sodium_chloride": 1,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "sodium_bisulfate": 1,
+   "hydrogen_chloride": 1
+  },
+  "temperature": 400,
+  "max_temperature": 600,
+  "type": "thermal"
+ },
+ {
+  "id": "salt_cake_second_stage",
+  "inputs": {
+   "sodium_bisulfate": 1,
+   "sodium_chloride": 1
+  },
+  "outputs": {
+   "sodium_sulfate": 1,
+   "hydrogen_chloride": 1
+  },
+  "temperature": 700,
+  "max_temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "deacon_process",
+  "inputs": {
+   "hydrogen_chloride": 2,
+   "oxygen": 1
+  },
+  "outputs": {
+   "chlorine": 2,
+   "water": 1
+  },
+  "temperature": 650,
+  "max_temperature": 750,
+  "type": "thermal",
+  "catalyst": "copper_chloride"
+ },
+ {
+  "id": "water_gas",
+  "inputs": {
+   "carbon": 1,
+   "water": 1
+  },
+  "outputs": {
+   "carbon_monoxide": 1,
+   "hydrogen": 2
+  },
+  "temperature": 1000,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "water_gas_shift",
+  "inputs": {
+   "carbon_monoxide": 1,
+   "water": 1
+  },
+  "outputs": {
+   "carbon_dioxide": 1,
+   "hydrogen": 2
+  },
+  "temperature": 500,
+  "max_temperature": 700,
+  "type": "thermal",
+  "catalyst": "magnetite"
+ },
+ {
+  "id": "steam_reforming",
+  "inputs": {
+   "methane": 1,
+   "water": 1
+  },
+  "outputs": {
+   "carbon_monoxide": 1,
+   "hydrogen": 6
+  },
+  "temperature": 1100,
+  "max_temperature": 1300,
+  "type": "thermal",
+  "catalyst": "nickel"
+ },
+ {
+  "id": "boudouard_reaction",
+  "inputs": {
+   "carbon_dioxide": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "carbon_monoxide": 2
+  },
+  "temperature": 1000,
+  "max_temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "iron_pickling",
+  "inputs": {
+   "iron": 1,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "iron_ii_sulfate": 1,
+   "hydrogen": 2
+  },
+  "temperature": 298,
+  "max_temperature": 360,
+  "type": "thermal"
+ },
+ {
+  "id": "zinc_hydrochloric_acid",
+  "inputs": {
+   "zinc": 1,
+   "hydrogen_chloride": 2
+  },
+  "outputs": {
+   "zinc_chloride": 1,
+   "hydrogen": 2
+  },
+  "temperature": 298,
+  "max_temperature": 360,
+  "type": "thermal"
+ },
+ {
+  "id": "copper_cementation",
+  "inputs": {
+   "copper_sulfate": 1,
+   "iron": 1
+  },
+  "outputs": {
+   "copper": 1,
+   "iron_ii_sulfate": 1
+  },
+  "temperature": 298,
+  "max_temperature": 360,
+  "type": "thermal"
+ },
+ {
+  "id": "hematite_leaching",
+  "inputs": {
+   "iron_iii_oxide": 1,
+   "sulfuric_acid": 3
+  },
+  "outputs": {
+   "iron_iii_sulfate": 1,
+   "water": 3
+  },
+  "temperature": 400,
+  "max_temperature": 520,
+  "type": "thermal"
+ },
+ {
+  "id": "copper_oxide_smelting",
+  "inputs": {
+   "copper_oxide": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "copper": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1100,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "peroxide_decomposition",
+  "inputs": {
+   "hydrogen_peroxide": 2
+  },
+  "outputs": {
+   "water": 2,
+   "oxygen": 2
+  },
+  "temperature": 300,
+  "max_temperature": 400,
+  "type": "thermal",
+  "catalyst": "manganese_dioxide"
+ },
+ {
+  "id": "chlorate_decomposition",
+  "inputs": {
+   "potassium_chlorate": 2
+  },
+  "outputs": {
+   "potassium_chloride": 2,
+   "oxygen": 6
+  },
+  "temperature": 650,
+  "max_temperature": 800,
+  "type": "thermal",
+  "catalyst": "manganese_dioxide"
+ },
+ {
+  "id": "sucrose_hydrolysis",
+  "inputs": {
+   "sucrose": 1,
+   "water": 1
+  },
+  "outputs": {
+   "glucose": 2
+  },
+  "temperature": 300,
+  "max_temperature": 340,
+  "type": "thermal"
+ },
+ {
+  "id": "sodium_bicarbonate_calcination",
+  "inputs": {
+   "sodium_bicarbonate": 2
+  },
+  "outputs": {
+   "sodium_carbonate": 1,
+   "water": 1,
+   "carbon_dioxide": 1
+  },
+  "temperature": 400,
+  "max_temperature": 600,
+  "type": "thermal"
+ },
+ {
+  "id": "solvay_carbonation",
+  "inputs": {
+   "sodium_chloride": 1,
+   "ammonia": 1,
+   "carbon_dioxide": 1,
+   "water": 1
+  },
+  "outputs": {
+   "sodium_bicarbonate": 1,
+   "ammonium_chloride": 1
+  },
+  "temperature": 290,
+  "max_temperature": 315,
+  "type": "thermal"
+ },
+ {
+  "id": "solvay_ammonia_recovery",
+  "inputs": {
+   "ammonium_chloride": 2,
+   "calcium_oxide": 1
+  },
+  "outputs": {
+   "ammonia": 2,
+   "calcium_chloride": 1,
+   "water": 1
+  },
+  "temperature": 350,
+  "max_temperature": 450,
+  "type": "thermal"
+ },
+ {
+  "id": "ammonium_sulfate_formation",
+  "inputs": {
+   "ammonia": 2,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "ammonium_sulfate": 1
+  },
+  "temperature": 298,
+  "max_temperature": 360,
+  "type": "thermal"
+ },
+ {
+  "id": "urea_synthesis",
+  "inputs": {
+   "ammonia": 2,
+   "carbon_dioxide": 1
+  },
+  "outputs": {
+   "urea": 1,
+   "water": 1
+  },
+  "temperature": 420,
+  "max_temperature": 460,
+  "type": "thermal",
+  "min_pressure": 140
+ },
+ {
+  "id": "claus_process",
+  "inputs": {
+   "hydrogen_sulfide": 2,
+   "sulfur_dioxide": 1
+  },
+  "outputs": {
+   "sulfur": 3,
+   "water": 2
+  },
+  "temperature": 500,
+  "max_temperature": 600,
+  "type": "thermal",
+  "catalyst": "aluminium_oxide"
+ },
+ {
+  "id": "ethanol_dehydration",
+  "inputs": {
+   "ethanol": 1
+  },
+  "outputs": {
+   "ethylene": 1,
+   "water": 1
+  },
+  "temperature": 600,
+  "max_temperature": 700,
+  "type": "thermal",
+  "catalyst": "aluminium_oxide"
+ },
+ {
+  "id": "sabatier_reaction",
+  "inputs": {
+   "carbon_dioxide": 1,
+   "hydrogen": 8
+  },
+  "outputs": {
+   "methane": 1,
+   "water": 2
+  },
+  "temperature": 550,
+  "max_temperature": 700,
+  "type": "thermal",
+  "catalyst": "nickel"
+ },
+ {
+  "id": "methanol_synthesis",
+  "inputs": {
+   "carbon_monoxide": 1,
+   "hydrogen": 4
+  },
+  "outputs": {
+   "methanol": 1
+  },
+  "temperature": 470,
+  "max_temperature": 550,
+  "type": "thermal",
+  "catalyst": "copper",
+  "min_pressure": 50
+ },
+ {
+  "id": "bayer_digestion",
+  "inputs": {
+   "aluminium_oxide": 1,
+   "sodium_hydroxide": 2
+  },
+  "outputs": {
+   "sodium_aluminate": 2,
+   "water": 1
+  },
+  "temperature": 420,
+  "max_temperature": 510,
+  "type": "thermal"
+ },
+ {
+  "id": "bayer_precipitation",
+  "inputs": {
+   "sodium_aluminate": 1,
+   "water": 2
+  },
+  "outputs": {
+   "aluminium_hydroxide": 1,
+   "sodium_hydroxide": 1
+  },
+  "temperature": 320,
+  "max_temperature": 350,
+  "type": "thermal"
+ },
+ {
+  "id": "alumina_calcination",
+  "inputs": {
+   "aluminium_hydroxide": 2
+  },
+  "outputs": {
+   "aluminium_oxide": 1,
+   "water": 3
+  },
+  "temperature": 1300,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "silicon_smelting",
+  "inputs": {
+   "silicon_dioxide": 1,
+   "carbon": 2
+  },
+  "outputs": {
+   "silicon": 1,
+   "carbon_monoxide": 2
+  },
+  "temperature": 2000,
+  "max_temperature": 2300,
+  "type": "thermal"
+ },
+ {
+  "id": "trichlorosilane_formation",
+  "inputs": {
+   "silicon": 1,
+   "hydrogen_chloride": 3
+  },
+  "outputs": {
+   "trichlorosilane": 1,
+   "hydrogen": 2
+  },
+  "temperature": 520,
+  "max_temperature": 620,
+  "type": "thermal",
+  "catalyst": "copper"
+ },
+ {
+  "id": "siemens_deposition",
+  "inputs": {
+   "trichlorosilane": 1,
+   "hydrogen": 2
+  },
+  "outputs": {
+   "silicon": 1,
+   "hydrogen_chloride": 3
+  },
+  "temperature": 1300,
+  "max_temperature": 1450,
+  "type": "thermal"
+ },
+ {
+  "id": "sodium_silicate_fusion",
+  "inputs": {
+   "silicon_dioxide": 1,
+   "sodium_carbonate": 1
+  },
+  "outputs": {
+   "sodium_silicate": 1,
+   "carbon_dioxide": 1
+  },
+  "temperature": 1100,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "bleach_formation",
+  "inputs": {
+   "chlorine": 2,
+   "sodium_hydroxide": 2
+  },
+  "outputs": {
+   "sodium_chloride": 1,
+   "sodium_hypochlorite": 1,
+   "water": 1
+  },
+  "temperature": 273,
+  "max_temperature": 303,
+  "type": "thermal"
+ },
+ {
+  "id": "potassium_nitrate_metathesis",
+  "inputs": {
+   "potassium_chloride": 1,
+   "sodium_nitrate": 1
+  },
+  "outputs": {
+   "potassium_nitrate": 1,
+   "sodium_chloride": 1
+  },
+  "temperature": 350,
+  "max_temperature": 375,
+  "type": "thermal"
+ },
+ {
+  "id": "pidgeon_process",
+  "inputs": {
+   "magnesium_oxide": 2,
+   "silicon": 1
+  },
+  "outputs": {
+   "magnesium": 2,
+   "silicon_dioxide": 1
+  },
+  "temperature": 1400,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "chromite_soda_roast",
+  "inputs": {
+   "chromite": 4,
+   "sodium_carbonate": 8,
+   "oxygen": 14
+  },
+  "outputs": {
+   "sodium_chromate": 8,
+   "iron_iii_oxide": 2,
+   "carbon_dioxide": 8
+  },
+  "temperature": 1300,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "chromate_acidification",
+  "inputs": {
+   "sodium_chromate": 2,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "sodium_dichromate": 1,
+   "sodium_sulfate": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 350,
+  "type": "thermal"
+ },
+ {
+  "id": "dichromate_reduction",
+  "inputs": {
+   "sodium_dichromate": 1,
+   "carbon": 2
+  },
+  "outputs": {
+   "chromium_iii_oxide": 1,
+   "sodium_carbonate": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1000,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "silicothermic_chromium",
+  "inputs": {
+   "chromium_iii_oxide": 2,
+   "silicon": 3
+  },
+  "outputs": {
+   "chromium": 4,
+   "silicon_dioxide": 3
+  },
+  "temperature": 1800,
+  "max_temperature": 2000,
+  "type": "thermal"
+ },
+ {
+  "id": "millerite_roasting",
+  "inputs": {
+   "millerite": 1,
+   "oxygen": 3
+  },
+  "outputs": {
+   "nickel_oxide": 1,
+   "sulfur_dioxide": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1200,
+  "type": "thermal"
+ },
+ {
+  "id": "nickel_oxide_reduction",
+  "inputs": {
+   "nickel_oxide": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "nickel": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1300,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "copper_chloride_formation",
+  "inputs": {
+   "copper_oxide": 1,
+   "hydrogen_chloride": 2
+  },
+  "outputs": {
+   "copper_chloride": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 380,
+  "type": "thermal"
+ },
+ {
+  "id": "thermophilic_digestion",
+  "inputs": {
+   "glucose": 1
+  },
+  "outputs": {
+   "methane": 3,
+   "carbon_dioxide": 3
+  },
+  "temperature": 325,
+  "max_temperature": 345,
+  "type": "thermal"
+ },
+ {
+  "id": "lime_carbonation",
+  "inputs": {
+   "calcium_hydroxide": 1,
+   "carbon_dioxide": 1
+  },
+  "outputs": {
+   "calcium_carbonate": 1,
+   "water": 1
+  },
+  "temperature": 273,
+  "max_temperature": 330,
+  "type": "thermal"
+ },
+ {
+  "id": "causticizing",
+  "inputs": {
+   "sodium_carbonate": 1,
+   "calcium_hydroxide": 1
+  },
+  "outputs": {
+   "calcium_carbonate": 1,
+   "sodium_hydroxide": 2
+  },
+  "temperature": 330,
+  "max_temperature": 375,
+  "type": "thermal"
+ },
+ {
+  "id": "monoammonium_phosphate_formation",
+  "inputs": {
+   "ammonia": 1,
+   "phosphoric_acid": 1
+  },
+  "outputs": {
+   "monoammonium_phosphate": 1
+  },
+  "temperature": 320,
+  "max_temperature": 345,
+  "type": "thermal"
+ },
+ {
+  "id": "diammonium_phosphate_formation",
+  "inputs": {
+   "ammonia": 2,
+   "phosphoric_acid": 1
+  },
+  "outputs": {
+   "diammonium_phosphate": 1
+  },
+  "temperature": 350,
+  "max_temperature": 390,
+  "type": "thermal"
+ },
+ {
+  "id": "potassium_sulfate_mannheim",
+  "inputs": {
+   "potassium_chloride": 2,
+   "sulfuric_acid": 1
+  },
+  "outputs": {
+   "potassium_sulfate": 1,
+   "hydrogen_chloride": 2
+  },
+  "temperature": 600,
+  "max_temperature": 800,
+  "type": "thermal"
+ },
+ {
+  "id": "calcium_nitrate_formation",
+  "inputs": {
+   "calcium_carbonate": 1,
+   "nitric_acid": 2
+  },
+  "outputs": {
+   "calcium_nitrate": 1,
+   "water": 1,
+   "carbon_dioxide": 1
+  },
+  "temperature": 298,
+  "max_temperature": 340,
+  "type": "thermal"
+ },
+ {
+  "id": "copperas_calcination",
+  "inputs": {
+   "iron_ii_sulfate": 2
+  },
+  "outputs": {
+   "iron_iii_oxide": 1,
+   "sulfur_dioxide": 1,
+   "sulfur_trioxide": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "portland_clinker_burning",
+  "inputs": {
+   "calcium_oxide": 3,
+   "silicon_dioxide": 1
+  },
+  "outputs": {
+   "tricalcium_silicate": 1
+  },
+  "temperature": 1700,
+  "max_temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "calcium_carbide_furnace",
+  "inputs": {
+   "calcium_oxide": 1,
+   "carbon": 3
+  },
+  "outputs": {
+   "calcium_carbide": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 2300,
+  "max_temperature": 2700,
+  "type": "thermal"
+ },
+ {
+  "id": "acetylene_generation",
+  "inputs": {
+   "calcium_carbide": 1,
+   "water": 2
+  },
+  "outputs": {
+   "acetylene": 1,
+   "calcium_hydroxide": 1
+  },
+  "temperature": 273,
+  "max_temperature": 330,
+  "type": "thermal"
+ },
+ {
+  "id": "fischer_tropsch_propane",
+  "inputs": {
+   "carbon_monoxide": 3,
+   "hydrogen": 14
+  },
+  "outputs": {
+   "propane": 1,
+   "water": 3
+  },
+  "temperature": 500,
+  "max_temperature": 600,
+  "type": "thermal",
+  "catalyst": "iron",
+  "min_pressure": 20
+ },
+ {
+  "id": "lead_nitrate_formation",
+  "inputs": {
+   "lead_oxide": 1,
+   "nitric_acid": 2
+  },
+  "outputs": {
+   "lead_nitrate": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 350,
+  "type": "thermal"
+ },
+ {
+  "id": "chrome_yellow_precipitation",
+  "inputs": {
+   "sodium_chromate": 1,
+   "lead_nitrate": 1
+  },
+  "outputs": {
+   "lead_chromate": 1,
+   "sodium_nitrate": 2
+  },
+  "temperature": 298,
+  "max_temperature": 340,
+  "type": "thermal"
+ },
+ {
+  "id": "chrome_orange_conversion",
+  "inputs": {
+   "lead_chromate": 2,
+   "sodium_hydroxide": 2
+  },
+  "outputs": {
+   "basic_lead_chromate": 1,
+   "sodium_chromate": 1,
+   "water": 1
+  },
+  "temperature": 330,
+  "max_temperature": 370,
+  "type": "thermal"
+ },
+ {
+  "id": "hall_heroult_process",
+  "inputs": {
+   "aluminium_oxide": 2
+  },
+  "outputs": {
+   "aluminium": 4,
+   "oxygen": 6
+  },
+  "temperature": 1220,
+  "max_temperature": 1300,
+  "type": "electrolysis"
+ },
+ {
+  "id": "downs_process",
+  "inputs": {
+   "sodium_chloride": 2
+  },
+  "outputs": {
+   "sodium": 2,
+   "chlorine": 2
+  },
+  "temperature": 850,
+  "max_temperature": 950,
+  "type": "electrolysis"
+ },
+ {
+  "id": "dow_magnesium_electrolysis",
+  "inputs": {
+   "magnesium_chloride": 1
+  },
+  "outputs": {
+   "magnesium": 1,
+   "chlorine": 2
+  },
+  "temperature": 970,
+  "max_temperature": 1020,
+  "type": "electrolysis"
+ },
+ {
+  "id": "potassium_chloralkali",
+  "inputs": {
+   "potassium_chloride": 2,
+   "water": 2
+  },
+  "outputs": {
+   "potassium_hydroxide": 2,
+   "chlorine": 2,
+   "hydrogen": 2
+  },
+  "temperature": 298,
+  "max_temperature": 360,
+  "type": "electrolysis"
+ },
+ {
+  "id": "chlorate_cell",
+  "inputs": {
+   "potassium_chloride": 1,
+   "water": 3
+  },
+  "outputs": {
+   "potassium_chlorate": 1,
+   "hydrogen": 6
+  },
+  "temperature": 320,
+  "max_temperature": 360,
+  "type": "electrolysis"
+ },
+ {
+  "id": "copper_electrowinning",
+  "inputs": {
+   "copper_sulfate": 1,
+   "water": 1
+  },
+  "outputs": {
+   "copper": 1,
+   "sulfuric_acid": 1,
+   "oxygen": 1
+  },
+  "temperature": 298,
+  "max_temperature": 340,
+  "type": "electrolysis"
+ },
+ {
+  "id": "yeast_fermentation_in_water",
+  "inputs": {
+   "glucose": 1,
+   "water": 8
+  },
+  "outputs": {
+   "fermentation_broth": 1,
+   "carbon_dioxide": 2
+  },
+  "temperature": 300,
+  "max_temperature": 315,
+  "type": "thermal"
+ },
+ {
+  "id": "ammonia_absorption",
+  "inputs": {
+   "ammonia": 1,
+   "water": 3
+  },
+  "outputs": {
+   "ammonia_solution": 1
+  },
+  "temperature": 280,
+  "max_temperature": 320,
+  "type": "thermal"
+ },
+ {
+  "id": "iron_chloride_formation",
+  "inputs": {
+   "iron_iii_oxide": 1,
+   "hydrogen_chloride": 6
+  },
+  "outputs": {
+   "iron_iii_chloride": 2,
+   "water": 3
+  },
+  "temperature": 350,
+  "max_temperature": 420,
+  "type": "thermal"
+ },
+ {
+  "id": "triethylaluminium_synthesis",
+  "inputs": {
+   "aluminium": 2,
+   "hydrogen": 6,
+   "ethylene": 6
+  },
+  "outputs": {
+   "triethylaluminium": 2
+  },
+  "temperature": 380,
+  "max_temperature": 400,
+  "type": "thermal",
+  "min_pressure": 100
+ },
+ {
+  "id": "ziegler_natta_polyethylene",
+  "inputs": {
+   "ethylene": 1
+  },
+  "outputs": {
+   "polyethylene": 1
+  },
+  "temperature": 320,
+  "max_temperature": 360,
+  "type": "thermal",
+  "catalyst": [
+   "titanium_tetrachloride",
+   "triethylaluminium"
+  ],
+  "min_pressure": 10
+ },
+ {
+  "id": "direct_chlorination_ethylene",
+  "inputs": {
+   "ethylene": 1,
+   "chlorine": 2
+  },
+  "outputs": {
+   "dichloroethane": 1
+  },
+  "temperature": 320,
+  "max_temperature": 360,
+  "type": "thermal",
+  "catalyst": "iron_iii_chloride"
+ },
+ {
+  "id": "dichloroethane_cracking",
+  "inputs": {
+   "dichloroethane": 1
+  },
+  "outputs": {
+   "vinyl_chloride": 1,
+   "hydrogen_chloride": 1
+  },
+  "temperature": 770,
+  "max_temperature": 820,
+  "type": "thermal",
+  "min_pressure": 10
+ },
+ {
+  "id": "pvc_polymerisation",
+  "inputs": {
+   "vinyl_chloride": 1
+  },
+  "outputs": {
+   "polyvinyl_chloride": 1
+  },
+  "temperature": 320,
+  "max_temperature": 345,
+  "type": "thermal",
+  "min_pressure": 5
+ }
+]

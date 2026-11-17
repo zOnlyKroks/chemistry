@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_anfo_tnt": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_ammonium_nitrate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_anfo_tnt"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_anfo_tnt"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_anfo_tnt"
+    ]
+  }
+}

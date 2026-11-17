@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_sodium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_sodium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:ingot_sodium_from_smelting_dust_sodium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_sodium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:ingot_sodium_from_smelting_dust_sodium"
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "chemistry:block/tube_core"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_connect",
+        "x": 90
+      },
+      "when": {
+        "down": "connect"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_extract",
+        "x": 90
+      },
+      "when": {
+        "down": "extract"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_insert",
+        "x": 90
+      },
+      "when": {
+        "down": "insert"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_connect",
+        "x": 270
+      },
+      "when": {
+        "up": "connect"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_extract",
+        "x": 270
+      },
+      "when": {
+        "up": "extract"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_insert",
+        "x": 270
+      },
+      "when": {
+        "up": "insert"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_connect"
+      },
+      "when": {
+        "north": "connect"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_extract"
+      },
+      "when": {
+        "north": "extract"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_insert"
+      },
+      "when": {
+        "north": "insert"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_connect",
+        "y": 180
+      },
+      "when": {
+        "south": "connect"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_extract",
+        "y": 180
+      },
+      "when": {
+        "south": "extract"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_insert",
+        "y": 180
+      },
+      "when": {
+        "south": "insert"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_connect",
+        "y": 270
+      },
+      "when": {
+        "west": "connect"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_extract",
+        "y": 270
+      },
+      "when": {
+        "west": "extract"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_insert",
+        "y": 270
+      },
+      "when": {
+        "west": "insert"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_connect",
+        "y": 90
+      },
+      "when": {
+        "east": "connect"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_extract",
+        "y": 90
+      },
+      "when": {
+        "east": "extract"
+      }
+    },
+    {
+      "apply": {
+        "model": "chemistry:block/tube_arm_insert",
+        "y": 90
+      },
+      "when": {
+        "east": "insert"
+      }
+    }
+  ]
+}

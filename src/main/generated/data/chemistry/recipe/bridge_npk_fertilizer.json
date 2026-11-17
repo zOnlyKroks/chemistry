@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:dust_ammonium_nitrate",
+    "chemistry:dust_monoammonium_phosphate",
+    "chemistry:dust_potassium_chloride"
+  ],
+  "result": {
+    "count": 8,
+    "id": "minecraft:bone_meal"
+  }
+}

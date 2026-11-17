@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_lead_zinc_ore",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9408420
+      }
+    ]
+  }
+}

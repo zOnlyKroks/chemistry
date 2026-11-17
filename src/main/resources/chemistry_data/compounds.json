@@ -1,0 +1,1191 @@
+[
+ {
+  "id": "water",
+  "formula": "H2O",
+  "state": "liquid",
+  "color": "2B5BE8",
+  "name": "Water",
+  "formation_enthalpy": -285.83,
+  "formation_enthalpy_gas": -241.826,
+  "boiling_point": 373.17,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "carbon_dioxide",
+  "formula": "CO2",
+  "state": "gas",
+  "color": "9AA0A8",
+  "name": "Carbon Dioxide",
+  "formation_enthalpy": -393.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "carbon_monoxide",
+  "formula": "CO",
+  "state": "gas",
+  "color": "6E7480",
+  "name": "Carbon Monoxide",
+  "formation_enthalpy": -110.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sodium_chloride",
+  "formula": "NaCl",
+  "state": "solid",
+  "color": "F2F2F2",
+  "name": "Sodium Chloride",
+  "ore_name": "Halite",
+  "ore": {
+   "min_y": 20,
+   "max_y": 64,
+   "size": 10,
+   "count": 5
+  },
+  "formation_enthalpy": -411.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "hydrogen_chloride",
+  "formula": "HCl",
+  "state": "gas",
+  "color": "CFE8A0",
+  "name": "Hydrogen Chloride",
+  "formation_enthalpy": -92.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sulfuric_acid",
+  "formula": "H2SO4",
+  "state": "liquid",
+  "color": "D8C84A",
+  "name": "Sulfuric Acid",
+  "formation_enthalpy": -814.0,
+  "formation_enthalpy_gas": -735.13,
+  "boiling_point": 610.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sodium_hydroxide",
+  "formula": "NaOH",
+  "state": "solid",
+  "color": "E8E8F0",
+  "name": "Sodium Hydroxide",
+  "formation_enthalpy": -425.6,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "ammonia",
+  "formula": "NH3",
+  "state": "gas",
+  "color": "A8D8F0",
+  "name": "Ammonia",
+  "formation_enthalpy": -45.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "methane",
+  "formula": "CH4",
+  "state": "gas",
+  "color": "C8C8A8",
+  "name": "Methane",
+  "formation_enthalpy": -74.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sulfur_dioxide",
+  "formula": "SO2",
+  "state": "gas",
+  "color": "D8D060",
+  "name": "Sulfur Dioxide",
+  "formation_enthalpy": -296.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sulfur_trioxide",
+  "formula": "SO3",
+  "state": "liquid",
+  "color": "E0D878",
+  "name": "Sulfur Trioxide",
+  "formation_enthalpy": -441.0,
+  "formation_enthalpy_gas": -395.77,
+  "boiling_point": 318.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "nitric_acid",
+  "formula": "HNO3",
+  "state": "liquid",
+  "color": "E8D0A0",
+  "name": "Nitric Acid",
+  "formation_enthalpy": -174.1,
+  "formation_enthalpy_gas": -134.31,
+  "boiling_point": 356.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "nitrogen_dioxide",
+  "formula": "NO2",
+  "state": "gas",
+  "color": "C86A2A",
+  "name": "Nitrogen Dioxide",
+  "formation_enthalpy": 33.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "nitric_oxide",
+  "formula": "NO",
+  "state": "gas",
+  "color": "A8A8C8",
+  "name": "Nitric Oxide",
+  "formation_enthalpy": 90.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "nitrous_oxide",
+  "formula": "N2O",
+  "state": "gas",
+  "color": "C8D8E8",
+  "name": "Nitrous Oxide",
+  "formation_enthalpy": 82.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "iron_iii_oxide",
+  "formula": "Fe2O3",
+  "state": "solid",
+  "color": "8C3A2A",
+  "name": "Iron(III) Oxide",
+  "ore_name": "Hematite",
+  "ore": {
+   "min_y": 0,
+   "max_y": 64,
+   "size": 9,
+   "count": 6
+  },
+  "formation_enthalpy": -824.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "aluminium_oxide",
+  "formula": "Al2O3",
+  "state": "solid",
+  "color": "E8E4F0",
+  "name": "Aluminium Oxide",
+  "ore_name": "Bauxite",
+  "ore": {
+   "min_y": 30,
+   "max_y": 90,
+   "size": 9,
+   "count": 4
+  },
+  "formation_enthalpy": -1675.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "calcium_carbonate",
+  "formula": "CaCO3",
+  "state": "solid",
+  "color": "E8E4DA",
+  "name": "Calcium Carbonate",
+  "formation_enthalpy": -1206.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "calcium_oxide",
+  "formula": "CaO",
+  "state": "solid",
+  "color": "F0ECE0",
+  "name": "Calcium Oxide",
+  "formation_enthalpy": -635.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "calcium_hydroxide",
+  "formula": "Ca(OH)2",
+  "state": "solid",
+  "color": "F4F0EA",
+  "name": "Calcium Hydroxide",
+  "formation_enthalpy": -985.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "silicon_dioxide",
+  "formula": "SiO2",
+  "state": "solid",
+  "color": "E0E0DA",
+  "name": "Silicon Dioxide",
+  "formation_enthalpy": -910.7,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "hydrogen_peroxide",
+  "formula": "H2O2",
+  "state": "liquid",
+  "color": "C8E8F8",
+  "name": "Hydrogen Peroxide",
+  "formation_enthalpy": -187.8,
+  "formation_enthalpy_gas": -136.11,
+  "boiling_point": 423.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "ethanol",
+  "formula": "C2H6O",
+  "state": "liquid",
+  "color": "E8D8B8",
+  "name": "Ethanol",
+  "formation_enthalpy": -276.0,
+  "formation_enthalpy_gas": -234.0,
+  "boiling_point": 351.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "glucose",
+  "formula": "C6H12O6",
+  "state": "solid",
+  "color": "F4F0E0",
+  "name": "Glucose",
+  "formation_enthalpy": -1273.3,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "potassium_chloride",
+  "formula": "KCl",
+  "state": "solid",
+  "color": "F0E8F0",
+  "name": "Potassium Chloride",
+  "ore_name": "Sylvite",
+  "ore": {
+   "min_y": 20,
+   "max_y": 60,
+   "size": 7,
+   "count": 3
+  },
+  "formation_enthalpy": -436.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "potassium_hydroxide",
+  "formula": "KOH",
+  "state": "solid",
+  "color": "E0E0E8",
+  "name": "Potassium Hydroxide",
+  "formation_enthalpy": -424.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sodium_carbonate",
+  "formula": "Na2CO3",
+  "state": "solid",
+  "color": "F0F0F0",
+  "name": "Sodium Carbonate",
+  "formation_enthalpy": -1130.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sodium_bicarbonate",
+  "formula": "NaHCO3",
+  "state": "solid",
+  "color": "F4F4F4",
+  "name": "Sodium Bicarbonate",
+  "formation_enthalpy": -950.8,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "magnesium_oxide",
+  "formula": "MgO",
+  "state": "solid",
+  "color": "F0F0E8",
+  "name": "Magnesium Oxide",
+  "formation_enthalpy": -601.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "copper_oxide",
+  "formula": "CuO",
+  "state": "solid",
+  "color": "2A2A2A",
+  "name": "Copper(II) Oxide",
+  "formation_enthalpy": -157.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "zinc_oxide",
+  "formula": "ZnO",
+  "state": "solid",
+  "color": "F4F4EC",
+  "name": "Zinc Oxide",
+  "formation_enthalpy": -350.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "copper_sulfate",
+  "formula": "CuSO4",
+  "state": "solid",
+  "color": "3A7AD8",
+  "name": "Copper(II) Sulfate",
+  "formation_enthalpy": -771.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "iron_disulfide",
+  "formula": "FeS2",
+  "state": "solid",
+  "color": "C8B04A",
+  "name": "Iron Disulfide",
+  "ore_name": "Pyrite",
+  "ore": {
+   "min_y": -32,
+   "max_y": 48,
+   "size": 8,
+   "count": 5
+  },
+  "formation_enthalpy": -167.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "hydrogen_sulfide",
+  "formula": "H2S",
+  "state": "gas",
+  "color": "C8C060",
+  "name": "Hydrogen Sulfide",
+  "formation_enthalpy": -20.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "ethylene",
+  "formula": "C2H4",
+  "state": "gas",
+  "color": "D8D8C0",
+  "name": "Ethylene",
+  "formation_enthalpy": 52.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "propane",
+  "formula": "C3H8",
+  "state": "gas",
+  "color": "D0C0A0",
+  "name": "Propane",
+  "formation_enthalpy": -104.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "titanium_dioxide",
+  "formula": "TiO2",
+  "state": "solid",
+  "color": "FAFAFA",
+  "name": "Titanium Dioxide",
+  "formation_enthalpy": -944.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "ammonium_nitrate",
+  "formula": "NH4NO3",
+  "state": "solid",
+  "color": "ECECE4",
+  "name": "Ammonium Nitrate",
+  "formation_enthalpy": -365.6,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "hydrogen_fluoride",
+  "formula": "HF",
+  "state": "gas",
+  "color": "DCF0C0",
+  "name": "Hydrogen Fluoride",
+  "formation_enthalpy": -273.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sodium_nitrate",
+  "formula": "NaNO3",
+  "state": "solid",
+  "color": "F0F0F4",
+  "name": "Sodium Nitrate",
+  "formation_enthalpy": -467.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "chalcopyrite",
+  "name": "Chalcopyrite",
+  "formula": "CuFeS2",
+  "state": "solid",
+  "color": "C8A838",
+  "ore": {
+   "min_y": -16,
+   "max_y": 56,
+   "size": 8,
+   "count": 6
+  },
+  "formation_enthalpy": -194.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "galena",
+  "name": "Galena",
+  "formula": "PbS",
+  "state": "solid",
+  "color": "6A6A78",
+  "ore": {
+   "min_y": -24,
+   "max_y": 48,
+   "size": 7,
+   "count": 5
+  },
+  "formation_enthalpy": -100.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sphalerite",
+  "name": "Sphalerite",
+  "formula": "ZnS",
+  "state": "solid",
+  "color": "8A7A4A",
+  "ore": {
+   "min_y": -24,
+   "max_y": 40,
+   "size": 7,
+   "count": 5
+  },
+  "formation_enthalpy": -205.6,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "cassiterite",
+  "name": "Cassiterite",
+  "formula": "SnO2",
+  "state": "solid",
+  "color": "5A4A3A",
+  "ore": {
+   "min_y": 0,
+   "max_y": 64,
+   "size": 6,
+   "count": 4
+  },
+  "formation_enthalpy": -577.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "magnetite",
+  "name": "Magnetite",
+  "formula": "Fe3O4",
+  "state": "solid",
+  "color": "2A2A32",
+  "ore": {
+   "min_y": -48,
+   "max_y": 16,
+   "size": 8,
+   "count": 4
+  },
+  "formation_enthalpy": -1118.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "ilmenite",
+  "name": "Ilmenite",
+  "formula": "FeTiO3",
+  "state": "solid",
+  "color": "3A3436",
+  "ore": {
+   "min_y": -16,
+   "max_y": 32,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -1236.5,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "chromite",
+  "name": "Chromite",
+  "formula": "FeCr2O4",
+  "state": "solid",
+  "color": "4A4A52",
+  "ore": {
+   "min_y": -48,
+   "max_y": 0,
+   "size": 5,
+   "count": 3
+  },
+  "formation_enthalpy": -1445.5,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "manganese_dioxide",
+  "name": "Manganese Dioxide",
+  "formula": "MnO2",
+  "state": "solid",
+  "color": "3A3A46",
+  "ore": {
+   "min_y": 0,
+   "max_y": 50,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -520.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "cinnabar",
+  "name": "Cinnabar",
+  "formula": "HgS",
+  "state": "solid",
+  "color": "B0302A",
+  "ore": {
+   "min_y": -64,
+   "max_y": 0,
+   "size": 4,
+   "count": 2
+  },
+  "formation_enthalpy": -58.2,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "molybdenite",
+  "name": "Molybdenite",
+  "formula": "MoS2",
+  "state": "solid",
+  "color": "7A8290",
+  "ore": {
+   "min_y": -48,
+   "max_y": 16,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -276.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "fluorite",
+  "name": "Fluorite",
+  "formula": "CaF2",
+  "state": "solid",
+  "color": "A878D8",
+  "ore": {
+   "min_y": -16,
+   "max_y": 48,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -1219.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "apatite",
+  "name": "Apatite",
+  "formula": "Ca5(PO4)3F",
+  "state": "solid",
+  "color": "4AA878",
+  "ore": {
+   "min_y": 0,
+   "max_y": 64,
+   "size": 7,
+   "count": 3
+  },
+  "formation_enthalpy": -6872.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "magnesite",
+  "name": "Magnesite",
+  "formula": "MgCO3",
+  "state": "solid",
+  "color": "E8E4DC",
+  "ore": {
+   "min_y": 0,
+   "max_y": 64,
+   "size": 8,
+   "count": 3
+  },
+  "formation_enthalpy": -1095.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lead_oxide",
+  "name": "Lead(II) Oxide",
+  "formula": "PbO",
+  "state": "solid",
+  "color": "D0B040",
+  "formation_enthalpy": -217.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "molybdenum_trioxide",
+  "name": "Molybdenum Trioxide",
+  "formula": "MoO3",
+  "state": "solid",
+  "color": "C8D0E0",
+  "formation_enthalpy": -745.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "titanium_tetrachloride",
+  "name": "Titanium Tetrachloride",
+  "formula": "TiCl4",
+  "state": "liquid",
+  "color": "E8E8E8",
+  "formation_enthalpy": -804.16,
+  "formation_enthalpy_gas": -763.2,
+  "boiling_point": 407.95,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "magnesium_chloride",
+  "name": "Magnesium Chloride",
+  "formula": "MgCl2",
+  "state": "solid",
+  "color": "E4E8E4",
+  "formation_enthalpy": -641.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "zinc_chloride",
+  "name": "Zinc Chloride",
+  "formula": "ZnCl2",
+  "state": "solid",
+  "color": "E8E8EC",
+  "formation_enthalpy": -415.1,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "calcium_sulfate",
+  "name": "Calcium Sulfate",
+  "formula": "CaSO4",
+  "state": "solid",
+  "color": "F0F0EA",
+  "formation_enthalpy": -1434.5,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sodium_bisulfate",
+  "name": "Sodium Bisulfate",
+  "formula": "NaHSO4",
+  "state": "solid",
+  "color": "F0F0F0",
+  "formation_enthalpy": -1125.5,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sodium_sulfate",
+  "name": "Sodium Sulfate",
+  "formula": "Na2SO4",
+  "state": "solid",
+  "color": "F4F4F4",
+  "formation_enthalpy": -1387.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "iron_ii_sulfate",
+  "name": "Iron(II) Sulfate",
+  "formula": "FeSO4",
+  "state": "solid",
+  "color": "9AB89A",
+  "formation_enthalpy": -928.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "iron_iii_sulfate",
+  "name": "Iron(III) Sulfate",
+  "formula": "Fe2(SO4)3",
+  "state": "solid",
+  "color": "C8B070",
+  "formation_enthalpy": -2583.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "phosphoric_acid",
+  "name": "Phosphoric Acid",
+  "formula": "H3PO4",
+  "state": "liquid",
+  "color": "E0E8F0",
+  "formation_enthalpy": -1271.66,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "potassium_chlorate",
+  "name": "Potassium Chlorate",
+  "formula": "KClO3",
+  "state": "solid",
+  "color": "F4F4F8",
+  "formation_enthalpy": -397.7,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "potassium_nitrate",
+  "name": "Potassium Nitrate",
+  "formula": "KNO3",
+  "state": "solid",
+  "color": "F0F0F4",
+  "formation_enthalpy": -494.6,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sucrose",
+  "name": "Sucrose",
+  "formula": "C12H22O11",
+  "state": "solid",
+  "color": "F8F4EC",
+  "formation_enthalpy": -2226.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "ammonium_chloride",
+  "name": "Ammonium Chloride",
+  "formula": "NH4Cl",
+  "state": "solid",
+  "color": "F0F0F0",
+  "formation_enthalpy": -314.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "calcium_chloride",
+  "name": "Calcium Chloride",
+  "formula": "CaCl2",
+  "state": "solid",
+  "color": "F4F4F0",
+  "formation_enthalpy": -795.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "ammonium_sulfate",
+  "name": "Ammonium Sulfate",
+  "formula": "(NH4)2SO4",
+  "state": "solid",
+  "color": "F2F2EC",
+  "formation_enthalpy": -1180.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "urea",
+  "name": "Urea",
+  "formula": "CH4N2O",
+  "state": "solid",
+  "color": "FAFAF4",
+  "formation_enthalpy": -333.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "methanol",
+  "name": "Methanol",
+  "formula": "CH4O",
+  "state": "liquid",
+  "color": "DCE8F0",
+  "formation_enthalpy": -238.4,
+  "formation_enthalpy_gas": -205.0,
+  "boiling_point": 337.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "trichlorosilane",
+  "name": "Trichlorosilane",
+  "formula": "HSiCl3",
+  "state": "liquid",
+  "color": "E4E8F0",
+  "formation_enthalpy": -539.3,
+  "formation_enthalpy_gas": -496.22,
+  "boiling_point": 304.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sodium_silicate",
+  "name": "Sodium Silicate",
+  "formula": "Na2SiO3",
+  "state": "solid",
+  "color": "DCE8E8",
+  "formation_enthalpy": -1561.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sodium_hypochlorite",
+  "name": "Sodium Hypochlorite",
+  "formula": "NaClO",
+  "state": "solid",
+  "color": "E8F0D8"
+ },
+ {
+  "id": "copper_chloride",
+  "name": "Copper(II) Chloride",
+  "formula": "CuCl2",
+  "state": "solid",
+  "color": "6AA880",
+  "formation_enthalpy": -205.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sodium_aluminate",
+  "name": "Sodium Aluminate",
+  "formula": "NaAlO2",
+  "state": "solid",
+  "color": "ECECEC",
+  "formation_enthalpy": -1133.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "aluminium_hydroxide",
+  "name": "Aluminium Hydroxide",
+  "formula": "Al(OH)3",
+  "state": "solid",
+  "color": "F6F6F6",
+  "formation_enthalpy": -1293.1,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sodium_chromate",
+  "name": "Sodium Chromate",
+  "formula": "Na2CrO4",
+  "state": "solid",
+  "color": "E8D030",
+  "formation_enthalpy": -1342.2,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "sodium_dichromate",
+  "name": "Sodium Dichromate",
+  "formula": "Na2Cr2O7",
+  "state": "solid",
+  "color": "E06020",
+  "formation_enthalpy": -1978.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "chromium_iii_oxide",
+  "name": "Chromium(III) Oxide",
+  "formula": "Cr2O3",
+  "state": "solid",
+  "color": "3A7A4A",
+  "formation_enthalpy": -1139.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "nickel_oxide",
+  "name": "Nickel(II) Oxide",
+  "formula": "NiO",
+  "state": "solid",
+  "color": "5A6A5A",
+  "formation_enthalpy": -239.7,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "millerite",
+  "name": "Millerite",
+  "formula": "NiS",
+  "state": "solid",
+  "color": "C8B860",
+  "ore": {
+   "min_y": -32,
+   "max_y": 16,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -87.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "monoammonium_phosphate",
+  "name": "Monoammonium Phosphate",
+  "formula": "NH4H2PO4",
+  "state": "solid",
+  "color": "F0F0F6",
+  "formation_enthalpy": -1445.1,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "diammonium_phosphate",
+  "name": "Diammonium Phosphate",
+  "formula": "(NH4)2HPO4",
+  "state": "solid",
+  "color": "E8E8E0",
+  "formation_enthalpy": -1566.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "potassium_sulfate",
+  "name": "Potassium Sulfate",
+  "formula": "K2SO4",
+  "state": "solid",
+  "color": "F6F6F6",
+  "formation_enthalpy": -1437.71,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "calcium_nitrate",
+  "name": "Calcium Nitrate",
+  "formula": "Ca(NO3)2",
+  "state": "solid",
+  "color": "EEF0F0",
+  "formation_enthalpy": -938.2,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "tricalcium_silicate",
+  "name": "Tricalcium Silicate",
+  "formula": "Ca3SiO5",
+  "state": "solid",
+  "color": "B8B8BC",
+  "formation_enthalpy": -2931.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "bronze",
+  "name": "Bronze",
+  "formula": "Cu7Sn",
+  "state": "solid",
+  "color": "CD7F32",
+  "alloy": true
+ },
+ {
+  "id": "steel",
+  "name": "Steel",
+  "formula": "Fe49C",
+  "state": "solid",
+  "color": "8A929C",
+  "alloy": true
+ },
+ {
+  "id": "stainless_steel",
+  "name": "Stainless Steel",
+  "formula": "Fe6Cr2Ni",
+  "state": "solid",
+  "color": "D0D8DE",
+  "alloy": true
+ },
+ {
+  "id": "calcium_carbide",
+  "name": "Calcium Carbide",
+  "formula": "CaC2",
+  "state": "solid",
+  "color": "6A6A6E",
+  "formation_enthalpy": -59.8,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "acetylene",
+  "name": "Acetylene",
+  "formula": "C2H2",
+  "state": "gas",
+  "color": "E8E4C8",
+  "formation_enthalpy": 226.73,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lead_nitrate",
+  "name": "Lead(II) Nitrate",
+  "formula": "Pb(NO3)2",
+  "state": "solid",
+  "color": "F2F2F2",
+  "formation_enthalpy": -451.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "lead_chromate",
+  "name": "Lead(II) Chromate (Chrome Yellow)",
+  "formula": "PbCrO4",
+  "state": "solid",
+  "color": "F0C020",
+  "formation_enthalpy": -930.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "basic_lead_chromate",
+  "name": "Basic Lead Chromate (Chrome Orange)",
+  "formula": "Pb2CrO5",
+  "state": "solid",
+  "color": "E8701C"
+ },
+ {
+  "id": "lead_zinc_ore",
+  "name": "Lead-Zinc Ore",
+  "state": "solid",
+  "color": "70705C",
+  "components": {
+   "galena": 3,
+   "sphalerite": 2
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Selective froth flotation"
+  },
+  "ore_name": "Lead-Zinc",
+  "ore": {
+   "min_y": -24,
+   "max_y": 48,
+   "size": 8,
+   "count": 4
+  }
+ },
+ {
+  "id": "copper_iron_sulfide_ore",
+  "name": "Copper-Iron Sulfide Ore",
+  "state": "solid",
+  "color": "B8A040",
+  "components": {
+   "chalcopyrite": 2,
+   "iron_disulfide": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Froth flotation"
+  },
+  "ore_name": "Copper-Iron Sulfide",
+  "ore": {
+   "min_y": -16,
+   "max_y": 56,
+   "size": 8,
+   "count": 4
+  }
+ },
+ {
+  "id": "titanomagnetite_ore",
+  "name": "Titanomagnetite Ore",
+  "state": "solid",
+  "color": "34303A",
+  "components": {
+   "magnetite": 3,
+   "ilmenite": 2
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Magnetic separation"
+  },
+  "ore_name": "Titanomagnetite",
+  "ore": {
+   "min_y": -48,
+   "max_y": 16,
+   "size": 7,
+   "count": 3
+  }
+ },
+ {
+  "id": "gold_quartz_ore",
+  "name": "Gold-Quartz Ore",
+  "state": "solid",
+  "color": "D8D0A8",
+  "components": {
+   "gold": 1,
+   "silicon_dioxide": 8
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Gravity separation"
+  },
+  "ore_name": "Gold-Quartz",
+  "ore": {
+   "min_y": -64,
+   "max_y": 32,
+   "size": 6,
+   "count": 2
+  }
+ },
+ {
+  "id": "red_bauxite_ore",
+  "name": "Red Bauxite Ore",
+  "state": "solid",
+  "color": "B0603C",
+  "components": {
+   "aluminium_oxide": 3,
+   "iron_iii_oxide": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Magnetic and gravity separation"
+  },
+  "ore_name": "Red Bauxite",
+  "ore": {
+   "min_y": 30,
+   "max_y": 90,
+   "size": 8,
+   "count": 3
+  }
+ },
+ {
+  "id": "fermentation_broth",
+  "name": "Fermentation Broth",
+  "state": "liquid",
+  "color": "D8C890",
+  "components": {
+   "ethanol": 2,
+   "water": 8
+  },
+  "separation": {
+   "machine": "distillation_column",
+   "method": "Fractional distillation",
+   "min_temperature": 352,
+   "max_temperature": 372
+  }
+ },
+ {
+  "id": "ammonia_solution",
+  "name": "Ammonia Solution",
+  "state": "liquid",
+  "color": "C8E0F0",
+  "components": {
+   "ammonia": 1,
+   "water": 3
+  },
+  "separation": {
+   "machine": "distillation_column",
+   "method": "Ammonia stripping",
+   "min_temperature": 340,
+   "max_temperature": 372
+  }
+ },
+ {
+  "id": "polyethylene",
+  "name": "Polyethylene",
+  "formula": "C2H4",
+  "state": "solid",
+  "color": "E8E8DC",
+  "formation_enthalpy": -40.6,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "triethylaluminium",
+  "name": "Triethylaluminium",
+  "formula": "Al(C2H5)3",
+  "state": "liquid",
+  "color": "D8E0E8",
+  "formation_enthalpy": -187.3,
+  "enthalpy_verified": true,
+  "formation_enthalpy_gas": -114.1,
+  "boiling_point": 466.0
+ },
+ {
+  "id": "dichloroethane",
+  "name": "1,2-Dichloroethane",
+  "formula": "C2H4Cl2",
+  "state": "liquid",
+  "color": "DCE8DC",
+  "formation_enthalpy": -167.2,
+  "enthalpy_verified": true,
+  "formation_enthalpy_gas": -132.0,
+  "boiling_point": 356.7
+ },
+ {
+  "id": "vinyl_chloride",
+  "name": "Vinyl Chloride",
+  "formula": "C2H3Cl",
+  "state": "gas",
+  "color": "E0E8E0",
+  "formation_enthalpy": 22.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "polyvinyl_chloride",
+  "name": "Polyvinyl Chloride",
+  "formula": "C2H3Cl",
+  "state": "solid",
+  "color": "E4E8EC",
+  "formation_enthalpy": -90.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "iron_iii_chloride",
+  "name": "Iron(III) Chloride",
+  "formula": "FeCl3",
+  "state": "solid",
+  "color": "7A5A30",
+  "formation_enthalpy": -399.41,
+  "enthalpy_verified": true
+ }
+]

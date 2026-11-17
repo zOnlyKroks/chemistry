@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:ingot_iron",
+    "chemistry:dust_carbon"
+  ],
+  "result": {
+    "count": 8,
+    "id": "chemistry:ingot_steel"
+  }
+}

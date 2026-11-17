@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_portland_cement_concrete": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_tricalcium_silicate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_portland_cement_concrete"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_portland_cement_concrete"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_portland_cement_concrete"
+    ]
+  }
+}
