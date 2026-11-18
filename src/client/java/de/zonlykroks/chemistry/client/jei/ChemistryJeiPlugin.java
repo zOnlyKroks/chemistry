@@ -26,28 +26,38 @@ public class ChemistryJeiPlugin implements IModPlugin {
 		var guiHelper = registration.getJeiHelpers().getGuiHelper();
 		ChemistryRegistry registry = ChemistryRegistry.get();
 		reactionCategories = List.of(
-			new ReactionCategory(guiHelper, ReactionType.THERMAL, ReactionCategory.THERMAL, "Chemical Reaction", registry.reactor().item()),
-			new ReactionCategory(guiHelper, ReactionType.ELECTROLYSIS, ReactionCategory.ELECTROLYSIS, "Electrolysis", registry.electrolyzer().item()),
-			new ReactionCategory(guiHelper, ReactionType.ORE_SEPARATION, ReactionCategory.ORE_SEPARATION, "Ore Separation", registry.oreSeparator().item()),
-			new ReactionCategory(guiHelper, ReactionType.DISTILLATION, ReactionCategory.DISTILLATION, "Distillation", registry.distillationColumn().item())
+			new ReactionCategory(guiHelper, ReactionType.THERMAL, ReactionCategory.THERMAL, "Chemical Reaction", registry.machines().reactor().item()),
+			new ReactionCategory(guiHelper, ReactionType.ELECTROLYSIS, ReactionCategory.ELECTROLYSIS, "Electrolysis", registry.machines().electrolyzer().item()),
+			new ReactionCategory(guiHelper, ReactionType.ORE_SEPARATION, ReactionCategory.ORE_SEPARATION, "Ore Separation", registry.machines().oreSeparator().item()),
+			new ReactionCategory(guiHelper, ReactionType.DISTILLATION, ReactionCategory.DISTILLATION, "Distillation", registry.machines().distillationColumn().item()),
+			new ReactionCategory(guiHelper, ReactionType.ACCELERATOR, ReactionCategory.ACCELERATOR, "Particle Accelerator", registry.machines().particleAccelerator().item()),
+			new ReactionCategory(guiHelper, ReactionType.ISOTOPE_SEPARATION, ReactionCategory.ISOTOPE_SEPARATION, "Isotope Separation", registry.machines().isotopeSeparator().item()),
+			new ReactionCategory(guiHelper, ReactionType.DECAY, ReactionCategory.DECAY, "Radioactive Decay", registry.machines().decayChamber().item()),
+			new ReactionCategory(guiHelper, ReactionType.FISSION, ReactionCategory.FISSION, "Nuclear Fission", registry.machines().nuclearReactor().item())
 		);
 		reactionCategories.forEach(registration::addRecipeCategories);
-		registration.addRecipeCategories(new CrushingCategory(guiHelper));
+		registration.addRecipeCategories(new CrushingCategory(guiHelper), new PressingCategory(guiHelper));
 	}
 
 	@Override
 	public void registerRecipes(IRecipeRegistration registration) {
 		reactionCategories.forEach(category -> registration.addRecipes(category.getRecipeType(), category.recipes()));
 		registration.addRecipes(CrushingCategory.TYPE, CrushingCategory.recipes());
+		registration.addRecipes(PressingCategory.TYPE, PressingCategory.recipes());
 	}
 
 	@Override
 	public void registerRecipeCatalysts(IRecipeCatalystRegistration registration) {
 		ChemistryRegistry registry = ChemistryRegistry.get();
-		registration.addCraftingStation(ReactionCategory.THERMAL, registry.reactor().item(), registry.pressureReactor().item());
-		registration.addCraftingStation(ReactionCategory.ELECTROLYSIS, registry.electrolyzer().item());
-		registration.addCraftingStation(ReactionCategory.ORE_SEPARATION, registry.oreSeparator().item());
-		registration.addCraftingStation(ReactionCategory.DISTILLATION, registry.distillationColumn().item());
-		registration.addCraftingStation(CrushingCategory.TYPE, registry.mortar(), registry.crusher().item());
+		registration.addCraftingStation(ReactionCategory.THERMAL, registry.machines().reactor().item(), registry.machines().pressureReactor().item());
+		registration.addCraftingStation(ReactionCategory.ELECTROLYSIS, registry.machines().electrolyzer().item());
+		registration.addCraftingStation(ReactionCategory.ORE_SEPARATION, registry.machines().oreSeparator().item());
+		registration.addCraftingStation(ReactionCategory.DISTILLATION, registry.machines().distillationColumn().item());
+		registration.addCraftingStation(ReactionCategory.ACCELERATOR, registry.machines().particleAccelerator().item());
+		registration.addCraftingStation(ReactionCategory.ISOTOPE_SEPARATION, registry.machines().isotopeSeparator().item());
+		registration.addCraftingStation(ReactionCategory.DECAY, registry.machines().decayChamber().item());
+		registration.addCraftingStation(ReactionCategory.FISSION, registry.machines().nuclearReactor().item());
+		registration.addCraftingStation(CrushingCategory.TYPE, registry.tools().mortar(), registry.machines().crusher().item());
+		registration.addCraftingStation(PressingCategory.TYPE, registry.machines().press().item());
 	}
 }

@@ -1699,5 +1699,7047 @@
   "max_temperature": 345,
   "type": "thermal",
   "min_pressure": 5
+ },
+ {
+  "id": "phosphorus_pentoxide_hydration",
+  "inputs": {
+   "phosphorus_pentoxide": 1,
+   "water": 3
+  },
+  "outputs": {
+   "phosphoric_acid": 2
+  },
+  "temperature": 298,
+  "max_temperature": 400,
+  "type": "thermal"
+ },
+ {
+  "id": "lithium_reduction",
+  "inputs": {
+   "lithium_oxide": 1,
+   "magnesium": 1
+  },
+  "outputs": {
+   "lithium": 2,
+   "magnesium_oxide": 1
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "caesium_reduction",
+  "inputs": {
+   "caesium_oxide": 1,
+   "magnesium": 1
+  },
+  "outputs": {
+   "caesium": 2,
+   "magnesium_oxide": 1
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "rubidium_reduction",
+  "inputs": {
+   "rubidium_oxide": 1,
+   "magnesium": 1
+  },
+  "outputs": {
+   "rubidium": 2,
+   "magnesium_oxide": 1
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "beryllium_reduction",
+  "inputs": {
+   "beryllium_oxide": 1,
+   "magnesium": 1
+  },
+  "outputs": {
+   "beryllium": 1,
+   "magnesium_oxide": 1
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "strontium_reduction",
+  "inputs": {
+   "strontium_oxide": 1,
+   "magnesium": 1
+  },
+  "outputs": {
+   "strontium": 1,
+   "magnesium_oxide": 1
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "barium_reduction",
+  "inputs": {
+   "barium_oxide": 1,
+   "magnesium": 1
+  },
+  "outputs": {
+   "barium": 1,
+   "magnesium_oxide": 1
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "scandium_reduction",
+  "inputs": {
+   "scandium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "scandium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "zirconium_reduction",
+  "inputs": {
+   "zirconium_dioxide": 1,
+   "magnesium": 2
+  },
+  "outputs": {
+   "zirconium": 1,
+   "magnesium_oxide": 2
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "hafnium_reduction",
+  "inputs": {
+   "hafnium_dioxide": 1,
+   "magnesium": 2
+  },
+  "outputs": {
+   "hafnium": 1,
+   "magnesium_oxide": 2
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "tungsten_reduction",
+  "inputs": {
+   "tungsten_trioxide": 1,
+   "hydrogen": 6
+  },
+  "outputs": {
+   "tungsten": 1,
+   "water": 3
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "niobium_reduction",
+  "inputs": {
+   "niobium_pentoxide": 3,
+   "aluminium": 10
+  },
+  "outputs": {
+   "niobium": 6,
+   "aluminium_oxide": 5
+  },
+  "temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "tantalum_reduction",
+  "inputs": {
+   "tantalum_pentoxide": 3,
+   "aluminium": 10
+  },
+  "outputs": {
+   "tantalum": 6,
+   "aluminium_oxide": 5
+  },
+  "temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "boron_reduction",
+  "inputs": {
+   "boron_trioxide": 1,
+   "magnesium": 3
+  },
+  "outputs": {
+   "boron": 2,
+   "magnesium_oxide": 3
+  },
+  "temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "iron_reduction",
+  "inputs": {
+   "iron_ii_oxide": 1,
+   "carbon": 1
+  },
+  "outputs": {
+   "iron": 1,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "lanthanum_reduction",
+  "inputs": {
+   "lanthanum_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "lanthanum": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "cerium_reduction",
+  "inputs": {
+   "cerium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "cerium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "praseodymium_reduction",
+  "inputs": {
+   "praseodymium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "praseodymium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "neodymium_reduction",
+  "inputs": {
+   "neodymium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "neodymium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "samarium_reduction",
+  "inputs": {
+   "samarium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "samarium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "europium_reduction",
+  "inputs": {
+   "europium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "europium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "gadolinium_reduction",
+  "inputs": {
+   "gadolinium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "gadolinium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "terbium_reduction",
+  "inputs": {
+   "terbium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "terbium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "dysprosium_reduction",
+  "inputs": {
+   "dysprosium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "dysprosium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "holmium_reduction",
+  "inputs": {
+   "holmium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "holmium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "erbium_reduction",
+  "inputs": {
+   "erbium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "erbium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "thulium_reduction",
+  "inputs": {
+   "thulium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "thulium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "ytterbium_reduction",
+  "inputs": {
+   "ytterbium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "ytterbium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "lutetium_reduction",
+  "inputs": {
+   "lutetium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "lutetium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "yttrium_reduction",
+  "inputs": {
+   "yttrium_oxide": 1,
+   "calcium": 3
+  },
+  "outputs": {
+   "yttrium": 2,
+   "calcium_oxide": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "lanthanum_phosphate_roasting",
+  "inputs": {
+   "lanthanum_phosphate": 2
+  },
+  "outputs": {
+   "lanthanum_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "cerium_phosphate_roasting",
+  "inputs": {
+   "cerium_phosphate": 2
+  },
+  "outputs": {
+   "cerium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "praseodymium_phosphate_roasting",
+  "inputs": {
+   "praseodymium_phosphate": 2
+  },
+  "outputs": {
+   "praseodymium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "neodymium_phosphate_roasting",
+  "inputs": {
+   "neodymium_phosphate": 2
+  },
+  "outputs": {
+   "neodymium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "samarium_phosphate_roasting",
+  "inputs": {
+   "samarium_phosphate": 2
+  },
+  "outputs": {
+   "samarium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "yttrium_phosphate_roasting",
+  "inputs": {
+   "yttrium_phosphate": 2
+  },
+  "outputs": {
+   "yttrium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "dysprosium_phosphate_roasting",
+  "inputs": {
+   "dysprosium_phosphate": 2
+  },
+  "outputs": {
+   "dysprosium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "erbium_phosphate_roasting",
+  "inputs": {
+   "erbium_phosphate": 2
+  },
+  "outputs": {
+   "erbium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "ytterbium_phosphate_roasting",
+  "inputs": {
+   "ytterbium_phosphate": 2
+  },
+  "outputs": {
+   "ytterbium_oxide": 1,
+   "phosphorus_pentoxide": 1
+  },
+  "temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "spodumene_roasting",
+  "inputs": {
+   "spodumene": 2
+  },
+  "outputs": {
+   "lithium_oxide": 1,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 4
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "pollucite_roasting",
+  "inputs": {
+   "pollucite": 2
+  },
+  "outputs": {
+   "caesium_oxide": 1,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 4
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "rubicline_roasting",
+  "inputs": {
+   "rubicline": 2
+  },
+  "outputs": {
+   "rubidium_oxide": 1,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 6
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "beryl_roasting",
+  "inputs": {
+   "beryl": 1
+  },
+  "outputs": {
+   "beryllium_oxide": 3,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 6
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "celestine_roasting",
+  "inputs": {
+   "celestine": 1
+  },
+  "outputs": {
+   "strontium_oxide": 1,
+   "sulfur_trioxide": 1
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "baryte_roasting",
+  "inputs": {
+   "baryte": 1
+  },
+  "outputs": {
+   "barium_oxide": 1,
+   "sulfur_trioxide": 1
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "thortveitite_roasting",
+  "inputs": {
+   "thortveitite": 1
+  },
+  "outputs": {
+   "scandium_oxide": 1,
+   "silicon_dioxide": 2
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "zircon_roasting",
+  "inputs": {
+   "zircon": 1
+  },
+  "outputs": {
+   "zirconium_dioxide": 1,
+   "silicon_dioxide": 1
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "hafnon_roasting",
+  "inputs": {
+   "hafnon": 1
+  },
+  "outputs": {
+   "hafnium_dioxide": 1,
+   "silicon_dioxide": 1
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "scheelite_roasting",
+  "inputs": {
+   "scheelite": 1
+  },
+  "outputs": {
+   "calcium_oxide": 1,
+   "tungsten_trioxide": 1
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "columbite_roasting",
+  "inputs": {
+   "columbite": 1
+  },
+  "outputs": {
+   "iron_ii_oxide": 1,
+   "niobium_pentoxide": 1
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "tantalite_roasting",
+  "inputs": {
+   "tantalite": 1
+  },
+  "outputs": {
+   "iron_ii_oxide": 1,
+   "tantalum_pentoxide": 1
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "bromargyrite_electrolysis",
+  "inputs": {
+   "bromargyrite": 1
+  },
+  "outputs": {
+   "silver": 1,
+   "bromine": 1
+  },
+  "temperature": 600,
+  "max_temperature": 1200,
+  "type": "electrolysis"
+ },
+ {
+  "id": "iodargyrite_electrolysis",
+  "inputs": {
+   "iodargyrite": 1
+  },
+  "outputs": {
+   "silver": 1,
+   "iodine": 1
+  },
+  "temperature": 600,
+  "max_temperature": 1200,
+  "type": "electrolysis"
+ },
+ {
+  "id": "naumannite_electrolysis",
+  "inputs": {
+   "naumannite": 1
+  },
+  "outputs": {
+   "silver": 2,
+   "selenium": 1
+  },
+  "temperature": 600,
+  "max_temperature": 1200,
+  "type": "electrolysis"
+ },
+ {
+  "id": "calaverite_electrolysis",
+  "inputs": {
+   "calaverite": 1
+  },
+  "outputs": {
+   "gold": 1,
+   "tellurium": 2
+  },
+  "temperature": 600,
+  "max_temperature": 1200,
+  "type": "electrolysis"
+ },
+ {
+  "id": "patronite_reduction",
+  "inputs": {
+   "patronite": 1,
+   "hydrogen": 8
+  },
+  "outputs": {
+   "vanadium": 1,
+   "hydrogen_sulfide": 4
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "rheniite_reduction",
+  "inputs": {
+   "rheniite": 1,
+   "hydrogen": 4
+  },
+  "outputs": {
+   "rhenium": 1,
+   "hydrogen_sulfide": 2
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "linnaeite_reduction",
+  "inputs": {
+   "linnaeite": 1,
+   "hydrogen": 8
+  },
+  "outputs": {
+   "cobalt": 3,
+   "hydrogen_sulfide": 4
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "gallite_reduction",
+  "inputs": {
+   "gallite": 1,
+   "hydrogen": 4
+  },
+  "outputs": {
+   "copper": 1,
+   "gallium": 1,
+   "hydrogen_sulfide": 2
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "indite_reduction",
+  "inputs": {
+   "indite": 1,
+   "hydrogen": 8
+  },
+  "outputs": {
+   "iron": 1,
+   "indium": 2,
+   "hydrogen_sulfide": 4
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "argyrodite_reduction",
+  "inputs": {
+   "argyrodite": 1,
+   "hydrogen": 12
+  },
+  "outputs": {
+   "silver": 8,
+   "germanium": 1,
+   "hydrogen_sulfide": 6
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "arsenopyrite_reduction",
+  "inputs": {
+   "arsenopyrite": 1,
+   "hydrogen": 2
+  },
+  "outputs": {
+   "iron": 1,
+   "arsenic": 1,
+   "hydrogen_sulfide": 1
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "stibnite_reduction",
+  "inputs": {
+   "stibnite": 1,
+   "hydrogen": 6
+  },
+  "outputs": {
+   "antimony": 2,
+   "hydrogen_sulfide": 3
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "greenockite_reduction",
+  "inputs": {
+   "greenockite": 1,
+   "hydrogen": 2
+  },
+  "outputs": {
+   "cadmium": 1,
+   "hydrogen_sulfide": 1
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "lorandite_reduction",
+  "inputs": {
+   "lorandite": 1,
+   "hydrogen": 4
+  },
+  "outputs": {
+   "thallium": 1,
+   "arsenic": 1,
+   "hydrogen_sulfide": 2
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "laurite_reduction",
+  "inputs": {
+   "laurite": 1,
+   "hydrogen": 4
+  },
+  "outputs": {
+   "ruthenium": 1,
+   "hydrogen_sulfide": 2
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "bowieite_reduction",
+  "inputs": {
+   "bowieite": 1,
+   "hydrogen": 6
+  },
+  "outputs": {
+   "rhodium": 2,
+   "hydrogen_sulfide": 3
+  },
+  "temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "uranium_reduction",
+  "inputs": {
+   "uranium_dioxide": 1,
+   "calcium": 2
+  },
+  "outputs": {
+   "uranium": 1,
+   "calcium_oxide": 2
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "thorium_reduction",
+  "inputs": {
+   "thorianite": 1,
+   "calcium": 2
+  },
+  "outputs": {
+   "thorium": 1,
+   "calcium_oxide": 2
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "sassolite_dehydration",
+  "inputs": {
+   "sassolite": 2
+  },
+  "outputs": {
+   "boron_trioxide": 1,
+   "water": 3
+  },
+  "temperature": 450,
+  "type": "thermal"
+ },
+ {
+  "id": "decay_oganesson_294",
+  "inputs": {
+   "oganesson_294": 1
+  },
+  "outputs": {
+   "darmstadtium_278": 1,
+   "helium_4": 4
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_darmstadtium_278",
+  "inputs": {
+   "darmstadtium_278": 1
+  },
+  "outputs": {
+   "hassium_274": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_hassium_274",
+  "inputs": {
+   "hassium_274": 1
+  },
+  "outputs": {
+   "seaborgium_270": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_seaborgium_270",
+  "inputs": {
+   "seaborgium_270": 1
+  },
+  "outputs": {
+   "rutherfordium_266": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_rutherfordium_266",
+  "inputs": {
+   "rutherfordium_266": 1
+  },
+  "outputs": {
+   "nobelium_262": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_nobelium_262",
+  "inputs": {
+   "nobelium_262": 1
+  },
+  "outputs": {
+   "californium_254": 1,
+   "helium_4": 2
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_254",
+  "inputs": {
+   "californium_254": 1
+  },
+  "outputs": {
+   "curium_250": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_250",
+  "inputs": {
+   "curium_250": 1
+  },
+  "outputs": {
+   "plutonium_246": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_246",
+  "inputs": {
+   "plutonium_246": 1
+  },
+  "outputs": {
+   "curium_246": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_tennessine_293",
+  "inputs": {
+   "tennessine_293": 1
+  },
+  "outputs": {
+   "bohrium_273": 1,
+   "helium_4": 5
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_bohrium_273",
+  "inputs": {
+   "bohrium_273": 1
+  },
+  "outputs": {
+   "dubnium_269": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_dubnium_269",
+  "inputs": {
+   "dubnium_269": 1
+  },
+  "outputs": {
+   "lawrencium_265": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_lawrencium_265",
+  "inputs": {
+   "lawrencium_265": 1
+  },
+  "outputs": {
+   "mendelevium_261": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_mendelevium_261",
+  "inputs": {
+   "mendelevium_261": 1
+  },
+  "outputs": {
+   "einsteinium_257": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_einsteinium_257",
+  "inputs": {
+   "einsteinium_257": 1
+  },
+  "outputs": {
+   "fermium_257": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_fermium_257",
+  "inputs": {
+   "fermium_257": 1
+  },
+  "outputs": {
+   "californium_253": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_253",
+  "inputs": {
+   "californium_253": 1
+  },
+  "outputs": {
+   "einsteinium_253": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_livermorium_293",
+  "inputs": {
+   "livermorium_293": 1
+  },
+  "outputs": {
+   "flerovium_289": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_moscovium_288",
+  "inputs": {
+   "moscovium_288": 1
+  },
+  "outputs": {
+   "dubnium_268": 1,
+   "helium_4": 5
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_dubnium_268",
+  "inputs": {
+   "dubnium_268": 1
+  },
+  "outputs": {
+   "rutherfordium_268": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_rutherfordium_268",
+  "inputs": {
+   "rutherfordium_268": 1
+  },
+  "outputs": {
+   "nobelium_264": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_nobelium_264",
+  "inputs": {
+   "nobelium_264": 1
+  },
+  "outputs": {
+   "fermium_260": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_flerovium_289",
+  "inputs": {
+   "flerovium_289": 1
+  },
+  "outputs": {
+   "seaborgium_273": 1,
+   "helium_4": 4
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_nihonium_278",
+  "inputs": {
+   "nihonium_278": 1
+  },
+  "outputs": {
+   "lawrencium_258": 1,
+   "helium_4": 5
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_copernicium_277",
+  "inputs": {
+   "copernicium_277": 1
+  },
+  "outputs": {
+   "fermium_253": 1,
+   "helium_4": 6
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_fermium_253",
+  "inputs": {
+   "fermium_253": 1
+  },
+  "outputs": {
+   "einsteinium_253": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_roentgenium_272",
+  "inputs": {
+   "roentgenium_272": 1
+  },
+  "outputs": {
+   "dubnium_260": 1,
+   "helium_4": 3
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_darmstadtium_271",
+  "inputs": {
+   "darmstadtium_271": 1
+  },
+  "outputs": {
+   "seaborgium_263": 1,
+   "helium_4": 2
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_meitnerium_266",
+  "inputs": {
+   "meitnerium_266": 1
+  },
+  "outputs": {
+   "bohrium_262": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_hassium_265",
+  "inputs": {
+   "hassium_265": 1
+  },
+  "outputs": {
+   "rutherfordium_257": 1,
+   "helium_4": 2
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_bohrium_262",
+  "inputs": {
+   "bohrium_262": 1
+  },
+  "outputs": {
+   "fermium_250": 1,
+   "helium_4": 3
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_seaborgium_263",
+  "inputs": {
+   "seaborgium_263": 1
+  },
+  "outputs": {
+   "californium_251": 1,
+   "helium_4": 3
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_251",
+  "inputs": {
+   "californium_251": 1
+  },
+  "outputs": {
+   "curium_247": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_247",
+  "inputs": {
+   "curium_247": 1
+  },
+  "outputs": {
+   "americium_243": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_dubnium_260",
+  "inputs": {
+   "dubnium_260": 1
+  },
+  "outputs": {
+   "fermium_252": 1,
+   "helium_4": 2
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_fermium_252",
+  "inputs": {
+   "fermium_252": 1
+  },
+  "outputs": {
+   "californium_248": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_248",
+  "inputs": {
+   "californium_248": 1
+  },
+  "outputs": {
+   "curium_244": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_244",
+  "inputs": {
+   "curium_244": 1
+  },
+  "outputs": {
+   "plutonium_240": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_240",
+  "inputs": {
+   "plutonium_240": 1
+  },
+  "outputs": {
+   "uranium_236": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_uranium_236",
+  "inputs": {
+   "uranium_236": 1
+  },
+  "outputs": {
+   "thorium_232": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_rutherfordium_257",
+  "inputs": {
+   "rutherfordium_257": 1
+  },
+  "outputs": {
+   "californium_245": 1,
+   "helium_4": 3
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_lawrencium_258",
+  "inputs": {
+   "lawrencium_258": 1
+  },
+  "outputs": {
+   "californium_250": 1,
+   "helium_4": 2
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_250",
+  "inputs": {
+   "californium_250": 1
+  },
+  "outputs": {
+   "curium_246": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_nobelium_254",
+  "inputs": {
+   "nobelium_254": 1
+  },
+  "outputs": {
+   "fermium_250": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_mendelevium_256",
+  "inputs": {
+   "mendelevium_256": 1
+  },
+  "outputs": {
+   "californium_252": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_252",
+  "inputs": {
+   "californium_252": 1
+  },
+  "outputs": {
+   "curium_248": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_fermium_250",
+  "inputs": {
+   "fermium_250": 1
+  },
+  "outputs": {
+   "californium_246": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_246",
+  "inputs": {
+   "californium_246": 1
+  },
+  "outputs": {
+   "curium_242": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_einsteinium_253",
+  "inputs": {
+   "einsteinium_253": 1
+  },
+  "outputs": {
+   "berkelium_249": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_249",
+  "inputs": {
+   "californium_249": 1
+  },
+  "outputs": {
+   "curium_245": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_245",
+  "inputs": {
+   "curium_245": 1
+  },
+  "outputs": {
+   "plutonium_241": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_241",
+  "inputs": {
+   "plutonium_241": 1
+  },
+  "outputs": {
+   "americium_241": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_californium_245",
+  "inputs": {
+   "californium_245": 1
+  },
+  "outputs": {
+   "berkelium_245": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_berkelium_245",
+  "inputs": {
+   "berkelium_245": 1
+  },
+  "outputs": {
+   "curium_245": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_berkelium_249",
+  "inputs": {
+   "berkelium_249": 1
+  },
+  "outputs": {
+   "californium_249": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_berkelium_247",
+  "inputs": {
+   "berkelium_247": 1
+  },
+  "outputs": {
+   "americium_243": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_248",
+  "inputs": {
+   "curium_248": 1
+  },
+  "outputs": {
+   "plutonium_244": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_246",
+  "inputs": {
+   "curium_246": 1
+  },
+  "outputs": {
+   "plutonium_242": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_curium_242",
+  "inputs": {
+   "curium_242": 1
+  },
+  "outputs": {
+   "plutonium_238": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_americium_243",
+  "inputs": {
+   "americium_243": 1
+  },
+  "outputs": {
+   "neptunium_239": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_neptunium_239",
+  "inputs": {
+   "neptunium_239": 1
+  },
+  "outputs": {
+   "plutonium_239": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_americium_241",
+  "inputs": {
+   "americium_241": 1
+  },
+  "outputs": {
+   "neptunium_237": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_244",
+  "inputs": {
+   "plutonium_244": 1
+  },
+  "outputs": {
+   "plutonium_240": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_242",
+  "inputs": {
+   "plutonium_242": 1
+  },
+  "outputs": {
+   "uranium_238": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_239",
+  "inputs": {
+   "plutonium_239": 1
+  },
+  "outputs": {
+   "uranium_235": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_plutonium_238",
+  "inputs": {
+   "plutonium_238": 1
+  },
+  "outputs": {
+   "uranium_234": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_neptunium_237",
+  "inputs": {
+   "neptunium_237": 1
+  },
+  "outputs": {
+   "protactinium_233": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_uranium_238",
+  "inputs": {
+   "uranium_238": 1
+  },
+  "outputs": {
+   "thorium_234": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_234",
+  "inputs": {
+   "thorium_234": 1
+  },
+  "outputs": {
+   "uranium_234": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_uranium_235",
+  "inputs": {
+   "uranium_235": 1
+  },
+  "outputs": {
+   "thorium_231": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_231",
+  "inputs": {
+   "thorium_231": 1
+  },
+  "outputs": {
+   "protactinium_231": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_uranium_234",
+  "inputs": {
+   "uranium_234": 1
+  },
+  "outputs": {
+   "thorium_230": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_protactinium_233",
+  "inputs": {
+   "protactinium_233": 1
+  },
+  "outputs": {
+   "uranium_233": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_uranium_233",
+  "inputs": {
+   "uranium_233": 1
+  },
+  "outputs": {
+   "thorium_229": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_229",
+  "inputs": {
+   "thorium_229": 1
+  },
+  "outputs": {
+   "radium_225": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radium_225",
+  "inputs": {
+   "radium_225": 1
+  },
+  "outputs": {
+   "actinium_225": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_protactinium_231",
+  "inputs": {
+   "protactinium_231": 1
+  },
+  "outputs": {
+   "actinium_227": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_actinium_227",
+  "inputs": {
+   "actinium_227": 1
+  },
+  "outputs": {
+   "thorium_227": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_227",
+  "inputs": {
+   "thorium_227": 1
+  },
+  "outputs": {
+   "radium_223": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radium_223",
+  "inputs": {
+   "radium_223": 1
+  },
+  "outputs": {
+   "lead_207": 1,
+   "helium_4": 4
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_232",
+  "inputs": {
+   "thorium_232": 1
+  },
+  "outputs": {
+   "radium_228": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radium_228",
+  "inputs": {
+   "radium_228": 1
+  },
+  "outputs": {
+   "thorium_228": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_228",
+  "inputs": {
+   "thorium_228": 1
+  },
+  "outputs": {
+   "radium_224": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radium_224",
+  "inputs": {
+   "radium_224": 1
+  },
+  "outputs": {
+   "lead_208": 1,
+   "helium_4": 4
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_thorium_230",
+  "inputs": {
+   "thorium_230": 1
+  },
+  "outputs": {
+   "radium_226": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_actinium_225",
+  "inputs": {
+   "actinium_225": 1
+  },
+  "outputs": {
+   "bismuth_209": 1,
+   "helium_4": 4
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radium_226",
+  "inputs": {
+   "radium_226": 1
+  },
+  "outputs": {
+   "radon_222": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radon_222",
+  "inputs": {
+   "radon_222": 1
+  },
+  "outputs": {
+   "lead_210": 1,
+   "helium_4": 3
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_lead_210",
+  "inputs": {
+   "lead_210": 1
+  },
+  "outputs": {
+   "bismuth_210": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_bismuth_210",
+  "inputs": {
+   "bismuth_210": 1
+  },
+  "outputs": {
+   "polonium_210": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_francium_210",
+  "inputs": {
+   "francium_210": 1
+  },
+  "outputs": {
+   "polonium_206": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_polonium_206",
+  "inputs": {
+   "polonium_206": 1
+  },
+  "outputs": {
+   "bismuth_206": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_bismuth_206",
+  "inputs": {
+   "bismuth_206": 1
+  },
+  "outputs": {
+   "lead_206": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_radon_212",
+  "inputs": {
+   "radon_212": 1
+  },
+  "outputs": {
+   "polonium_208": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_polonium_208",
+  "inputs": {
+   "polonium_208": 1
+  },
+  "outputs": {
+   "lead_204": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_astatine_211",
+  "inputs": {
+   "astatine_211": 1
+  },
+  "outputs": {
+   "lead_207": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_polonium_210",
+  "inputs": {
+   "polonium_210": 1
+  },
+  "outputs": {
+   "lead_206": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_bismuth_209",
+  "inputs": {
+   "bismuth_209": 1
+  },
+  "outputs": {
+   "thallium_205": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_platinum_190",
+  "inputs": {
+   "platinum_190": 1
+  },
+  "outputs": {
+   "osmium_186": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_osmium_186",
+  "inputs": {
+   "osmium_186": 1
+  },
+  "outputs": {
+   "tungsten_182": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_osmium_184",
+  "inputs": {
+   "osmium_184": 1
+  },
+  "outputs": {
+   "tungsten_180": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_rhenium_187",
+  "inputs": {
+   "rhenium_187": 1
+  },
+  "outputs": {
+   "osmium_187": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_tungsten_180",
+  "inputs": {
+   "tungsten_180": 1
+  },
+  "outputs": {
+   "hafnium_176": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_hafnium_174",
+  "inputs": {
+   "hafnium_174": 1
+  },
+  "outputs": {
+   "ytterbium_170": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_lutetium_176",
+  "inputs": {
+   "lutetium_176": 1
+  },
+  "outputs": {
+   "hafnium_176": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_gadolinium_152",
+  "inputs": {
+   "gadolinium_152": 1
+  },
+  "outputs": {
+   "samarium_148": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_europium_151",
+  "inputs": {
+   "europium_151": 1
+  },
+  "outputs": {
+   "promethium_147": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_samarium_148",
+  "inputs": {
+   "samarium_148": 1
+  },
+  "outputs": {
+   "neodymium_144": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_samarium_147",
+  "inputs": {
+   "samarium_147": 1
+  },
+  "outputs": {
+   "neodymium_143": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_promethium_147",
+  "inputs": {
+   "promethium_147": 1
+  },
+  "outputs": {
+   "samarium_147": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_neodymium_144",
+  "inputs": {
+   "neodymium_144": 1
+  },
+  "outputs": {
+   "cerium_140": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_lanthanum_138",
+  "inputs": {
+   "lanthanum_138": 1
+  },
+  "outputs": {
+   "barium_138": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_caesium_137",
+  "inputs": {
+   "caesium_137": 1
+  },
+  "outputs": {
+   "barium_137": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_indium_115",
+  "inputs": {
+   "indium_115": 1
+  },
+  "outputs": {
+   "tin_115": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_cadmium_113",
+  "inputs": {
+   "cadmium_113": 1
+  },
+  "outputs": {
+   "indium_113": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_technetium_97",
+  "inputs": {
+   "technetium_97": 1
+  },
+  "outputs": {
+   "molybdenum_97": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_yttrium_100",
+  "inputs": {
+   "yttrium_100": 1
+  },
+  "outputs": {
+   "molybdenum_100": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_rubidium_96",
+  "inputs": {
+   "rubidium_96": 1
+  },
+  "outputs": {
+   "zirconium_96": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_rubidium_87",
+  "inputs": {
+   "rubidium_87": 1
+  },
+  "outputs": {
+   "strontium_87": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_cobalt_60",
+  "inputs": {
+   "cobalt_60": 1
+  },
+  "outputs": {
+   "nickel_60": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_vanadium_50",
+  "inputs": {
+   "vanadium_50": 1
+  },
+  "outputs": {
+   "titanium_50": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_calcium_48",
+  "inputs": {
+   "calcium_48": 1
+  },
+  "outputs": {
+   "scandium_48": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_scandium_48",
+  "inputs": {
+   "scandium_48": 1
+  },
+  "outputs": {
+   "titanium_48": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_potassium_40",
+  "inputs": {
+   "potassium_40": 1
+  },
+  "outputs": {
+   "calcium_40": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_carbon_14",
+  "inputs": {
+   "carbon_14": 1
+  },
+  "outputs": {
+   "nitrogen_14": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "decay_hydrogen_3",
+  "inputs": {
+   "hydrogen_3": 1
+  },
+  "outputs": {
+   "helium_3": 1
+  },
+  "temperature": 0,
+  "type": "decay"
+ },
+ {
+  "id": "accelerate_helium_3",
+  "inputs": {
+   "hydrogen_1": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "helium_3": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_helium_4",
+  "inputs": {
+   "hydrogen_2": 2
+  },
+  "outputs": {
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_carbon_12",
+  "inputs": {
+   "beryllium_9": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "carbon_12": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_neon_20",
+  "inputs": {
+   "oxygen_16": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "neon_20": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_krypton_84",
+  "inputs": {
+   "selenium_80": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "krypton_84": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_xenon_128",
+  "inputs": {
+   "tellurium_124": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "xenon_128": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_radon_212",
+  "inputs": {
+   "polonium_210": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "radon_212": 1,
+   "neutron": 2
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_technetium_97",
+  "inputs": {
+   "molybdenum_96": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "technetium_97": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_promethium_147",
+  "inputs": {
+   "neodymium_146": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "promethium_147": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_polonium_210",
+  "inputs": {
+   "bismuth_209": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "polonium_210": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_astatine_211",
+  "inputs": {
+   "bismuth_209": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "astatine_211": 1,
+   "neutron": 2
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_francium_210",
+  "inputs": {
+   "gold_197": 1,
+   "oxygen_18": 1
+  },
+  "outputs": {
+   "francium_210": 1,
+   "neutron": 5
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_actinium_225",
+  "inputs": {
+   "radium_226": 1,
+   "hydrogen_1": 1
+  },
+  "outputs": {
+   "actinium_225": 1,
+   "neutron": 2
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_protactinium_233",
+  "inputs": {
+   "thorium_232": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "protactinium_233": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_neptunium_237",
+  "inputs": {
+   "uranium_238": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "neptunium_237": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_plutonium_238",
+  "inputs": {
+   "neptunium_237": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "plutonium_238": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_plutonium_239",
+  "inputs": {
+   "uranium_238": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "plutonium_239": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_plutonium_242",
+  "inputs": {
+   "uranium_238": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "plutonium_242": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_plutonium_244",
+  "inputs": {
+   "plutonium_242": 1,
+   "neutron": 2
+  },
+  "outputs": {
+   "plutonium_244": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_americium_241",
+  "inputs": {
+   "plutonium_239": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "americium_241": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_americium_243",
+  "inputs": {
+   "plutonium_242": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "americium_243": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_curium_242",
+  "inputs": {
+   "plutonium_239": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "curium_242": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_curium_246",
+  "inputs": {
+   "plutonium_242": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "curium_246": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_curium_248",
+  "inputs": {
+   "plutonium_244": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "curium_248": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_berkelium_247",
+  "inputs": {
+   "americium_243": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "berkelium_247": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_berkelium_249",
+  "inputs": {
+   "curium_248": 1,
+   "hydrogen_2": 1
+  },
+  "outputs": {
+   "berkelium_249": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_californium_245",
+  "inputs": {
+   "curium_242": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "californium_245": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_californium_249",
+  "inputs": {
+   "curium_246": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "californium_249": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_einsteinium_253",
+  "inputs": {
+   "curium_248": 1,
+   "lithium_7": 1
+  },
+  "outputs": {
+   "einsteinium_253": 1,
+   "neutron": 2
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_fermium_250",
+  "inputs": {
+   "uranium_238": 1,
+   "oxygen_16": 1
+  },
+  "outputs": {
+   "fermium_250": 1,
+   "neutron": 4
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_mendelevium_256",
+  "inputs": {
+   "einsteinium_253": 1,
+   "helium_4": 1
+  },
+  "outputs": {
+   "mendelevium_256": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_nobelium_254",
+  "inputs": {
+   "curium_246": 1,
+   "carbon_12": 1
+  },
+  "outputs": {
+   "nobelium_254": 1,
+   "neutron": 4
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_lawrencium_258",
+  "inputs": {
+   "californium_249": 1,
+   "boron_11": 1
+  },
+  "outputs": {
+   "lawrencium_258": 1,
+   "neutron": 2
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_rutherfordium_257",
+  "inputs": {
+   "californium_249": 1,
+   "carbon_12": 1
+  },
+  "outputs": {
+   "rutherfordium_257": 1,
+   "neutron": 4
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_dubnium_260",
+  "inputs": {
+   "californium_249": 1,
+   "nitrogen_15": 1
+  },
+  "outputs": {
+   "dubnium_260": 1,
+   "neutron": 4
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_seaborgium_263",
+  "inputs": {
+   "californium_249": 1,
+   "oxygen_18": 1
+  },
+  "outputs": {
+   "seaborgium_263": 1,
+   "neutron": 4
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_bohrium_262",
+  "inputs": {
+   "bismuth_209": 1,
+   "chromium_54": 1
+  },
+  "outputs": {
+   "bohrium_262": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_hassium_265",
+  "inputs": {
+   "lead_208": 1,
+   "iron_58": 1
+  },
+  "outputs": {
+   "hassium_265": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_meitnerium_266",
+  "inputs": {
+   "bismuth_209": 1,
+   "iron_58": 1
+  },
+  "outputs": {
+   "meitnerium_266": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_darmstadtium_271",
+  "inputs": {
+   "lead_208": 1,
+   "nickel_64": 1
+  },
+  "outputs": {
+   "darmstadtium_271": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_roentgenium_272",
+  "inputs": {
+   "bismuth_209": 1,
+   "nickel_64": 1
+  },
+  "outputs": {
+   "roentgenium_272": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_copernicium_277",
+  "inputs": {
+   "lead_208": 1,
+   "zinc_70": 1
+  },
+  "outputs": {
+   "copernicium_277": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_nihonium_278",
+  "inputs": {
+   "bismuth_209": 1,
+   "zinc_70": 1
+  },
+  "outputs": {
+   "nihonium_278": 1,
+   "neutron": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_flerovium_289",
+  "inputs": {
+   "plutonium_244": 1,
+   "calcium_48": 1
+  },
+  "outputs": {
+   "flerovium_289": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_moscovium_288",
+  "inputs": {
+   "americium_243": 1,
+   "calcium_48": 1
+  },
+  "outputs": {
+   "moscovium_288": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_livermorium_293",
+  "inputs": {
+   "curium_248": 1,
+   "calcium_48": 1
+  },
+  "outputs": {
+   "livermorium_293": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_tennessine_293",
+  "inputs": {
+   "berkelium_249": 1,
+   "calcium_48": 1
+  },
+  "outputs": {
+   "tennessine_293": 1,
+   "neutron": 4
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "accelerate_oganesson_294",
+  "inputs": {
+   "californium_249": 1,
+   "calcium_48": 1
+  },
+  "outputs": {
+   "oganesson_294": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "activate_hydrogen_3",
+  "inputs": {
+   "lithium_6": 1,
+   "neutron": 1
+  },
+  "outputs": {
+   "hydrogen_3": 1,
+   "helium_4": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "activate_carbon_14",
+  "inputs": {
+   "nitrogen_14": 1,
+   "neutron": 1
+  },
+  "outputs": {
+   "carbon_14": 1,
+   "hydrogen_1": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "activate_cobalt_60",
+  "inputs": {
+   "cobalt_59": 1,
+   "neutron": 1
+  },
+  "outputs": {
+   "cobalt_60": 1
+  },
+  "temperature": 0,
+  "type": "accelerator"
+ },
+ {
+  "id": "fission_uranium_235",
+  "inputs": {
+   "uranium_235": 1,
+   "neutron": 1
+  },
+  "outputs": {
+   "caesium_137": 1,
+   "rubidium_96": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "fission"
+ },
+ {
+  "id": "fission_plutonium_239",
+  "inputs": {
+   "plutonium_239": 1,
+   "neutron": 1
+  },
+  "outputs": {
+   "caesium_137": 1,
+   "yttrium_100": 1,
+   "neutron": 3
+  },
+  "temperature": 0,
+  "type": "fission"
+ },
+ {
+  "id": "enrich_hydrogen_2",
+  "inputs": {
+   "hydrogen": 15
+  },
+  "outputs": {
+   "hydrogen_2": 1,
+   "hydrogen": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hydrogen_1",
+  "inputs": {
+   "hydrogen": 2
+  },
+  "outputs": {
+   "hydrogen_1": 1,
+   "hydrogen": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_helium_3",
+  "inputs": {
+   "helium": 15
+  },
+  "outputs": {
+   "helium_3": 1,
+   "helium": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_helium_4",
+  "inputs": {
+   "helium": 2
+  },
+  "outputs": {
+   "helium_4": 1,
+   "helium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lithium_6",
+  "inputs": {
+   "lithium": 21
+  },
+  "outputs": {
+   "lithium_6": 1,
+   "lithium": 20
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lithium_7",
+  "inputs": {
+   "lithium": 2
+  },
+  "outputs": {
+   "lithium_7": 1,
+   "lithium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_beryllium_9",
+  "inputs": {
+   "beryllium": 1
+  },
+  "outputs": {
+   "beryllium_9": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_boron_10",
+  "inputs": {
+   "boron": 5
+  },
+  "outputs": {
+   "boron_10": 1,
+   "boron": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_boron_11",
+  "inputs": {
+   "boron": 2
+  },
+  "outputs": {
+   "boron_11": 1,
+   "boron": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_carbon_13",
+  "inputs": {
+   "carbon": 94
+  },
+  "outputs": {
+   "carbon_13": 1,
+   "carbon": 93
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_carbon_12",
+  "inputs": {
+   "carbon": 2
+  },
+  "outputs": {
+   "carbon_12": 1,
+   "carbon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nitrogen_15",
+  "inputs": {
+   "nitrogen": 15
+  },
+  "outputs": {
+   "nitrogen_15": 1,
+   "nitrogen": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nitrogen_14",
+  "inputs": {
+   "nitrogen": 2
+  },
+  "outputs": {
+   "nitrogen_14": 1,
+   "nitrogen": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_oxygen_17",
+  "inputs": {
+   "oxygen": 15
+  },
+  "outputs": {
+   "oxygen_17": 1,
+   "oxygen": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_oxygen_18",
+  "inputs": {
+   "oxygen": 15
+  },
+  "outputs": {
+   "oxygen_18": 1,
+   "oxygen": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_oxygen_16",
+  "inputs": {
+   "oxygen": 2
+  },
+  "outputs": {
+   "oxygen_16": 1,
+   "oxygen": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_fluorine_19",
+  "inputs": {
+   "fluorine": 1
+  },
+  "outputs": {
+   "fluorine_19": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neon_21",
+  "inputs": {
+   "neon": 15
+  },
+  "outputs": {
+   "neon_21": 1,
+   "neon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neon_22",
+  "inputs": {
+   "neon": 11
+  },
+  "outputs": {
+   "neon_22": 1,
+   "neon": 10
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neon_20",
+  "inputs": {
+   "neon": 2
+  },
+  "outputs": {
+   "neon_20": 1,
+   "neon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_sodium_23",
+  "inputs": {
+   "sodium": 1
+  },
+  "outputs": {
+   "sodium_23": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_magnesium_25",
+  "inputs": {
+   "magnesium": 10
+  },
+  "outputs": {
+   "magnesium_25": 1,
+   "magnesium": 9
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_magnesium_26",
+  "inputs": {
+   "magnesium": 9
+  },
+  "outputs": {
+   "magnesium_26": 1,
+   "magnesium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_magnesium_24",
+  "inputs": {
+   "magnesium": 2
+  },
+  "outputs": {
+   "magnesium_24": 1,
+   "magnesium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_aluminium_27",
+  "inputs": {
+   "aluminium": 1
+  },
+  "outputs": {
+   "aluminium_27": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_silicon_30",
+  "inputs": {
+   "silicon": 33
+  },
+  "outputs": {
+   "silicon_30": 1,
+   "silicon": 32
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_silicon_29",
+  "inputs": {
+   "silicon": 21
+  },
+  "outputs": {
+   "silicon_29": 1,
+   "silicon": 20
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_silicon_28",
+  "inputs": {
+   "silicon": 2
+  },
+  "outputs": {
+   "silicon_28": 1,
+   "silicon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_phosphorus_31",
+  "inputs": {
+   "phosphorus": 1
+  },
+  "outputs": {
+   "phosphorus_31": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_sulfur_36",
+  "inputs": {
+   "sulfur": 128
+  },
+  "outputs": {
+   "sulfur_36": 1,
+   "sulfur": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_sulfur_33",
+  "inputs": {
+   "sulfur": 128
+  },
+  "outputs": {
+   "sulfur_33": 1,
+   "sulfur": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_sulfur_34",
+  "inputs": {
+   "sulfur": 23
+  },
+  "outputs": {
+   "sulfur_34": 1,
+   "sulfur": 22
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_sulfur_32",
+  "inputs": {
+   "sulfur": 2
+  },
+  "outputs": {
+   "sulfur_32": 1,
+   "sulfur": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_chlorine_37",
+  "inputs": {
+   "chlorine": 4
+  },
+  "outputs": {
+   "chlorine_37": 1,
+   "chlorine": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_chlorine_35",
+  "inputs": {
+   "chlorine": 2
+  },
+  "outputs": {
+   "chlorine_35": 1,
+   "chlorine": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_argon_38",
+  "inputs": {
+   "argon": 15
+  },
+  "outputs": {
+   "argon_38": 1,
+   "argon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_argon_36",
+  "inputs": {
+   "argon": 15
+  },
+  "outputs": {
+   "argon_36": 1,
+   "argon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_argon_40",
+  "inputs": {
+   "argon": 2
+  },
+  "outputs": {
+   "argon_40": 1,
+   "argon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_potassium_40",
+  "inputs": {
+   "potassium": 128
+  },
+  "outputs": {
+   "potassium_40": 1,
+   "potassium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_potassium_41",
+  "inputs": {
+   "potassium": 15
+  },
+  "outputs": {
+   "potassium_41": 1,
+   "potassium": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_potassium_39",
+  "inputs": {
+   "potassium": 2
+  },
+  "outputs": {
+   "potassium_39": 1,
+   "potassium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_calcium_46",
+  "inputs": {
+   "calcium": 128
+  },
+  "outputs": {
+   "calcium_46": 1,
+   "calcium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_calcium_43",
+  "inputs": {
+   "calcium": 128
+  },
+  "outputs": {
+   "calcium_43": 1,
+   "calcium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_calcium_48",
+  "inputs": {
+   "calcium": 128
+  },
+  "outputs": {
+   "calcium_48": 1,
+   "calcium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_calcium_42",
+  "inputs": {
+   "calcium": 128
+  },
+  "outputs": {
+   "calcium_42": 1,
+   "calcium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_calcium_44",
+  "inputs": {
+   "calcium": 48
+  },
+  "outputs": {
+   "calcium_44": 1,
+   "calcium": 47
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_calcium_40",
+  "inputs": {
+   "calcium": 2
+  },
+  "outputs": {
+   "calcium_40": 1,
+   "calcium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_scandium_45",
+  "inputs": {
+   "scandium": 1
+  },
+  "outputs": {
+   "scandium_45": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_titanium_50",
+  "inputs": {
+   "titanium": 19
+  },
+  "outputs": {
+   "titanium_50": 1,
+   "titanium": 18
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_titanium_49",
+  "inputs": {
+   "titanium": 18
+  },
+  "outputs": {
+   "titanium_49": 1,
+   "titanium": 17
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_titanium_47",
+  "inputs": {
+   "titanium": 13
+  },
+  "outputs": {
+   "titanium_47": 1,
+   "titanium": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_titanium_46",
+  "inputs": {
+   "titanium": 12
+  },
+  "outputs": {
+   "titanium_46": 1,
+   "titanium": 11
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_titanium_48",
+  "inputs": {
+   "titanium": 2
+  },
+  "outputs": {
+   "titanium_48": 1,
+   "titanium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_vanadium_50",
+  "inputs": {
+   "vanadium": 128
+  },
+  "outputs": {
+   "vanadium_50": 1,
+   "vanadium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_vanadium_51",
+  "inputs": {
+   "vanadium": 2
+  },
+  "outputs": {
+   "vanadium_51": 1,
+   "vanadium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_chromium_54",
+  "inputs": {
+   "chromium": 42
+  },
+  "outputs": {
+   "chromium_54": 1,
+   "chromium": 41
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_chromium_50",
+  "inputs": {
+   "chromium": 23
+  },
+  "outputs": {
+   "chromium_50": 1,
+   "chromium": 22
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_chromium_53",
+  "inputs": {
+   "chromium": 11
+  },
+  "outputs": {
+   "chromium_53": 1,
+   "chromium": 10
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_chromium_52",
+  "inputs": {
+   "chromium": 2
+  },
+  "outputs": {
+   "chromium_52": 1,
+   "chromium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_manganese_55",
+  "inputs": {
+   "manganese": 1
+  },
+  "outputs": {
+   "manganese_55": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iron_58",
+  "inputs": {
+   "iron": 128
+  },
+  "outputs": {
+   "iron_58": 1,
+   "iron": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iron_57",
+  "inputs": {
+   "iron": 47
+  },
+  "outputs": {
+   "iron_57": 1,
+   "iron": 46
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iron_54",
+  "inputs": {
+   "iron": 17
+  },
+  "outputs": {
+   "iron_54": 1,
+   "iron": 16
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iron_56",
+  "inputs": {
+   "iron": 2
+  },
+  "outputs": {
+   "iron_56": 1,
+   "iron": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cobalt_59",
+  "inputs": {
+   "cobalt": 1
+  },
+  "outputs": {
+   "cobalt_59": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nickel_64",
+  "inputs": {
+   "nickel": 108
+  },
+  "outputs": {
+   "nickel_64": 1,
+   "nickel": 107
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nickel_61",
+  "inputs": {
+   "nickel": 88
+  },
+  "outputs": {
+   "nickel_61": 1,
+   "nickel": 87
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nickel_62",
+  "inputs": {
+   "nickel": 28
+  },
+  "outputs": {
+   "nickel_62": 1,
+   "nickel": 27
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nickel_60",
+  "inputs": {
+   "nickel": 4
+  },
+  "outputs": {
+   "nickel_60": 1,
+   "nickel": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_nickel_58",
+  "inputs": {
+   "nickel": 2
+  },
+  "outputs": {
+   "nickel_58": 1,
+   "nickel": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_copper_65",
+  "inputs": {
+   "copper": 3
+  },
+  "outputs": {
+   "copper_65": 1,
+   "copper": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_copper_63",
+  "inputs": {
+   "copper": 2
+  },
+  "outputs": {
+   "copper_63": 1,
+   "copper": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zinc_70",
+  "inputs": {
+   "zinc": 128
+  },
+  "outputs": {
+   "zinc_70": 1,
+   "zinc": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zinc_67",
+  "inputs": {
+   "zinc": 25
+  },
+  "outputs": {
+   "zinc_67": 1,
+   "zinc": 24
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zinc_68",
+  "inputs": {
+   "zinc": 5
+  },
+  "outputs": {
+   "zinc_68": 1,
+   "zinc": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zinc_66",
+  "inputs": {
+   "zinc": 4
+  },
+  "outputs": {
+   "zinc_66": 1,
+   "zinc": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zinc_64",
+  "inputs": {
+   "zinc": 2
+  },
+  "outputs": {
+   "zinc_64": 1,
+   "zinc": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gallium_71",
+  "inputs": {
+   "gallium": 3
+  },
+  "outputs": {
+   "gallium_71": 1,
+   "gallium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gallium_69",
+  "inputs": {
+   "gallium": 2
+  },
+  "outputs": {
+   "gallium_69": 1,
+   "gallium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_germanium_76",
+  "inputs": {
+   "germanium": 13
+  },
+  "outputs": {
+   "germanium_76": 1,
+   "germanium": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_germanium_73",
+  "inputs": {
+   "germanium": 13
+  },
+  "outputs": {
+   "germanium_73": 1,
+   "germanium": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_germanium_70",
+  "inputs": {
+   "germanium": 5
+  },
+  "outputs": {
+   "germanium_70": 1,
+   "germanium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_germanium_72",
+  "inputs": {
+   "germanium": 4
+  },
+  "outputs": {
+   "germanium_72": 1,
+   "germanium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_germanium_74",
+  "inputs": {
+   "germanium": 3
+  },
+  "outputs": {
+   "germanium_74": 1,
+   "germanium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_arsenic_75",
+  "inputs": {
+   "arsenic": 1
+  },
+  "outputs": {
+   "arsenic_75": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_selenium_74",
+  "inputs": {
+   "selenium": 116
+  },
+  "outputs": {
+   "selenium_74": 1,
+   "selenium": 115
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_selenium_77",
+  "inputs": {
+   "selenium": 13
+  },
+  "outputs": {
+   "selenium_77": 1,
+   "selenium": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_selenium_82",
+  "inputs": {
+   "selenium": 11
+  },
+  "outputs": {
+   "selenium_82": 1,
+   "selenium": 10
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_selenium_76",
+  "inputs": {
+   "selenium": 11
+  },
+  "outputs": {
+   "selenium_76": 1,
+   "selenium": 10
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_selenium_78",
+  "inputs": {
+   "selenium": 4
+  },
+  "outputs": {
+   "selenium_78": 1,
+   "selenium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_selenium_80",
+  "inputs": {
+   "selenium": 2
+  },
+  "outputs": {
+   "selenium_80": 1,
+   "selenium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_bromine_81",
+  "inputs": {
+   "bromine": 2
+  },
+  "outputs": {
+   "bromine_81": 1,
+   "bromine": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_bromine_79",
+  "inputs": {
+   "bromine": 2
+  },
+  "outputs": {
+   "bromine_79": 1,
+   "bromine": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_krypton_78",
+  "inputs": {
+   "krypton": 15
+  },
+  "outputs": {
+   "krypton_78": 1,
+   "krypton": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_krypton_80",
+  "inputs": {
+   "krypton": 15
+  },
+  "outputs": {
+   "krypton_80": 1,
+   "krypton": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_krypton_83",
+  "inputs": {
+   "krypton": 9
+  },
+  "outputs": {
+   "krypton_83": 1,
+   "krypton": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_krypton_82",
+  "inputs": {
+   "krypton": 9
+  },
+  "outputs": {
+   "krypton_82": 1,
+   "krypton": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_krypton_86",
+  "inputs": {
+   "krypton": 6
+  },
+  "outputs": {
+   "krypton_86": 1,
+   "krypton": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_krypton_84",
+  "inputs": {
+   "krypton": 2
+  },
+  "outputs": {
+   "krypton_84": 1,
+   "krypton": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_rubidium_87",
+  "inputs": {
+   "rubidium": 4
+  },
+  "outputs": {
+   "rubidium_87": 1,
+   "rubidium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_rubidium_85",
+  "inputs": {
+   "rubidium": 2
+  },
+  "outputs": {
+   "rubidium_85": 1,
+   "rubidium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_strontium_84",
+  "inputs": {
+   "strontium": 128
+  },
+  "outputs": {
+   "strontium_84": 1,
+   "strontium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_strontium_87",
+  "inputs": {
+   "strontium": 14
+  },
+  "outputs": {
+   "strontium_87": 1,
+   "strontium": 13
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_strontium_86",
+  "inputs": {
+   "strontium": 10
+  },
+  "outputs": {
+   "strontium_86": 1,
+   "strontium": 9
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_strontium_88",
+  "inputs": {
+   "strontium": 2
+  },
+  "outputs": {
+   "strontium_88": 1,
+   "strontium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_yttrium_89",
+  "inputs": {
+   "yttrium": 1
+  },
+  "outputs": {
+   "yttrium_89": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zirconium_96",
+  "inputs": {
+   "zirconium": 36
+  },
+  "outputs": {
+   "zirconium_96": 1,
+   "zirconium": 35
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zirconium_91",
+  "inputs": {
+   "zirconium": 9
+  },
+  "outputs": {
+   "zirconium_91": 1,
+   "zirconium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zirconium_92",
+  "inputs": {
+   "zirconium": 6
+  },
+  "outputs": {
+   "zirconium_92": 1,
+   "zirconium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zirconium_94",
+  "inputs": {
+   "zirconium": 6
+  },
+  "outputs": {
+   "zirconium_94": 1,
+   "zirconium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_zirconium_90",
+  "inputs": {
+   "zirconium": 2
+  },
+  "outputs": {
+   "zirconium_90": 1,
+   "zirconium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_niobium_93",
+  "inputs": {
+   "niobium": 1
+  },
+  "outputs": {
+   "niobium_93": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_94",
+  "inputs": {
+   "molybdenum": 11
+  },
+  "outputs": {
+   "molybdenum_94": 1,
+   "molybdenum": 10
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_97",
+  "inputs": {
+   "molybdenum": 10
+  },
+  "outputs": {
+   "molybdenum_97": 1,
+   "molybdenum": 9
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_100",
+  "inputs": {
+   "molybdenum": 10
+  },
+  "outputs": {
+   "molybdenum_100": 1,
+   "molybdenum": 9
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_92",
+  "inputs": {
+   "molybdenum": 7
+  },
+  "outputs": {
+   "molybdenum_92": 1,
+   "molybdenum": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_95",
+  "inputs": {
+   "molybdenum": 6
+  },
+  "outputs": {
+   "molybdenum_95": 1,
+   "molybdenum": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_96",
+  "inputs": {
+   "molybdenum": 6
+  },
+  "outputs": {
+   "molybdenum_96": 1,
+   "molybdenum": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_molybdenum_98",
+  "inputs": {
+   "molybdenum": 4
+  },
+  "outputs": {
+   "molybdenum_98": 1,
+   "molybdenum": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_98",
+  "inputs": {
+   "ruthenium": 53
+  },
+  "outputs": {
+   "ruthenium_98": 1,
+   "ruthenium": 52
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_96",
+  "inputs": {
+   "ruthenium": 18
+  },
+  "outputs": {
+   "ruthenium_96": 1,
+   "ruthenium": 17
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_100",
+  "inputs": {
+   "ruthenium": 8
+  },
+  "outputs": {
+   "ruthenium_100": 1,
+   "ruthenium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_99",
+  "inputs": {
+   "ruthenium": 8
+  },
+  "outputs": {
+   "ruthenium_99": 1,
+   "ruthenium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_101",
+  "inputs": {
+   "ruthenium": 6
+  },
+  "outputs": {
+   "ruthenium_101": 1,
+   "ruthenium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_104",
+  "inputs": {
+   "ruthenium": 5
+  },
+  "outputs": {
+   "ruthenium_104": 1,
+   "ruthenium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ruthenium_102",
+  "inputs": {
+   "ruthenium": 3
+  },
+  "outputs": {
+   "ruthenium_102": 1,
+   "ruthenium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_rhodium_103",
+  "inputs": {
+   "rhodium": 1
+  },
+  "outputs": {
+   "rhodium_103": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_palladium_102",
+  "inputs": {
+   "palladium": 98
+  },
+  "outputs": {
+   "palladium_102": 1,
+   "palladium": 97
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_palladium_104",
+  "inputs": {
+   "palladium": 9
+  },
+  "outputs": {
+   "palladium_104": 1,
+   "palladium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_palladium_110",
+  "inputs": {
+   "palladium": 9
+  },
+  "outputs": {
+   "palladium_110": 1,
+   "palladium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_palladium_105",
+  "inputs": {
+   "palladium": 4
+  },
+  "outputs": {
+   "palladium_105": 1,
+   "palladium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_palladium_108",
+  "inputs": {
+   "palladium": 4
+  },
+  "outputs": {
+   "palladium_108": 1,
+   "palladium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_palladium_106",
+  "inputs": {
+   "palladium": 4
+  },
+  "outputs": {
+   "palladium_106": 1,
+   "palladium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_silver_109",
+  "inputs": {
+   "silver": 2
+  },
+  "outputs": {
+   "silver_109": 1,
+   "silver": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_silver_107",
+  "inputs": {
+   "silver": 2
+  },
+  "outputs": {
+   "silver_107": 1,
+   "silver": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_108",
+  "inputs": {
+   "cadmium": 113
+  },
+  "outputs": {
+   "cadmium_108": 1,
+   "cadmium": 112
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_106",
+  "inputs": {
+   "cadmium": 80
+  },
+  "outputs": {
+   "cadmium_106": 1,
+   "cadmium": 79
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_116",
+  "inputs": {
+   "cadmium": 13
+  },
+  "outputs": {
+   "cadmium_116": 1,
+   "cadmium": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_113",
+  "inputs": {
+   "cadmium": 8
+  },
+  "outputs": {
+   "cadmium_113": 1,
+   "cadmium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_110",
+  "inputs": {
+   "cadmium": 8
+  },
+  "outputs": {
+   "cadmium_110": 1,
+   "cadmium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_111",
+  "inputs": {
+   "cadmium": 8
+  },
+  "outputs": {
+   "cadmium_111": 1,
+   "cadmium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_112",
+  "inputs": {
+   "cadmium": 4
+  },
+  "outputs": {
+   "cadmium_112": 1,
+   "cadmium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cadmium_114",
+  "inputs": {
+   "cadmium": 3
+  },
+  "outputs": {
+   "cadmium_114": 1,
+   "cadmium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_indium_113",
+  "inputs": {
+   "indium": 23
+  },
+  "outputs": {
+   "indium_113": 1,
+   "indium": 22
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_indium_115",
+  "inputs": {
+   "indium": 2
+  },
+  "outputs": {
+   "indium_115": 1,
+   "indium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_115",
+  "inputs": {
+   "tin": 128
+  },
+  "outputs": {
+   "tin_115": 1,
+   "tin": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_114",
+  "inputs": {
+   "tin": 128
+  },
+  "outputs": {
+   "tin_114": 1,
+   "tin": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_112",
+  "inputs": {
+   "tin": 103
+  },
+  "outputs": {
+   "tin_112": 1,
+   "tin": 102
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_122",
+  "inputs": {
+   "tin": 22
+  },
+  "outputs": {
+   "tin_122": 1,
+   "tin": 21
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_124",
+  "inputs": {
+   "tin": 17
+  },
+  "outputs": {
+   "tin_124": 1,
+   "tin": 16
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_117",
+  "inputs": {
+   "tin": 13
+  },
+  "outputs": {
+   "tin_117": 1,
+   "tin": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_119",
+  "inputs": {
+   "tin": 12
+  },
+  "outputs": {
+   "tin_119": 1,
+   "tin": 11
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_116",
+  "inputs": {
+   "tin": 7
+  },
+  "outputs": {
+   "tin_116": 1,
+   "tin": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_118",
+  "inputs": {
+   "tin": 4
+  },
+  "outputs": {
+   "tin_118": 1,
+   "tin": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tin_120",
+  "inputs": {
+   "tin": 3
+  },
+  "outputs": {
+   "tin_120": 1,
+   "tin": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_antimony_123",
+  "inputs": {
+   "antimony": 2
+  },
+  "outputs": {
+   "antimony_123": 1,
+   "antimony": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_antimony_121",
+  "inputs": {
+   "antimony": 2
+  },
+  "outputs": {
+   "antimony_121": 1,
+   "antimony": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_120",
+  "inputs": {
+   "tellurium": 128
+  },
+  "outputs": {
+   "tellurium_120": 1,
+   "tellurium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_123",
+  "inputs": {
+   "tellurium": 112
+  },
+  "outputs": {
+   "tellurium_123": 1,
+   "tellurium": 111
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_122",
+  "inputs": {
+   "tellurium": 39
+  },
+  "outputs": {
+   "tellurium_122": 1,
+   "tellurium": 38
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_124",
+  "inputs": {
+   "tellurium": 21
+  },
+  "outputs": {
+   "tellurium_124": 1,
+   "tellurium": 20
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_125",
+  "inputs": {
+   "tellurium": 14
+  },
+  "outputs": {
+   "tellurium_125": 1,
+   "tellurium": 13
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_126",
+  "inputs": {
+   "tellurium": 5
+  },
+  "outputs": {
+   "tellurium_126": 1,
+   "tellurium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_128",
+  "inputs": {
+   "tellurium": 3
+  },
+  "outputs": {
+   "tellurium_128": 1,
+   "tellurium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tellurium_130",
+  "inputs": {
+   "tellurium": 3
+  },
+  "outputs": {
+   "tellurium_130": 1,
+   "tellurium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iodine_127",
+  "inputs": {
+   "iodine": 1
+  },
+  "outputs": {
+   "iodine_127": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_126",
+  "inputs": {
+   "xenon": 15
+  },
+  "outputs": {
+   "xenon_126": 1,
+   "xenon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_124",
+  "inputs": {
+   "xenon": 15
+  },
+  "outputs": {
+   "xenon_124": 1,
+   "xenon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_128",
+  "inputs": {
+   "xenon": 15
+  },
+  "outputs": {
+   "xenon_128": 1,
+   "xenon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_130",
+  "inputs": {
+   "xenon": 15
+  },
+  "outputs": {
+   "xenon_130": 1,
+   "xenon": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_136",
+  "inputs": {
+   "xenon": 11
+  },
+  "outputs": {
+   "xenon_136": 1,
+   "xenon": 10
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_134",
+  "inputs": {
+   "xenon": 10
+  },
+  "outputs": {
+   "xenon_134": 1,
+   "xenon": 9
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_131",
+  "inputs": {
+   "xenon": 5
+  },
+  "outputs": {
+   "xenon_131": 1,
+   "xenon": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_129",
+  "inputs": {
+   "xenon": 4
+  },
+  "outputs": {
+   "xenon_129": 1,
+   "xenon": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_xenon_132",
+  "inputs": {
+   "xenon": 4
+  },
+  "outputs": {
+   "xenon_132": 1,
+   "xenon": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_caesium_133",
+  "inputs": {
+   "caesium": 1
+  },
+  "outputs": {
+   "caesium_133": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_132",
+  "inputs": {
+   "barium": 128
+  },
+  "outputs": {
+   "barium_132": 1,
+   "barium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_130",
+  "inputs": {
+   "barium": 128
+  },
+  "outputs": {
+   "barium_130": 1,
+   "barium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_134",
+  "inputs": {
+   "barium": 41
+  },
+  "outputs": {
+   "barium_134": 1,
+   "barium": 40
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_135",
+  "inputs": {
+   "barium": 15
+  },
+  "outputs": {
+   "barium_135": 1,
+   "barium": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_136",
+  "inputs": {
+   "barium": 13
+  },
+  "outputs": {
+   "barium_136": 1,
+   "barium": 12
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_137",
+  "inputs": {
+   "barium": 9
+  },
+  "outputs": {
+   "barium_137": 1,
+   "barium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_barium_138",
+  "inputs": {
+   "barium": 2
+  },
+  "outputs": {
+   "barium_138": 1,
+   "barium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lanthanum_138",
+  "inputs": {
+   "lanthanum": 128
+  },
+  "outputs": {
+   "lanthanum_138": 1,
+   "lanthanum": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lanthanum_139",
+  "inputs": {
+   "lanthanum": 2
+  },
+  "outputs": {
+   "lanthanum_139": 1,
+   "lanthanum": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cerium_136",
+  "inputs": {
+   "cerium": 128
+  },
+  "outputs": {
+   "cerium_136": 1,
+   "cerium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cerium_138",
+  "inputs": {
+   "cerium": 128
+  },
+  "outputs": {
+   "cerium_138": 1,
+   "cerium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cerium_142",
+  "inputs": {
+   "cerium": 9
+  },
+  "outputs": {
+   "cerium_142": 1,
+   "cerium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_cerium_140",
+  "inputs": {
+   "cerium": 2
+  },
+  "outputs": {
+   "cerium_140": 1,
+   "cerium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_praseodymium_141",
+  "inputs": {
+   "praseodymium": 1
+  },
+  "outputs": {
+   "praseodymium_141": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_150",
+  "inputs": {
+   "neodymium": 18
+  },
+  "outputs": {
+   "neodymium_150": 1,
+   "neodymium": 17
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_148",
+  "inputs": {
+   "neodymium": 17
+  },
+  "outputs": {
+   "neodymium_148": 1,
+   "neodymium": 16
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_145",
+  "inputs": {
+   "neodymium": 12
+  },
+  "outputs": {
+   "neodymium_145": 1,
+   "neodymium": 11
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_143",
+  "inputs": {
+   "neodymium": 8
+  },
+  "outputs": {
+   "neodymium_143": 1,
+   "neodymium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_146",
+  "inputs": {
+   "neodymium": 6
+  },
+  "outputs": {
+   "neodymium_146": 1,
+   "neodymium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_144",
+  "inputs": {
+   "neodymium": 4
+  },
+  "outputs": {
+   "neodymium_144": 1,
+   "neodymium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_neodymium_142",
+  "inputs": {
+   "neodymium": 4
+  },
+  "outputs": {
+   "neodymium_142": 1,
+   "neodymium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_144",
+  "inputs": {
+   "samarium": 32
+  },
+  "outputs": {
+   "samarium_144": 1,
+   "samarium": 31
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_150",
+  "inputs": {
+   "samarium": 14
+  },
+  "outputs": {
+   "samarium_150": 1,
+   "samarium": 13
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_148",
+  "inputs": {
+   "samarium": 9
+  },
+  "outputs": {
+   "samarium_148": 1,
+   "samarium": 8
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_149",
+  "inputs": {
+   "samarium": 7
+  },
+  "outputs": {
+   "samarium_149": 1,
+   "samarium": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_147",
+  "inputs": {
+   "samarium": 7
+  },
+  "outputs": {
+   "samarium_147": 1,
+   "samarium": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_154",
+  "inputs": {
+   "samarium": 4
+  },
+  "outputs": {
+   "samarium_154": 1,
+   "samarium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_samarium_152",
+  "inputs": {
+   "samarium": 4
+  },
+  "outputs": {
+   "samarium_152": 1,
+   "samarium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_europium_151",
+  "inputs": {
+   "europium": 2
+  },
+  "outputs": {
+   "europium_151": 1,
+   "europium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_europium_153",
+  "inputs": {
+   "europium": 2
+  },
+  "outputs": {
+   "europium_153": 1,
+   "europium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_152",
+  "inputs": {
+   "gadolinium": 128
+  },
+  "outputs": {
+   "gadolinium_152": 1,
+   "gadolinium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_154",
+  "inputs": {
+   "gadolinium": 46
+  },
+  "outputs": {
+   "gadolinium_154": 1,
+   "gadolinium": 45
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_155",
+  "inputs": {
+   "gadolinium": 7
+  },
+  "outputs": {
+   "gadolinium_155": 1,
+   "gadolinium": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_157",
+  "inputs": {
+   "gadolinium": 6
+  },
+  "outputs": {
+   "gadolinium_157": 1,
+   "gadolinium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_156",
+  "inputs": {
+   "gadolinium": 5
+  },
+  "outputs": {
+   "gadolinium_156": 1,
+   "gadolinium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_160",
+  "inputs": {
+   "gadolinium": 5
+  },
+  "outputs": {
+   "gadolinium_160": 1,
+   "gadolinium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gadolinium_158",
+  "inputs": {
+   "gadolinium": 4
+  },
+  "outputs": {
+   "gadolinium_158": 1,
+   "gadolinium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_terbium_159",
+  "inputs": {
+   "terbium": 1
+  },
+  "outputs": {
+   "terbium_159": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_156",
+  "inputs": {
+   "dysprosium": 128
+  },
+  "outputs": {
+   "dysprosium_156": 1,
+   "dysprosium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_158",
+  "inputs": {
+   "dysprosium": 128
+  },
+  "outputs": {
+   "dysprosium_158": 1,
+   "dysprosium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_160",
+  "inputs": {
+   "dysprosium": 43
+  },
+  "outputs": {
+   "dysprosium_160": 1,
+   "dysprosium": 42
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_161",
+  "inputs": {
+   "dysprosium": 5
+  },
+  "outputs": {
+   "dysprosium_161": 1,
+   "dysprosium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_163",
+  "inputs": {
+   "dysprosium": 4
+  },
+  "outputs": {
+   "dysprosium_163": 1,
+   "dysprosium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_162",
+  "inputs": {
+   "dysprosium": 4
+  },
+  "outputs": {
+   "dysprosium_162": 1,
+   "dysprosium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_dysprosium_164",
+  "inputs": {
+   "dysprosium": 4
+  },
+  "outputs": {
+   "dysprosium_164": 1,
+   "dysprosium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_holmium_165",
+  "inputs": {
+   "holmium": 1
+  },
+  "outputs": {
+   "holmium_165": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_erbium_162",
+  "inputs": {
+   "erbium": 128
+  },
+  "outputs": {
+   "erbium_162": 1,
+   "erbium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_erbium_164",
+  "inputs": {
+   "erbium": 62
+  },
+  "outputs": {
+   "erbium_164": 1,
+   "erbium": 61
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_erbium_170",
+  "inputs": {
+   "erbium": 7
+  },
+  "outputs": {
+   "erbium_170": 1,
+   "erbium": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_erbium_167",
+  "inputs": {
+   "erbium": 4
+  },
+  "outputs": {
+   "erbium_167": 1,
+   "erbium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_erbium_168",
+  "inputs": {
+   "erbium": 4
+  },
+  "outputs": {
+   "erbium_168": 1,
+   "erbium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_erbium_166",
+  "inputs": {
+   "erbium": 3
+  },
+  "outputs": {
+   "erbium_166": 1,
+   "erbium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_thulium_169",
+  "inputs": {
+   "thulium": 1
+  },
+  "outputs": {
+   "thulium_169": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_168",
+  "inputs": {
+   "ytterbium": 128
+  },
+  "outputs": {
+   "ytterbium_168": 1,
+   "ytterbium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_170",
+  "inputs": {
+   "ytterbium": 34
+  },
+  "outputs": {
+   "ytterbium_170": 1,
+   "ytterbium": 33
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_176",
+  "inputs": {
+   "ytterbium": 8
+  },
+  "outputs": {
+   "ytterbium_176": 1,
+   "ytterbium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_171",
+  "inputs": {
+   "ytterbium": 7
+  },
+  "outputs": {
+   "ytterbium_171": 1,
+   "ytterbium": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_173",
+  "inputs": {
+   "ytterbium": 6
+  },
+  "outputs": {
+   "ytterbium_173": 1,
+   "ytterbium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_172",
+  "inputs": {
+   "ytterbium": 5
+  },
+  "outputs": {
+   "ytterbium_172": 1,
+   "ytterbium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_ytterbium_174",
+  "inputs": {
+   "ytterbium": 3
+  },
+  "outputs": {
+   "ytterbium_174": 1,
+   "ytterbium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lutetium_176",
+  "inputs": {
+   "lutetium": 38
+  },
+  "outputs": {
+   "lutetium_176": 1,
+   "lutetium": 37
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lutetium_175",
+  "inputs": {
+   "lutetium": 2
+  },
+  "outputs": {
+   "lutetium_175": 1,
+   "lutetium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hafnium_174",
+  "inputs": {
+   "hafnium": 128
+  },
+  "outputs": {
+   "hafnium_174": 1,
+   "hafnium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hafnium_176",
+  "inputs": {
+   "hafnium": 19
+  },
+  "outputs": {
+   "hafnium_176": 1,
+   "hafnium": 18
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hafnium_179",
+  "inputs": {
+   "hafnium": 7
+  },
+  "outputs": {
+   "hafnium_179": 1,
+   "hafnium": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hafnium_177",
+  "inputs": {
+   "hafnium": 5
+  },
+  "outputs": {
+   "hafnium_177": 1,
+   "hafnium": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hafnium_178",
+  "inputs": {
+   "hafnium": 4
+  },
+  "outputs": {
+   "hafnium_178": 1,
+   "hafnium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_hafnium_180",
+  "inputs": {
+   "hafnium": 3
+  },
+  "outputs": {
+   "hafnium_180": 1,
+   "hafnium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tantalum_181",
+  "inputs": {
+   "tantalum": 1
+  },
+  "outputs": {
+   "tantalum_181": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tungsten_180",
+  "inputs": {
+   "tungsten": 128
+  },
+  "outputs": {
+   "tungsten_180": 1,
+   "tungsten": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tungsten_183",
+  "inputs": {
+   "tungsten": 7
+  },
+  "outputs": {
+   "tungsten_183": 1,
+   "tungsten": 6
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tungsten_182",
+  "inputs": {
+   "tungsten": 4
+  },
+  "outputs": {
+   "tungsten_182": 1,
+   "tungsten": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tungsten_186",
+  "inputs": {
+   "tungsten": 4
+  },
+  "outputs": {
+   "tungsten_186": 1,
+   "tungsten": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_tungsten_184",
+  "inputs": {
+   "tungsten": 3
+  },
+  "outputs": {
+   "tungsten_184": 1,
+   "tungsten": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_rhenium_185",
+  "inputs": {
+   "rhenium": 3
+  },
+  "outputs": {
+   "rhenium_185": 1,
+   "rhenium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_rhenium_187",
+  "inputs": {
+   "rhenium": 2
+  },
+  "outputs": {
+   "rhenium_187": 1,
+   "rhenium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_184",
+  "inputs": {
+   "osmium": 128
+  },
+  "outputs": {
+   "osmium_184": 1,
+   "osmium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_186",
+  "inputs": {
+   "osmium": 63
+  },
+  "outputs": {
+   "osmium_186": 1,
+   "osmium": 62
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_187",
+  "inputs": {
+   "osmium": 51
+  },
+  "outputs": {
+   "osmium_187": 1,
+   "osmium": 50
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_188",
+  "inputs": {
+   "osmium": 8
+  },
+  "outputs": {
+   "osmium_188": 1,
+   "osmium": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_189",
+  "inputs": {
+   "osmium": 6
+  },
+  "outputs": {
+   "osmium_189": 1,
+   "osmium": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_190",
+  "inputs": {
+   "osmium": 4
+  },
+  "outputs": {
+   "osmium_190": 1,
+   "osmium": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_osmium_192",
+  "inputs": {
+   "osmium": 2
+  },
+  "outputs": {
+   "osmium_192": 1,
+   "osmium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iridium_191",
+  "inputs": {
+   "iridium": 3
+  },
+  "outputs": {
+   "iridium_191": 1,
+   "iridium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_iridium_193",
+  "inputs": {
+   "iridium": 2
+  },
+  "outputs": {
+   "iridium_193": 1,
+   "iridium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_platinum_190",
+  "inputs": {
+   "platinum": 128
+  },
+  "outputs": {
+   "platinum_190": 1,
+   "platinum": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_platinum_192",
+  "inputs": {
+   "platinum": 128
+  },
+  "outputs": {
+   "platinum_192": 1,
+   "platinum": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_platinum_198",
+  "inputs": {
+   "platinum": 14
+  },
+  "outputs": {
+   "platinum_198": 1,
+   "platinum": 13
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_platinum_196",
+  "inputs": {
+   "platinum": 4
+  },
+  "outputs": {
+   "platinum_196": 1,
+   "platinum": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_platinum_194",
+  "inputs": {
+   "platinum": 3
+  },
+  "outputs": {
+   "platinum_194": 1,
+   "platinum": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_platinum_195",
+  "inputs": {
+   "platinum": 3
+  },
+  "outputs": {
+   "platinum_195": 1,
+   "platinum": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_gold_197",
+  "inputs": {
+   "gold": 1
+  },
+  "outputs": {
+   "gold_197": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_196",
+  "inputs": {
+   "mercury": 15
+  },
+  "outputs": {
+   "mercury_196": 1,
+   "mercury": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_204",
+  "inputs": {
+   "mercury": 15
+  },
+  "outputs": {
+   "mercury_204": 1,
+   "mercury": 14
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_198",
+  "inputs": {
+   "mercury": 10
+  },
+  "outputs": {
+   "mercury_198": 1,
+   "mercury": 9
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_201",
+  "inputs": {
+   "mercury": 8
+  },
+  "outputs": {
+   "mercury_201": 1,
+   "mercury": 7
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_199",
+  "inputs": {
+   "mercury": 6
+  },
+  "outputs": {
+   "mercury_199": 1,
+   "mercury": 5
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_200",
+  "inputs": {
+   "mercury": 4
+  },
+  "outputs": {
+   "mercury_200": 1,
+   "mercury": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_mercury_202",
+  "inputs": {
+   "mercury": 3
+  },
+  "outputs": {
+   "mercury_202": 1,
+   "mercury": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_thallium_203",
+  "inputs": {
+   "thallium": 3
+  },
+  "outputs": {
+   "thallium_203": 1,
+   "thallium": 2
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_thallium_205",
+  "inputs": {
+   "thallium": 2
+  },
+  "outputs": {
+   "thallium_205": 1,
+   "thallium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lead_204",
+  "inputs": {
+   "lead": 71
+  },
+  "outputs": {
+   "lead_204": 1,
+   "lead": 70
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lead_207",
+  "inputs": {
+   "lead": 5
+  },
+  "outputs": {
+   "lead_207": 1,
+   "lead": 4
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lead_206",
+  "inputs": {
+   "lead": 4
+  },
+  "outputs": {
+   "lead_206": 1,
+   "lead": 3
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_lead_208",
+  "inputs": {
+   "lead": 2
+  },
+  "outputs": {
+   "lead_208": 1,
+   "lead": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_bismuth_209",
+  "inputs": {
+   "bismuth": 1
+  },
+  "outputs": {
+   "bismuth_209": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_thorium_230",
+  "inputs": {
+   "thorium": 128
+  },
+  "outputs": {
+   "thorium_230": 1,
+   "thorium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_thorium_232",
+  "inputs": {
+   "thorium": 2
+  },
+  "outputs": {
+   "thorium_232": 1,
+   "thorium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_protactinium_231",
+  "inputs": {
+   "protactinium": 1
+  },
+  "outputs": {
+   "protactinium_231": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_uranium_234",
+  "inputs": {
+   "uranium": 128
+  },
+  "outputs": {
+   "uranium_234": 1,
+   "uranium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_uranium_235",
+  "inputs": {
+   "uranium": 128
+  },
+  "outputs": {
+   "uranium_235": 1,
+   "uranium": 127
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "enrich_uranium_238",
+  "inputs": {
+   "uranium": 2
+  },
+  "outputs": {
+   "uranium_238": 1,
+   "uranium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_helium",
+  "inputs": {
+   "helium_4": 1
+  },
+  "outputs": {
+   "helium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_neon",
+  "inputs": {
+   "neon_20": 1
+  },
+  "outputs": {
+   "neon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_krypton",
+  "inputs": {
+   "krypton_84": 1
+  },
+  "outputs": {
+   "krypton": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_xenon",
+  "inputs": {
+   "xenon_128": 1
+  },
+  "outputs": {
+   "xenon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_radium",
+  "inputs": {
+   "radium_226": 1
+  },
+  "outputs": {
+   "radium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_technetium",
+  "inputs": {
+   "technetium_97": 1
+  },
+  "outputs": {
+   "technetium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_promethium",
+  "inputs": {
+   "promethium_147": 1
+  },
+  "outputs": {
+   "promethium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_polonium",
+  "inputs": {
+   "polonium_210": 1
+  },
+  "outputs": {
+   "polonium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_astatine",
+  "inputs": {
+   "astatine_211": 1
+  },
+  "outputs": {
+   "astatine": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_radon",
+  "inputs": {
+   "radon_212": 1
+  },
+  "outputs": {
+   "radon": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_francium",
+  "inputs": {
+   "francium_210": 1
+  },
+  "outputs": {
+   "francium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_actinium",
+  "inputs": {
+   "actinium_225": 1
+  },
+  "outputs": {
+   "actinium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_protactinium",
+  "inputs": {
+   "protactinium_233": 1
+  },
+  "outputs": {
+   "protactinium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_neptunium",
+  "inputs": {
+   "neptunium_237": 1
+  },
+  "outputs": {
+   "neptunium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_plutonium",
+  "inputs": {
+   "plutonium_244": 1
+  },
+  "outputs": {
+   "plutonium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_americium",
+  "inputs": {
+   "americium_243": 1
+  },
+  "outputs": {
+   "americium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_curium",
+  "inputs": {
+   "curium_248": 1
+  },
+  "outputs": {
+   "curium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_berkelium",
+  "inputs": {
+   "berkelium_247": 1
+  },
+  "outputs": {
+   "berkelium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_californium",
+  "inputs": {
+   "californium_249": 1
+  },
+  "outputs": {
+   "californium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_einsteinium",
+  "inputs": {
+   "einsteinium_253": 1
+  },
+  "outputs": {
+   "einsteinium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_fermium",
+  "inputs": {
+   "fermium_250": 1
+  },
+  "outputs": {
+   "fermium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_mendelevium",
+  "inputs": {
+   "mendelevium_256": 1
+  },
+  "outputs": {
+   "mendelevium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_nobelium",
+  "inputs": {
+   "nobelium_254": 1
+  },
+  "outputs": {
+   "nobelium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_lawrencium",
+  "inputs": {
+   "lawrencium_258": 1
+  },
+  "outputs": {
+   "lawrencium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_rutherfordium",
+  "inputs": {
+   "rutherfordium_257": 1
+  },
+  "outputs": {
+   "rutherfordium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_dubnium",
+  "inputs": {
+   "dubnium_260": 1
+  },
+  "outputs": {
+   "dubnium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_seaborgium",
+  "inputs": {
+   "seaborgium_263": 1
+  },
+  "outputs": {
+   "seaborgium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_bohrium",
+  "inputs": {
+   "bohrium_262": 1
+  },
+  "outputs": {
+   "bohrium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_hassium",
+  "inputs": {
+   "hassium_265": 1
+  },
+  "outputs": {
+   "hassium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_meitnerium",
+  "inputs": {
+   "meitnerium_266": 1
+  },
+  "outputs": {
+   "meitnerium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_darmstadtium",
+  "inputs": {
+   "darmstadtium_271": 1
+  },
+  "outputs": {
+   "darmstadtium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_roentgenium",
+  "inputs": {
+   "roentgenium_272": 1
+  },
+  "outputs": {
+   "roentgenium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_copernicium",
+  "inputs": {
+   "copernicium_277": 1
+  },
+  "outputs": {
+   "copernicium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_nihonium",
+  "inputs": {
+   "nihonium_278": 1
+  },
+  "outputs": {
+   "nihonium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_flerovium",
+  "inputs": {
+   "flerovium_289": 1
+  },
+  "outputs": {
+   "flerovium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_moscovium",
+  "inputs": {
+   "moscovium_288": 1
+  },
+  "outputs": {
+   "moscovium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_livermorium",
+  "inputs": {
+   "livermorium_293": 1
+  },
+  "outputs": {
+   "livermorium": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_tennessine",
+  "inputs": {
+   "tennessine_293": 1
+  },
+  "outputs": {
+   "tennessine": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "blend_oganesson",
+  "inputs": {
+   "oganesson_294": 1
+  },
+  "outputs": {
+   "oganesson": 1
+  },
+  "temperature": 0,
+  "type": "isotope_separation"
+ },
+ {
+  "id": "nitrous_oxide_decomposition",
+  "inputs": {
+   "nitrous_oxide": 1
+  },
+  "outputs": {
+   "nitrogen": 2,
+   "oxygen": 1
+  },
+  "temperature": 850,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "iron_iii_sulfate_roasting",
+  "inputs": {
+   "iron_iii_sulfate": 1
+  },
+  "outputs": {
+   "iron_iii_oxide": 1,
+   "sulfur_trioxide": 3
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "calcium_sulfate_roasting",
+  "inputs": {
+   "calcium_sulfate": 1
+  },
+  "outputs": {
+   "calcium_oxide": 1,
+   "sulfur_trioxide": 1
+  },
+  "temperature": 1500,
+  "max_temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "sodium_hypochlorite_decomposition",
+  "inputs": {
+   "sodium_hypochlorite": 1
+  },
+  "outputs": {
+   "sodium_chloride": 1,
+   "oxygen": 1
+  },
+  "temperature": 350,
+  "max_temperature": 500,
+  "type": "thermal"
+ },
+ {
+  "id": "zinc_chloride_electrolysis",
+  "inputs": {
+   "zinc_chloride": 1
+  },
+  "outputs": {
+   "zinc": 1,
+   "chlorine": 2
+  },
+  "temperature": 700,
+  "max_temperature": 1000,
+  "type": "electrolysis"
+ },
+ {
+  "id": "calcium_chloride_electrolysis",
+  "inputs": {
+   "calcium_chloride": 1
+  },
+  "outputs": {
+   "calcium": 1,
+   "chlorine": 2
+  },
+  "temperature": 1100,
+  "max_temperature": 1500,
+  "type": "electrolysis"
+ },
+ {
+  "id": "phosphorus_reduction",
+  "inputs": {
+   "phosphoric_acid": 2,
+   "carbon": 5
+  },
+  "outputs": {
+   "phosphorus": 2,
+   "carbon_monoxide": 5,
+   "water": 3
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "potassium_electrolysis",
+  "inputs": {
+   "potassium_chloride": 1
+  },
+  "outputs": {
+   "potassium": 1,
+   "chlorine": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1400,
+  "type": "electrolysis"
+ },
+ {
+  "id": "calcium_electrolysis",
+  "inputs": {
+   "fluorite": 1
+  },
+  "outputs": {
+   "calcium": 1,
+   "fluorine": 2
+  },
+  "temperature": 1100,
+  "max_temperature": 1500,
+  "type": "electrolysis"
+ },
+ {
+  "id": "fluorine_electrolysis",
+  "inputs": {
+   "hydrogen_fluoride": 1
+  },
+  "outputs": {
+   "hydrogen": 1,
+   "fluorine": 1
+  },
+  "temperature": 298,
+  "type": "electrolysis"
  }
 ]

@@ -4,11 +4,9 @@ import de.zonlykroks.chemistry.block.power.Fuels;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Reaction;
 import de.zonlykroks.chemistry.chem.ReactionType;
-import de.zonlykroks.chemistry.menu.machine.ReactorMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class ElectrolyzerBlockEntity extends ReactorBlockEntity {
@@ -16,13 +14,8 @@ public class ElectrolyzerBlockEntity extends ReactorBlockEntity {
 	private static final long MINIMUM_COST = 400;
 
 	public ElectrolyzerBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().electrolyzer().type(), pos, state);
+		super(ChemistryRegistry.get().machines().electrolyzer().type(), pos, state);
 		energy(200_000, 10_000, 0);
-	}
-
-	@Override
-	protected MenuType<ReactorMenu> menuType() {
-		return ChemistryRegistry.get().electrolyzer().menu();
 	}
 
 	@Override

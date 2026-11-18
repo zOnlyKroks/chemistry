@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_silicon_29",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9471348
+      }
+    ]
+  }
+}

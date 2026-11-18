@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_neodymium_phosphate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7874645
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 package de.zonlykroks.chemistry.client.datagen;
 
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
+import de.zonlykroks.chemistry.registry.ToolRegistry;
 import de.zonlykroks.chemistry.registry.MaterialForm;
 
 import java.util.concurrent.CompletableFuture;
@@ -21,9 +22,9 @@ public class ChemistryItemTagProvider extends FabricTagsProvider.ItemTagsProvide
 	@Override
 	protected void addTags(HolderLookup.Provider registries) {
 		ChemistryRegistry registry = ChemistryRegistry.get();
-		registry.tools().keySet().forEach(alloy -> {
-			ResourceKey<Item> ingot = BuiltInRegistries.ITEM.getResourceKey(registry.items(MaterialForm.INGOT).get(alloy)).orElseThrow();
-			builder(ChemistryRegistry.repairTag(alloy)).add(ingot);
+		registry.tools().tools().keySet().forEach(alloy -> {
+			ResourceKey<Item> ingot = BuiltInRegistries.ITEM.getResourceKey(registry.materials().items(MaterialForm.INGOT).get(alloy)).orElseThrow();
+			builder(ToolRegistry.repairTag(alloy)).add(ingot);
 		});
 	}
 }

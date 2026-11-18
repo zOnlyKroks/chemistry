@@ -34,7 +34,7 @@ public class PressureGeneratorBlockEntity extends MachineBlockEntity implements 
 	private double pressure = AMBIENT_BAR;
 
 	public PressureGeneratorBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().pressureGenerator().type(), pos, state);
+		super(ChemistryRegistry.get().machines().pressureGenerator().type(), pos, state);
 		energy(40_000, 2_000, 0);
 	}
 

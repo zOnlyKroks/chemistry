@@ -2,6 +2,8 @@ package de.zonlykroks.chemistry.block.thermal;
 
 import de.zonlykroks.chemistry.heat.ThermalStorage;
 
+import java.util.OptionalInt;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.Level;
@@ -31,14 +33,14 @@ public final class HeatSource {
 		body.loseToAmbient(LOSS_CONDUCTANCE);
 	}
 
-	private static java.util.OptionalInt fixedSourceBelow(Level level, BlockPos pos) {
+	private static OptionalInt fixedSourceBelow(Level level, BlockPos pos) {
 		BlockState below = level.getBlockState(pos.below());
 		if (below.is(Blocks.LAVA) || below.is(Blocks.MAGMA_BLOCK)) {
-			return java.util.OptionalInt.of(LAVA_KELVIN);
+			return OptionalInt.of(LAVA_KELVIN);
 		}
 		if (below.is(Blocks.FIRE) || below.is(Blocks.SOUL_FIRE) || below.is(Blocks.CAMPFIRE) || below.is(Blocks.SOUL_CAMPFIRE)) {
-			return java.util.OptionalInt.of(FLAME_KELVIN);
+			return OptionalInt.of(FLAME_KELVIN);
 		}
-		return java.util.OptionalInt.empty();
+		return OptionalInt.empty();
 	}
 }

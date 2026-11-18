@@ -16,33 +16,39 @@ import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
 import net.fabricmc.fabric.api.transfer.v1.storage.StorageUtil;
 import net.fabricmc.fabric.api.transfer.v1.transaction.Transaction;
 
-public class TubeBlockEntity extends ConduitBlockEntity {
+public class TubeBlockEntity extends StorageConduitBlockEntity<Storage<FluidVariant>> {
 	private static final long CAPACITY = 2 * FluidConstants.BUCKET;
 	private static final long RATE = FluidConstants.BUCKET / 4;
 
 	private final SingleFluidStorage buffer = SingleFluidStorage.withFixedCapacity(CAPACITY, this::setChanged);
 
 	public TubeBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().tube().type(), pos, state);
+		super(ChemistryRegistry.get().machines().tube().type(), pos, state);
 	}
 
-	private Storage<FluidVariant> storageAt(Direction direction) {
+	@Override
+	protected Storage<FluidVariant> buffer() {
+		return buffer;
+	}
+
+	@Override
+	protected Storage<FluidVariant> storageAt(Direction direction) {
 		return FluidStorage.SIDED.find(level, worldPosition.relative(direction), direction.getOpposite());
 	}
 
 	@Override
-	protected boolean hasStorageAt(Direction direction) {
-		return storageAt(direction) != null;
+	protected boolean accepts(Storage<FluidVariant> storage) {
+		return storage.supportsInsertion();
 	}
 
 	@Override
-	protected void pullFrom(Direction direction) {
-		move(storageAt(direction), buffer, RATE);
+	protected boolean gives(Storage<FluidVariant> storage) {
+		return storage.supportsExtraction();
 	}
 
 	@Override
-	protected void pushTo(Direction direction) {
-		move(buffer, storageAt(direction), RATE);
+	protected void transfer(Storage<FluidVariant> from, Storage<FluidVariant> to) {
+		move(from, to, RATE);
 	}
 
 	@Override
@@ -54,7 +60,7 @@ public class TubeBlockEntity extends ConduitBlockEntity {
 	}
 
 	private static void move(Storage<FluidVariant> from, Storage<FluidVariant> to, long amount) {
-		if (from == null || to == null || amount <= 0) {
+		if (amount <= 0) {
 			return;
 		}
 		try (Transaction transaction = Transaction.openOuter()) {

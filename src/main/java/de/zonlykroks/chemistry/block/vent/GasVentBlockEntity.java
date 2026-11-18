@@ -25,17 +25,17 @@ import net.fabricmc.fabric.api.transfer.v1.storage.base.SidedStorageBlockEntity;
 import net.fabricmc.fabric.api.transfer.v1.transaction.TransactionContext;
 
 public class GasVentBlockEntity extends VoidBlockEntity implements SidedStorageBlockEntity {
-	public static final Predicate<ItemStack> FILTER_ACCEPTS = stack -> ChemistryRegistry.get().substanceOfCell(stack.getItem()).isPresent();
+	public static final Predicate<ItemStack> FILTER_ACCEPTS = stack -> ChemistryRegistry.get().materials().substanceOfCell(stack.getItem()).isPresent();
 
 	private final Storage<FluidVariant> sink = new Sink();
 
 	public GasVentBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().gasVent().type(), pos, state, FILTER_ACCEPTS);
+		super(ChemistryRegistry.get().machines().gasVent().type(), pos, state, FILTER_ACCEPTS);
 	}
 
 	@Override
 	protected MenuType<VoidMenu> menuType() {
-		return ChemistryRegistry.get().gasVent().menu();
+		return ChemistryRegistry.get().machines().gasVent().menu();
 	}
 
 	@Override
@@ -50,11 +50,11 @@ public class GasVentBlockEntity extends VoidBlockEntity implements SidedStorageB
 
 	private boolean admits(FluidVariant variant) {
 		ChemistryRegistry registry = ChemistryRegistry.get();
-		Optional<String> substance = registry.substanceOf(variant.getFluid());
+		Optional<String> substance = registry.materials().substanceOf(variant.getFluid());
 		if (substance.isEmpty() || ChemistryData.get().require(substance.get()).state() != MatterState.GAS) {
 			return false;
 		}
-		Optional<String> filtered = registry.substanceOfCell(filter.getItem(0).getItem());
+		Optional<String> filtered = registry.materials().substanceOfCell(filter.getItem(0).getItem());
 		return mode().admits(filtered.isPresent(), filtered.equals(substance));
 	}
 

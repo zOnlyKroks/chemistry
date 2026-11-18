@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_uranium_235",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11746740
+      }
+    ]
+  }
+}

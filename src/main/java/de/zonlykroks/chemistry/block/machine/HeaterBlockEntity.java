@@ -34,7 +34,7 @@ public class HeaterBlockEntity extends MachineBlockEntity {
 	private int lastKelvin = HeatSource.AMBIENT_KELVIN;
 
 	public HeaterBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().heater().type(), pos, state);
+		super(ChemistryRegistry.get().machines().heater().type(), pos, state);
 		energy(20_000, 1_000, 0);
 	}
 

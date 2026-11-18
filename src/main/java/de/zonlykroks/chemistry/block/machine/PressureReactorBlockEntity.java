@@ -1,13 +1,11 @@
 package de.zonlykroks.chemistry.block.machine;
 
-import de.zonlykroks.chemistry.menu.machine.ReactorMenu;
 import de.zonlykroks.chemistry.pressure.PressureConsumer;
 import de.zonlykroks.chemistry.pressure.PressureSource;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 
@@ -15,12 +13,7 @@ public class PressureReactorBlockEntity extends ReactorBlockEntity implements Pr
 	public static final int VESSEL_RATING_BAR = 300;
 
 	public PressureReactorBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().pressureReactor().type(), pos, state);
-	}
-
-	@Override
-	protected MenuType<ReactorMenu> menuType() {
-		return ChemistryRegistry.get().pressureReactor().menu();
+		super(ChemistryRegistry.get().machines().pressureReactor().type(), pos, state);
 	}
 
 	@Override

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "M": "chemistry:accelerator_magnet",
+    "P": "chemistry:plate_iron",
+    "R": "chemistry:chemical_reactor"
+  },
+  "pattern": [
+    "PDP",
+    "MRM",
+    "PDP"
+  ],
+  "result": {
+    "id": "chemistry:particle_accelerator"
+  }
+}

@@ -4,6 +4,8 @@ import de.zonlykroks.chemistry.block.MachineBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.GasTurbineMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
+import java.util.Optional;
+
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
@@ -44,7 +46,7 @@ public class GasTurbineBlockEntity extends MachineBlockEntity implements SidedSt
 	private int output;
 
 	public GasTurbineBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().gasTurbine().type(), pos, state);
+		super(ChemistryRegistry.get().machines().gasTurbine().type(), pos, state);
 	}
 
 	private int dataValue(int id) {
@@ -78,8 +80,8 @@ public class GasTurbineBlockEntity extends MachineBlockEntity implements SidedSt
 		return tank.getResource().isBlank() ? 0 : fuelOf(tank.getResource()).flatMap(Fuels::energyPerUnit).orElse(0);
 	}
 
-	private static java.util.Optional<String> fuelOf(FluidVariant variant) {
-		return ChemistryRegistry.get().substanceOf(variant.getFluid());
+	private static Optional<String> fuelOf(FluidVariant variant) {
+		return ChemistryRegistry.get().materials().substanceOf(variant.getFluid());
 	}
 
 	@Override

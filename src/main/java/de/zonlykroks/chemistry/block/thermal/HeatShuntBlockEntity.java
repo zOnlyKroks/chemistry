@@ -31,7 +31,7 @@ public class HeatShuntBlockEntity extends MachineBlockEntity {
 	private int threshold = DEFAULT_THRESHOLD;
 
 	public HeatShuntBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().heatShunt().type(), pos, state);
+		super(ChemistryRegistry.get().machines().heatShunt().type(), pos, state);
 	}
 
 	public ThermalStorage thermal() {

@@ -92,6 +92,13 @@ public abstract class MachineBlockEntity extends BlockEntity implements MenuProv
 		return true;
 	}
 
+	protected void addEnergy(long amount) {
+		if (energy != null) {
+			energy.amount = Math.min(energy.capacity, energy.amount + amount);
+			setChanged();
+		}
+	}
+
 	protected boolean hasEnergy(long amount) {
 		return energy != null && energy.amount >= amount;
 	}

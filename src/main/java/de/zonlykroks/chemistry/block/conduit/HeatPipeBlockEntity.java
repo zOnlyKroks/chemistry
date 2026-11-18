@@ -18,7 +18,7 @@ public class HeatPipeBlockEntity extends ConduitBlockEntity {
 	private final ThermalStorage thermal = new ThermalStorage(CAPACITY_KJ_PER_K);
 
 	public HeatPipeBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().heatPipe().type(), pos, state);
+		super(ChemistryRegistry.get().machines().heatPipe().type(), pos, state);
 	}
 
 	private ThermalStorage bodyAt(Direction direction) {

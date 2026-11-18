@@ -13,7 +13,9 @@ public final class Fuels {
 		"methanol", 726,
 		"carbon_monoxide", 283,
 		"ethylene", 1411,
-		"acetylene", 1301
+		"acetylene", 1301,
+		"ammonia", 316,
+		"hydrogen_sulfide", 518
 	);
 
 	public static final int ENERGY_PER_KILOJOULE = 10;

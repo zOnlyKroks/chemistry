@@ -22,7 +22,7 @@ public class PressureTubeBlockEntity extends ConduitBlockEntity {
 	private double pressure = AMBIENT_BAR;
 
 	public PressureTubeBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().pressureTube().type(), pos, state);
+		super(ChemistryRegistry.get().machines().pressureTube().type(), pos, state);
 	}
 
 	// A face reports this tube's pressure to an adjacent consumer unless it is set to extract-only.

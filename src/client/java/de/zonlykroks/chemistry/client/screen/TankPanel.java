@@ -66,6 +66,7 @@ final class TankPanel {
 
 	private static Optional<Substance> substance(TankSource source, int tank) {
 		return ChemistryRegistry.get()
+			.materials()
 			.substanceOf(BuiltInRegistries.FLUID.byId(source.tankFluidId(tank)))
 			.map(ChemistryData.get()::require);
 	}

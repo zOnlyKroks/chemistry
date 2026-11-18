@@ -22,7 +22,7 @@ public class AirSeparatorMenu extends MachineMenu implements TankSource {
 	}
 
 	public AirSeparatorMenu(int containerId, Inventory inventory, ContainerData data, List<? extends Storage<FluidVariant>> tanks) {
-		super(ChemistryRegistry.get().airSeparator().menu(), containerId, inventory, data, tanks, List.of(), INVENTORY_Y);
+		super(ChemistryRegistry.get().machines().airSeparator().menu(), containerId, inventory, data, tanks, List.of(), INVENTORY_Y);
 	}
 
 	@Override

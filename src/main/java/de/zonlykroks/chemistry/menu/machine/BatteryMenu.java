@@ -17,6 +17,6 @@ public class BatteryMenu extends MachineMenu {
 	}
 
 	public BatteryMenu(int containerId, Inventory inventory, ContainerData data) {
-		super(ChemistryRegistry.get().battery().menu(), containerId, inventory, data, List.of(), List.of(), INVENTORY_Y);
+		super(ChemistryRegistry.get().machines().battery().menu(), containerId, inventory, data, List.of(), List.of(), INVENTORY_Y);
 	}
 }

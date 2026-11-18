@@ -28,13 +28,7 @@
 			"de.zonlykroks.chemistry.client.ChemistryDataGenerator"
 		]
 	},
-	"mixins": [
-		"chemistry.mixins.json",
-		{
-			"config": "chemistry.client.mixins.json",
-			"environment": "client"
-		}
-	],
+
 	"suggests": {
 		"jei": "*"
 	},

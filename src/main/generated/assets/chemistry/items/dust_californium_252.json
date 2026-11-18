@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_californium_252",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8406913
+      }
+    ]
+  }
+}

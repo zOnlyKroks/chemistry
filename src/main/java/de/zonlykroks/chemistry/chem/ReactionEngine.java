@@ -55,14 +55,14 @@ public final class ReactionEngine {
 
 	private static boolean transfer(String id, int units, boolean insert, Ports ports, TransactionContext transaction) {
 		ChemistryRegistry registry = ChemistryRegistry.get();
-		FluidSet fluid = registry.fluids().get(id);
+		FluidSet fluid = registry.materials().fluids().get(id);
 		if (fluid != null) {
 			FluidVariant variant = FluidVariant.of(fluid.still());
 			long amount = units * FluidConstants.BUCKET;
 			long moved = insert ? ports.fluids().insert(variant, amount, transaction) : ports.fluids().extract(variant, amount, transaction);
 			return moved == amount;
 		}
-		ItemVariant variant = ItemVariant.of(registry.itemFor(id).orElseThrow());
+		ItemVariant variant = ItemVariant.of(registry.materials().itemFor(id).orElseThrow());
 		long moved = insert ? ports.items().insert(variant, units, transaction) : ports.items().extract(variant, units, transaction);
 		return moved == units;
 	}

@@ -1,6 +1,8 @@
 package de.zonlykroks.chemistry.block.machine;
 
 import de.zonlykroks.chemistry.block.MachineBlockEntity;
+import de.zonlykroks.chemistry.fluid.ProducerTank;
+import de.zonlykroks.chemistry.fluid.Tanks;
 import de.zonlykroks.chemistry.menu.machine.AirSeparatorMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
@@ -12,7 +14,6 @@ import org.jspecify.annotations.Nullable;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
@@ -27,7 +28,6 @@ import net.minecraft.world.level.storage.ValueOutput;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidConstants;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidStorageUtil;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidVariant;
-import net.fabricmc.fabric.api.transfer.v1.fluid.base.SingleFluidStorage;
 import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
 import net.fabricmc.fabric.api.transfer.v1.storage.base.CombinedStorage;
 import net.fabricmc.fabric.api.transfer.v1.storage.base.SidedStorageBlockEntity;
@@ -42,22 +42,19 @@ public class AirSeparatorBlockEntity extends MachineBlockEntity implements Sided
 	private static final Map<String, Integer> AIR_PERMYRIAD = Map.of("nitrogen", 7808, "oxygen", 2095, "argon", 93);
 	private static final long HALF_PERMYRIAD_SCALE = 20000;
 
-	private final List<OutputTank> tanks = GASES.stream().map(gas -> new OutputTank(this::setChanged)).toList();
-	private final CombinedStorage<FluidVariant, OutputTank> fluidStorage = new CombinedStorage<>(tanks);
+	private final List<ProducerTank> tanks = GASES.stream().map(gas -> new ProducerTank(TANK_CAPACITY, this::setChanged)).toList();
+	private final CombinedStorage<FluidVariant, ProducerTank> fluidStorage = new CombinedStorage<>(tanks);
 	private final ContainerData data = syncData(DATA_COUNT, this::dataValue);
 	private int workTicks;
 
 	public AirSeparatorBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().airSeparator().type(), pos, state);
+		super(ChemistryRegistry.get().machines().airSeparator().type(), pos, state);
 		energy(20_000, 1_000, 0);
 	}
 
 	private int dataValue(int id) {
-		OutputTank tank = tanks.get((id - 1) / 2);
-		if ((id - 1) % 2 == 0) {
-			return BuiltInRegistries.FLUID.getId(tank.getResource().getFluid());
-		}
-		return (int) (tank.getAmount() * 1000 / FluidConstants.BUCKET);
+		ProducerTank tank = tanks.get((id - 1) / 2);
+		return (id - 1) % 2 == 0 ? Tanks.rawFluidId(tank) : Tanks.milliBuckets(tank);
 	}
 
 	@Override
@@ -71,7 +68,7 @@ public class AirSeparatorBlockEntity extends MachineBlockEntity implements Sided
 		}
 		workTicks = 0;
 		for (int i = 0; i < GASES.size(); i++) {
-			FluidVariant gas = FluidVariant.of(ChemistryRegistry.get().fluids().get(GASES.get(i)).still());
+			FluidVariant gas = ChemistryRegistry.get().materials().variant(GASES.get(i));
 			tanks.get(i).produce(gas, FluidConstants.BUCKET * AIR_PERMYRIAD.get(GASES.get(i)) / HALF_PERMYRIAD_SCALE);
 		}
 	}
@@ -106,39 +103,6 @@ public class AirSeparatorBlockEntity extends MachineBlockEntity implements Sided
 		workTicks = input.getIntOr("work_ticks", 0);
 		for (int i = 0; i < tanks.size(); i++) {
 			tanks.get(i).readValue(input.childOrEmpty("tank" + i));
-		}
-	}
-
-	private static final class OutputTank extends SingleFluidStorage {
-		private final Runnable onChange;
-
-		private OutputTank(Runnable onChange) {
-			this.onChange = onChange;
-		}
-
-		private void produce(FluidVariant variant, long amount) {
-			if (this.variant.isBlank()) {
-				this.variant = variant;
-			}
-			if (this.variant.equals(variant)) {
-				this.amount = Math.min(TANK_CAPACITY, this.amount + amount);
-				onChange.run();
-			}
-		}
-
-		@Override
-		protected long getCapacity(FluidVariant variant) {
-			return TANK_CAPACITY;
-		}
-
-		@Override
-		protected boolean canInsert(FluidVariant variant) {
-			return false;
-		}
-
-		@Override
-		protected void onFinalCommit() {
-			onChange.run();
 		}
 	}
 }

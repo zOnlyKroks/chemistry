@@ -10,6 +10,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.io.Reader;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
 import java.util.Collection;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -24,11 +25,13 @@ public final class ChemistryData {
 	private static ChemistryData instance;
 
 	private final Map<String, Element> elements;
+	private final Map<String, Isotope> isotopes;
 	private final Map<String, Compound> compounds;
 	private final Map<String, Reaction> reactions;
 
-	private ChemistryData(Map<String, Element> elements, Map<String, Compound> compounds, Map<String, Reaction> reactions) {
+	private ChemistryData(Map<String, Element> elements, Map<String, Isotope> isotopes, Map<String, Compound> compounds, Map<String, Reaction> reactions) {
 		this.elements = elements;
+		this.isotopes = isotopes;
 		this.compounds = compounds;
 		this.reactions = reactions;
 	}
@@ -44,6 +47,10 @@ public final class ChemistryData {
 		return elements.values();
 	}
 
+	public Collection<Isotope> isotopes() {
+		return isotopes.values();
+	}
+
 	public Collection<Compound> compounds() {
 		return compounds.values();
 	}
@@ -56,6 +63,10 @@ public final class ChemistryData {
 		Element element = elements.get(id);
 		if (element != null) {
 			return Optional.of(element);
+		}
+		Isotope isotope = isotopes.get(id);
+		if (isotope != null) {
+			return Optional.of(isotope);
 		}
 		return Optional.ofNullable(compounds.get(id));
 	}
@@ -73,15 +84,24 @@ public final class ChemistryData {
 			}
 		}
 
+		Map<String, Element> byName = elements;
+		Map<String, Isotope> isotopes = new LinkedHashMap<>();
+		for (JsonElement entry : readArray("isotopes.json")) {
+			Isotope isotope = parseIsotope(entry.getAsJsonObject(), byName);
+			if (isotopes.put(isotope.id(), isotope) != null) {
+				throw new IllegalStateException("Duplicate isotope " + isotope.id());
+			}
+		}
+
 		Map<String, Compound> compounds = new LinkedHashMap<>();
 		for (JsonElement entry : readArray("compounds.json")) {
-			Compound compound = parseCompound(entry.getAsJsonObject(), elements, compounds);
+			Compound compound = parseCompound(entry.getAsJsonObject(), elements, isotopes, compounds);
 			if (elements.containsKey(compound.id()) || compounds.put(compound.id(), compound) != null) {
 				throw new IllegalStateException("Duplicate substance id " + compound.id());
 			}
 		}
 
-		ChemistryData partial = new ChemistryData(elements, compounds, Map.of());
+		ChemistryData partial = new ChemistryData(elements, isotopes, compounds, Map.of());
 		Map<String, Reaction> reactions = new LinkedHashMap<>();
 		for (Compound mixture : compounds.values()) {
 			mixture.separation().ifPresent(separation -> {
@@ -99,7 +119,7 @@ public final class ChemistryData {
 			}
 		}
 
-		return new ChemistryData(elements, compounds, reactions);
+		return new ChemistryData(elements, isotopes, compounds, reactions);
 	}
 
 	public OptionalDouble reactionEnthalpy(Reaction reaction, double kelvin) {
@@ -124,11 +144,62 @@ public final class ChemistryData {
 		return json.has(key) ? OptionalDouble.of(json.get(key).getAsDouble()) : OptionalDouble.empty();
 	}
 
+	public int protons(Map<String, Integer> side) {
+		int total = 0;
+		for (Map.Entry<String, Integer> entry : side.entrySet()) {
+			for (Map.Entry<String, Integer> atom : require(entry.getKey()).atoms().entrySet()) {
+				total += atomicNumber(atom.getKey()) * atom.getValue() * entry.getValue();
+			}
+		}
+		return total;
+	}
+
+	private int nucleons(Reaction reaction, Map<String, Integer> side) {
+		int total = 0;
+		for (Map.Entry<String, Integer> entry : side.entrySet()) {
+			if (!(require(entry.getKey()) instanceof Isotope isotope)) {
+				throw new IllegalStateException("Accelerator reaction " + reaction.id() + " needs isotopes, got " + entry.getKey());
+			}
+			total += isotope.massNumber() * entry.getValue();
+		}
+		return total;
+	}
+
+	private int atomicNumber(String symbol) {
+		if (symbol.equals("n")) {
+			return 0;
+		}
+		return elements.values().stream()
+			.filter(element -> element.symbol().equals(symbol))
+			.mapToInt(Element::atomicNumber)
+			.findFirst()
+			.orElseThrow(() -> new IllegalStateException("Unknown element " + symbol));
+	}
+
 	private void validate(Reaction reaction) {
-		Map<String, Integer> left = countAtoms(reaction, reaction.inputs());
-		Map<String, Integer> right = countAtoms(reaction, reaction.outputs());
-		if (!left.equals(right)) {
-			throw new IllegalStateException("Reaction " + reaction.id() + " is not balanced: " + left + " -> " + right);
+		if (reaction.type() == ReactionType.ACCELERATOR || reaction.type() == ReactionType.FISSION) {
+			int before = protons(reaction.inputs());
+			int after = protons(reaction.outputs());
+			if (before != after) {
+				throw new IllegalStateException("Reaction " + reaction.id() + " does not conserve protons: " + before + " -> " + after);
+			}
+			int massBefore = nucleons(reaction, reaction.inputs());
+			int massAfter = nucleons(reaction, reaction.outputs());
+			if (massBefore != massAfter) {
+				throw new IllegalStateException("Reaction " + reaction.id() + " does not conserve nucleons: " + massBefore + " -> " + massAfter);
+			}
+		} else if (reaction.type() == ReactionType.DECAY) {
+			int massBefore = nucleons(reaction, reaction.inputs());
+			int massAfter = nucleons(reaction, reaction.outputs());
+			if (massBefore != massAfter) {
+				throw new IllegalStateException("Decay " + reaction.id() + " does not conserve nucleons: " + massBefore + " -> " + massAfter);
+			}
+		} else {
+			Map<String, Integer> left = countAtoms(reaction, reaction.inputs());
+			Map<String, Integer> right = countAtoms(reaction, reaction.outputs());
+			if (!left.equals(right)) {
+				throw new IllegalStateException("Reaction " + reaction.id() + " is not balanced: " + left + " -> " + right);
+			}
 		}
 		if (reaction.maxTemperatureKelvin() < reaction.temperatureKelvin()) {
 			throw new IllegalStateException("Reaction " + reaction.id() + " has max_temperature below temperature");
@@ -166,7 +237,45 @@ public final class ChemistryData {
 		);
 	}
 
-	private static Compound parseCompound(JsonObject json, Map<String, Element> elements, Map<String, Compound> earlier) {
+	private static Isotope parseIsotope(JsonObject json, Map<String, Element> elements) {
+		if (!json.has("element")) {
+			return new Isotope(
+				json.get("id").getAsString(),
+				json.get("name").getAsString(),
+				json.get("symbol").getAsString(),
+				json.get("z").getAsInt(),
+				json.get("mass").getAsInt(),
+				MatterState.parse(json.get("state").getAsString()),
+				false,
+				Integer.parseInt(json.get("color").getAsString(), 16),
+				OptionalDouble.empty(),
+				OptionalDouble.empty(),
+				OptionalDouble.empty(),
+				OptionalDouble.empty()
+			);
+		}
+		Element element = elements.get(json.get("element").getAsString());
+		if (element == null) {
+			throw new IllegalStateException("Isotope of unknown element " + json.get("element").getAsString());
+		}
+		int mass = json.get("mass").getAsInt();
+		return new Isotope(
+			element.id() + "_" + mass,
+			element.displayName() + "-" + mass,
+			element.symbol(),
+			element.atomicNumber(),
+			mass,
+			element.state(),
+			element.metal(),
+			element.color(),
+			optionalDouble(json, "abundance"),
+			optionalDouble(json, "half_life"),
+			element.gasFormationEnthalpy(),
+			element.boilingPoint()
+		);
+	}
+
+	private static Compound parseCompound(JsonObject json, Map<String, Element> elements, Map<String, Isotope> isotopes, Map<String, Compound> earlier) {
 		Map<String, Integer> components = json.has("components") ? parseAmounts(json.getAsJsonObject("components")) : Map.of();
 		String formula;
 		Map<String, Integer> atoms;
@@ -183,11 +292,11 @@ public final class ChemistryData {
 			enthalpy = optionalDouble(json, "formation_enthalpy");
 		} else {
 			atoms = new TreeMap<>();
-			List<String> parts = new java.util.ArrayList<>();
+			List<String> parts = new ArrayList<>();
 			double total = 0;
 			boolean known = true;
 			for (Map.Entry<String, Integer> component : components.entrySet()) {
-				Substance substance = elements.containsKey(component.getKey()) ? elements.get(component.getKey()) : earlier.get(component.getKey());
+				Substance substance = elements.containsKey(component.getKey()) ? elements.get(component.getKey()) : isotopes.containsKey(component.getKey()) ? isotopes.get(component.getKey()) : earlier.get(component.getKey());
 				if (substance == null) {
 					throw new IllegalStateException("Mixture " + json.get("id").getAsString() + " uses unknown component " + component.getKey());
 				}
@@ -244,7 +353,7 @@ public final class ChemistryData {
 		}
 		JsonElement catalyst = json.get("catalyst");
 		if (catalyst.isJsonArray()) {
-			List<String> ids = new java.util.ArrayList<>();
+			List<String> ids = new ArrayList<>();
 			catalyst.getAsJsonArray().forEach(entry -> ids.add(entry.getAsString()));
 			return List.copyOf(ids);
 		}

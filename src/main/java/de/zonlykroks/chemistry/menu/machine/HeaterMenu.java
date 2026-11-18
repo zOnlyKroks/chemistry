@@ -18,6 +18,6 @@ public class HeaterMenu extends SetpointMenu {
 	}
 
 	public HeaterMenu(int containerId, Inventory inventory, ContainerData data, IntConsumer adjuster) {
-		super(ChemistryRegistry.get().heater().menu(), containerId, inventory, data, DELTAS, adjuster);
+		super(ChemistryRegistry.get().machines().heater().menu(), containerId, inventory, data, DELTAS, adjuster);
 	}
 }

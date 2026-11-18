@@ -18,6 +18,6 @@ public class HeatShuntMenu extends SetpointMenu {
 	}
 
 	public HeatShuntMenu(int containerId, Inventory inventory, ContainerData data, IntConsumer adjuster) {
-		super(ChemistryRegistry.get().heatShunt().menu(), containerId, inventory, data, DELTAS, adjuster);
+		super(ChemistryRegistry.get().machines().heatShunt().menu(), containerId, inventory, data, DELTAS, adjuster);
 	}
 }

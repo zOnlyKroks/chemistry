@@ -74,6 +74,10 @@ public class ReactorScreen extends TankMachineScreen<ReactorMenu> {
 	@Override
 	protected void extractMachineLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		label(graphics, menu.temperature() + " K | " + menu.pressure() + " bar | " + (menu.reacting() ? "Reacting" : "Idle"), 8, 80);
+		extractLegend(graphics);
+	}
+
+	protected void extractLegend(GuiGraphicsExtractor graphics) {
 		label(graphics, "I = input   O = output", 8, 91);
 	}
 }

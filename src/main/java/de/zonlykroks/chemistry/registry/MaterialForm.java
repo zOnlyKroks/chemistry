@@ -1,5 +1,7 @@
 package de.zonlykroks.chemistry.registry;
 
+import java.util.Locale;
+
 public enum MaterialForm {
 	DUST,
 	INGOT,
@@ -8,6 +10,6 @@ public enum MaterialForm {
 	ORE;
 
 	public String prefix() {
-		return name().toLowerCase(java.util.Locale.ROOT);
+		return name().toLowerCase(Locale.ROOT);
 	}
 }

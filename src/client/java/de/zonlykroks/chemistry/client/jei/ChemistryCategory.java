@@ -37,12 +37,12 @@ abstract class ChemistryCategory<T> implements IRecipeCategory<T> {
 	}
 
 	protected static void addSubstance(IRecipeSlotBuilder slot, Substance substance, int units) {
-		var fluid = ChemistryRegistry.get().fluids().get(substance.id());
+		var fluid = ChemistryRegistry.get().materials().fluids().get(substance.id());
 		if (fluid != null) {
 			slot.add(fluid.still(), units * FluidConstants.BUCKET);
 			slot.addRichTooltipCallback((view, tooltip) -> tooltip.add(Component.literal("Amount: " + milliBuckets(units) + " mB")));
 		} else {
-			slot.add(new ItemStack(ChemistryRegistry.get().itemFor(substance.id()).orElseThrow(), units));
+			slot.add(new ItemStack(ChemistryRegistry.get().materials().itemFor(substance.id()).orElseThrow(), units));
 		}
 	}
 

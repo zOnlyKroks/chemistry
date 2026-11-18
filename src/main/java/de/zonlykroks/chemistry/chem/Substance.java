@@ -4,7 +4,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.OptionalDouble;
 
-public sealed interface Substance permits Element, Compound {
+public sealed interface Substance permits Element, Compound, Isotope {
 	String id();
 
 	String displayName();

@@ -18,6 +18,6 @@ public class PressureGeneratorMenu extends SetpointMenu {
 	}
 
 	public PressureGeneratorMenu(int containerId, Inventory inventory, ContainerData data, IntConsumer adjuster) {
-		super(ChemistryRegistry.get().pressureGenerator().menu(), containerId, inventory, data, DELTAS, adjuster);
+		super(ChemistryRegistry.get().machines().pressureGenerator().menu(), containerId, inventory, data, DELTAS, adjuster);
 	}
 }

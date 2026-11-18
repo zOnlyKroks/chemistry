@@ -40,18 +40,19 @@ public class ChemistryModelProvider extends FabricModelProvider {
 	public void generateBlockStateModels(BlockModelGenerators generators) {
 		ChemistryRegistry registry = ChemistryRegistry.get();
 		registry.simpleBlocks().forEach(generators::createTrivialCube);
-		registry.conduits().forEach(conduit -> createConduit(generators, conduit.id(), conduit.block()));
-		registry.fluids().values().forEach(set -> generators.createNonTemplateModelBlock(set.block(), Blocks.WATER));
+		registry.machines().conduits().forEach(conduit -> createConduit(generators, conduit.id(), conduit.block()));
+		registry.materials().fluids().values().forEach(set -> generators.createNonTemplateModelBlock(set.block(), Blocks.WATER));
 	}
 
 	@Override
 	public void generateItemModels(@NonNull ItemModelGenerators generators) {
 		ChemistryData data = ChemistryData.get();
 		ChemistryRegistry registry = ChemistryRegistry.get();
-		generators.generateFlatItem(registry.mortar(), ModelTemplates.FLAT_ITEM);
-		generators.generateFlatItem(registry.wrench(), ModelTemplates.FLAT_ITEM);
+		generators.generateFlatItem(registry.tools().mortar(), ModelTemplates.FLAT_ITEM);
+		generators.generateFlatItem(registry.tools().wrench(), ModelTemplates.FLAT_ITEM);
+		generators.generateFlatItem(registry.tools().geiger(), ModelTemplates.FLAT_ITEM);
 		ModelTemplate handheld = new ModelTemplate(Optional.of(Identifier.withDefaultNamespace("item/handheld")), Optional.empty(), TextureSlot.LAYER0, TextureSlot.LAYER1);
-		registry.tools().forEach((alloy, kinds) -> kinds.forEach((kind, item) -> {
+		registry.tools().tools().forEach((alloy, kinds) -> kinds.forEach((kind, item) -> {
 			TextureMapping layers = new TextureMapping()
 				.put(TextureSlot.LAYER0, new Material(Chemistry.id("item/tool_" + kind.path() + "_handle")))
 				.put(TextureSlot.LAYER1, new Material(Chemistry.id("item/tool_" + kind.path() + "_head")));
@@ -63,7 +64,7 @@ public class ChemistryModelProvider extends FabricModelProvider {
 				continue;
 			}
 			Material base = new Material(Chemistry.id("item/" + form.prefix()));
-			registry.items(form).forEach((id, item) -> {
+			registry.materials().items(form).forEach((id, item) -> {
 				Identifier model = ModelTemplates.FLAT_ITEM.create(item, new TextureMapping().put(TextureSlot.LAYER0, base), generators.modelOutput);
 				int color = data.require(id).argb();
 				generators.itemModelOutput.accept(item, ItemModelUtils.tintedModel(model, ItemModelUtils.constantTint(color)));

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_block",
+    "L": "chemistry:plate_lead",
+    "S": "chemistry:plate_steel"
+  },
+  "pattern": [
+    "SLS",
+    "LBL",
+    "SLS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "chemistry:reactor_casing"
+  }
+}

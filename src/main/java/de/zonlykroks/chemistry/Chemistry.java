@@ -1,6 +1,7 @@
 package de.zonlykroks.chemistry;
 
 import de.zonlykroks.chemistry.chem.ChemistryData;
+import de.zonlykroks.chemistry.radiation.RadiationEffects;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 import de.zonlykroks.chemistry.world.ChemistryWorldgen;
 
@@ -18,10 +19,16 @@ public class Chemistry implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		ChemistryRegistry.get().registerAll();
-		ChemistryWorldgen.registerBiomeModifications();
+		long start = System.nanoTime();
 		ChemistryData data = ChemistryData.get();
-		LOGGER.info("Loaded {} elements, {} compounds, {} reactions", data.elements().size(), data.compounds().size(), data.reactions().size());
+		long loaded = System.nanoTime();
+		ChemistryRegistry.get().registerAll();
+		long registered = System.nanoTime();
+		ChemistryWorldgen.registerBiomeModifications();
+		RadiationEffects.register();
+		LOGGER.info("Loaded {} elements, {} isotopes, {} compounds, {} reactions (data {} ms, registration {} ms)",
+			data.elements().size(), data.isotopes().size(), data.compounds().size(), data.reactions().size(),
+			(loaded - start) / 1_000_000, (registered - loaded) / 1_000_000);
 	}
 
 	public static Identifier id(String path) {

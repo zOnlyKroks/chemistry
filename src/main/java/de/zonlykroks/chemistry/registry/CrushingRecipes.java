@@ -9,7 +9,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 
 public final class CrushingRecipes {
-	public record Entry(String name, Item input, Item output, int count) {
+	public record Entry(String name, Item input, Item output, int count) implements ProcessingRecipe {
 	}
 
 	private record VanillaSource(String name, Item input, String substance, int count) {
@@ -50,13 +50,19 @@ public final class CrushingRecipes {
 	private static List<Entry> build() {
 		ChemistryRegistry registry = ChemistryRegistry.get();
 		List<Entry> entries = new ArrayList<>();
-		registry.items(MaterialForm.ORE).forEach((id, ore) -> {
-			Item dust = registry.items(MaterialForm.DUST).get(id);
+		registry.materials().items(MaterialForm.ORE).forEach((id, ore) -> {
+			Item dust = registry.materials().items(MaterialForm.DUST).get(id);
 			if (dust != null) {
 				entries.add(new Entry("ore_" + id, ore, dust, ORE_YIELD));
 			}
 		});
-		VANILLA.forEach(source -> entries.add(new Entry(source.name(), source.input(), registry.items(MaterialForm.DUST).get(source.substance()), source.count())));
+		registry.materials().items(MaterialForm.INGOT).forEach((id, ingot) -> {
+			Item dust = registry.materials().items(MaterialForm.DUST).get(id);
+			if (dust != null) {
+				entries.add(new Entry("ingot_" + id, ingot, dust, 1));
+			}
+		});
+		VANILLA.forEach(source -> entries.add(new Entry(source.name(), source.input(), registry.materials().items(MaterialForm.DUST).get(source.substance()), source.count())));
 		return List.copyOf(entries);
 	}
 }

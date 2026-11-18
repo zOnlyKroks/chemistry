@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "F": "chemistry:fuel_rod",
+    "L": "chemistry:plate_lead",
+    "R": "chemistry:chemical_reactor",
+    "S": "chemistry:plate_steel"
+  },
+  "pattern": [
+    "SLS",
+    "FRF",
+    "SDS"
+  ],
+  "result": {
+    "id": "chemistry:nuclear_reactor"
+  }
+}

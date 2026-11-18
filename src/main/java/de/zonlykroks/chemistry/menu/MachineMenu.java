@@ -18,12 +18,15 @@ import net.minecraft.world.item.ItemStack;
 
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidVariant;
 import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
+import net.fabricmc.fabric.api.transfer.v1.storage.StorageView;
+import net.fabricmc.fabric.api.transfer.v1.transaction.Transaction;
 
 public abstract class MachineMenu extends AbstractContainerMenu {
 	public record SlotPosition(int x, int y) {
 	}
 
 	public static final int TANK_BUTTON_BASE = 100;
+	public static final int TANK_CLEAR_BASE = 400;
 
 	private static final Container EMPTY_CONTAINER = new SimpleContainer(0);
 
@@ -74,8 +77,22 @@ public abstract class MachineMenu extends AbstractContainerMenu {
 
 	@Override
 	public boolean clickMenuButton(@NonNull Player player, int buttonId) {
+		int clear = buttonId - TANK_CLEAR_BASE;
+		if (clear >= 0 && clear < tanks.size()) {
+			voidTank(tanks.get(clear));
+			return true;
+		}
 		int tank = buttonId - TANK_BUTTON_BASE;
 		return tank >= 0 && tank < tanks.size() && FluidCursor.interact(player, this, tanks.get(tank));
+	}
+
+	private static void voidTank(Storage<FluidVariant> tank) {
+		try (Transaction transaction = Transaction.openOuter()) {
+			for (StorageView<FluidVariant> view : tank.nonEmptyViews()) {
+				view.extract(view.getResource(), view.getAmount(), transaction);
+			}
+			transaction.commit();
+		}
 	}
 
 	@Override

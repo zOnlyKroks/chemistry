@@ -20,7 +20,7 @@ public class BatteryBlockEntity extends MachineBlockEntity {
 	private final ContainerData data = syncData(1, id -> 0);
 
 	public BatteryBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().battery().type(), pos, state);
+		super(ChemistryRegistry.get().machines().battery().type(), pos, state);
 		energy(CAPACITY, TRANSFER_PER_TICK, TRANSFER_PER_TICK);
 	}
 

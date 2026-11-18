@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bucket",
+    "C": "chemistry:plate_copper",
+    "G": "minecraft:glass",
+    "I": "chemistry:ingot_iron",
+    "P": "chemistry:plate_iron"
+  },
+  "pattern": [
+    "PCP",
+    "GBG",
+    "PIP"
+  ],
+  "result": {
+    "id": "chemistry:electrolyzer"
+  }
+}

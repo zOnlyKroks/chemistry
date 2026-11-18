@@ -26,23 +26,30 @@ public class ChemistryLangProvider extends FabricLanguageProvider {
 		ChemistryRegistry registry = ChemistryRegistry.get();
 		for (MaterialForm form : MaterialForm.values()) {
 			String suffix = form.name().charAt(0) + form.name().substring(1).toLowerCase(Locale.ROOT);
-			registry.items(form).forEach((id, item) -> {
+			registry.materials().items(form).forEach((id, item) -> {
 				Substance substance = data.require(id);
 				if (form == MaterialForm.ORE) {
-					builder.add(registry.ores().get(id), substance.oreName() + " Ore");
+					builder.add(registry.materials().ores().get(id), substance.oreName() + " Ore");
 				} else {
 					builder.add(item, substance.displayName() + " " + suffix);
 				}
 			});
 		}
-		registry.fluids().forEach((id, set) -> builder.add(set.block(), data.require(id).displayName()));
-		registry.machines().forEach(machine -> builder.add(machine.block(), machine.displayName()));
-		registry.tools().forEach((alloy, kinds) -> kinds.forEach((kind, item) -> builder.add(item, data.require(alloy).displayName() + " " + kind.label())));
-		builder.add(registry.mortar(), "Mortar and Pestle");
-		builder.add(registry.wrench(), "Wrench");
-		builder.add(registry.solarPanel(), "Solar Panel");
-		builder.add(registry.creativeBattery(), "Creative Battery");
-		registry.conduits().forEach(conduit -> builder.add(conduit.block(), conduit.displayName()));
+		registry.materials().fluids().forEach((id, set) -> builder.add(set.block(), data.require(id).displayName()));
+		registry.machines().all().forEach(machine -> builder.add(machine.block(), machine.displayName()));
+		registry.tools().tools().forEach((alloy, kinds) -> kinds.forEach((kind, item) -> builder.add(item, data.require(alloy).displayName() + " " + kind.label())));
+		builder.add(registry.tools().mortar(), "Mortar and Pestle");
+		builder.add(registry.tools().wrench(), "Wrench");
+		builder.add(registry.tools().geiger(), "Geiger Counter");
+		builder.add(registry.machines().solarPanel(), "Solar Panel");
+		builder.add(registry.machines().reactorCasing(), "Reactor Casing");
+		builder.add(registry.machines().reactorPort(), "Reactor Port");
+		builder.add(registry.machines().fuelRod(), "Fuel Rod");
+		builder.add(registry.machines().controlRod(), "Control Rod");
+		builder.add(registry.machines().acceleratorTube(), "Accelerator Tube");
+		builder.add(registry.machines().acceleratorMagnet(), "Accelerator Magnet");
+		builder.add(registry.machines().creativeBattery(), "Creative Battery");
+		registry.machines().conduits().forEach(conduit -> builder.add(conduit.block(), conduit.displayName()));
 		builder.add("itemGroup.chemistry.main", "Chemistry");
 	}
 }

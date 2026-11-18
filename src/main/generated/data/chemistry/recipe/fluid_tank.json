@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bucket",
+    "G": "minecraft:glass",
+    "P": "chemistry:plate_iron"
+  },
+  "pattern": [
+    "PGP",
+    "GBG",
+    "PGP"
+  ],
+  "result": {
+    "id": "chemistry:fluid_tank"
+  }
+}

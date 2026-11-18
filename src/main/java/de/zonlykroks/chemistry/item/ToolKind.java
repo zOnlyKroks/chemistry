@@ -1,5 +1,7 @@
 package de.zonlykroks.chemistry.item;
 
+import java.util.Locale;
+
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
 
@@ -21,7 +23,7 @@ public enum ToolKind {
 	}
 
 	public String path() {
-		return name().toLowerCase(java.util.Locale.ROOT);
+		return name().toLowerCase(Locale.ROOT);
 	}
 
 	public Item.Properties apply(Item.Properties properties, ToolMaterial material) {

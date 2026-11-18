@@ -27,12 +27,12 @@ public class ItemVoidBlockEntity extends VoidBlockEntity implements SidedStorage
 	private final Storage<ItemVariant> sink = new Sink();
 
 	public ItemVoidBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().itemVoid().type(), pos, state, FILTER_ACCEPTS);
+		super(ChemistryRegistry.get().machines().itemVoid().type(), pos, state, FILTER_ACCEPTS);
 	}
 
 	@Override
 	protected MenuType<VoidMenu> menuType() {
-		return ChemistryRegistry.get().itemVoid().menu();
+		return ChemistryRegistry.get().machines().itemVoid().menu();
 	}
 
 	@Override

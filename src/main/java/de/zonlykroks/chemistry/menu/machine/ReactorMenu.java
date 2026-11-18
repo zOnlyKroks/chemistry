@@ -60,6 +60,14 @@ public class ReactorMenu extends MachineMenu implements TankSource {
 		return super.clickMenuButton(player, buttonId);
 	}
 
+	public int extra() {
+		return data(ReactorBlockEntity.DATA_EXTRA);
+	}
+
+	public int extra2() {
+		return data(ReactorBlockEntity.DATA_EXTRA_2);
+	}
+
 	public int temperature() {
 		return data(ReactorBlockEntity.DATA_TEMPERATURE);
 	}

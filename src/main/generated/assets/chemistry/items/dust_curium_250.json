@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_curium_250",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8406913
+      }
+    ]
+  }
+}

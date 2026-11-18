@@ -29,7 +29,7 @@ public class SolarPanelBlockEntity extends BlockEntity implements ServerTicking 
 	};
 
 	public SolarPanelBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().solarPanelType(), pos, state);
+		super(ChemistryRegistry.get().machines().solarPanelType(), pos, state);
 	}
 
 	public EnergyStorage storage() {

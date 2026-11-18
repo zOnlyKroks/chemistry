@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "C": "minecraft:cauldron",
+    "G": "minecraft:glass",
+    "I": "chemistry:ingot_iron",
+    "P": "chemistry:plate_iron"
+  },
+  "pattern": [
+    "PGP",
+    "BCB",
+    "PIP"
+  ],
+  "result": {
+    "id": "chemistry:condenser"
+  }
+}

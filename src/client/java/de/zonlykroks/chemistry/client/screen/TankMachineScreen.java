@@ -11,6 +11,8 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 
 public abstract class TankMachineScreen<M extends MachineMenu & TankSource> extends MachineScreen<M> {
+	private static final int MIDDLE_BUTTON = 2;
+
 	private final TankPanel tanks;
 
 	protected TankMachineScreen(M menu, Inventory inventory, Component title, int width, int height, int inventoryLabelY, TankPanel tanks) {
@@ -33,6 +35,10 @@ public abstract class TankMachineScreen<M extends MachineMenu & TankSource> exte
 	@Override
 	public boolean mouseClicked(@NonNull MouseButtonEvent event, boolean doubleClick) {
 		int tank = tanks.hoveredTank(event.x(), event.y(), leftPos, topPos);
+		if (tank >= 0 && event.button() == MIDDLE_BUTTON) {
+			minecraft.gameMode.handleInventoryButtonClick(menu.containerId, MachineMenu.TANK_CLEAR_BASE + tank);
+			return true;
+		}
 		if (tank >= 0 && !menu.getCarried().isEmpty()) {
 			minecraft.gameMode.handleInventoryButtonClick(menu.containerId, MachineMenu.TANK_BUTTON_BASE + tank);
 			return true;

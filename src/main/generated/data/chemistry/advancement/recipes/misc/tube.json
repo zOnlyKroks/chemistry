@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_plate": {
+    "has_pvc": {
       "conditions": {
         "items": [
           {
-            "items": "chemistry:plate_iron"
+            "items": "chemistry:dust_polyvinyl_chloride"
           }
         ]
       },
@@ -21,7 +21,7 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_plate"
+      "has_pvc"
     ]
   ],
   "rewards": {

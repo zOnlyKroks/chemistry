@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/cell_radon_222",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4944666
+      }
+    ]
+  }
+}

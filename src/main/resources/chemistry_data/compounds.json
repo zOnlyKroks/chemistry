@@ -801,7 +801,9 @@
   "name": "Sodium Hypochlorite",
   "formula": "NaClO",
   "state": "solid",
-  "color": "E8F0D8"
+  "color": "E8F0D8",
+  "formation_enthalpy": -347.3,
+  "enthalpy_verified": false
  },
  {
   "id": "copper_chloride",
@@ -932,7 +934,9 @@
   "formula": "Cu7Sn",
   "state": "solid",
   "color": "CD7F32",
-  "alloy": true
+  "alloy": true,
+  "formation_enthalpy": 0.0,
+  "enthalpy_verified": false
  },
  {
   "id": "steel",
@@ -940,7 +944,9 @@
   "formula": "Fe49C",
   "state": "solid",
   "color": "8A929C",
-  "alloy": true
+  "alloy": true,
+  "formation_enthalpy": 0.0,
+  "enthalpy_verified": false
  },
  {
   "id": "stainless_steel",
@@ -948,7 +954,9 @@
   "formula": "Fe6Cr2Ni",
   "state": "solid",
   "color": "D0D8DE",
-  "alloy": true
+  "alloy": true,
+  "formation_enthalpy": 0.0,
+  "enthalpy_verified": false
  },
  {
   "id": "calcium_carbide",
@@ -991,7 +999,9 @@
   "name": "Basic Lead Chromate (Chrome Orange)",
   "formula": "Pb2CrO5",
   "state": "solid",
-  "color": "E8701C"
+  "color": "E8701C",
+  "formation_enthalpy": -1168.2,
+  "enthalpy_verified": false
  },
  {
   "id": "lead_zinc_ore",
@@ -1187,5 +1197,929 @@
   "color": "7A5A30",
   "formation_enthalpy": -399.41,
   "enthalpy_verified": true
+ },
+ {
+  "id": "phosphorus_pentoxide",
+  "name": "Phosphorus Pentoxide",
+  "formula": "P2O5",
+  "state": "solid",
+  "color": "9A7192",
+  "formation_enthalpy": -1492.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lithium_oxide",
+  "name": "Lithium Oxide",
+  "formula": "Li2O",
+  "state": "solid",
+  "color": "738AD0",
+  "formation_enthalpy": -597.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "caesium_oxide",
+  "name": "Caesium Oxide",
+  "formula": "Cs2O",
+  "state": "solid",
+  "color": "ACB696",
+  "formation_enthalpy": -345.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "rubidium_oxide",
+  "name": "Rubidium Oxide",
+  "formula": "Rb2O",
+  "state": "solid",
+  "color": "A0A384",
+  "formation_enthalpy": -339.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "beryllium_oxide",
+  "name": "Beryllium Oxide",
+  "formula": "BeO",
+  "state": "solid",
+  "color": "B08692",
+  "formation_enthalpy": -609.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "strontium_oxide",
+  "name": "Strontium Oxide",
+  "formula": "SrO",
+  "state": "solid",
+  "color": "ACB19E",
+  "formation_enthalpy": -592.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "barium_oxide",
+  "name": "Barium Oxide",
+  "formula": "BaO",
+  "state": "solid",
+  "color": "9DB4A3",
+  "formation_enthalpy": -548.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "scandium_oxide",
+  "name": "Scandium Oxide",
+  "formula": "Sc2O3",
+  "state": "solid",
+  "color": "A28EBA",
+  "formation_enthalpy": -1908.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "zirconium_dioxide",
+  "name": "Zirconium Dioxide",
+  "formula": "ZrO2",
+  "state": "solid",
+  "color": "D478BC",
+  "formation_enthalpy": -1100.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "hafnium_dioxide",
+  "name": "Hafnium Dioxide",
+  "formula": "HfO2",
+  "state": "solid",
+  "color": "73AAB4",
+  "formation_enthalpy": -1144.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "tungsten_trioxide",
+  "name": "Tungsten Trioxide",
+  "formula": "WO3",
+  "state": "solid",
+  "color": "CE87B5",
+  "formation_enthalpy": -842.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "niobium_pentoxide",
+  "name": "Niobium Pentoxide",
+  "formula": "Nb2O5",
+  "state": "solid",
+  "color": "7F8687",
+  "formation_enthalpy": -1899.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "tantalum_pentoxide",
+  "name": "Tantalum Pentoxide",
+  "formula": "Ta2O5",
+  "state": "solid",
+  "color": "869FD0",
+  "formation_enthalpy": -2046.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "boron_trioxide",
+  "name": "Boron Trioxide",
+  "formula": "B2O3",
+  "state": "solid",
+  "color": "85C7A3",
+  "formation_enthalpy": -1273.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "iron_ii_oxide",
+  "name": "Iron(II) Oxide",
+  "formula": "FeO",
+  "state": "solid",
+  "color": "758C7E",
+  "formation_enthalpy": -272.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lanthanum_oxide",
+  "name": "Lanthanum Oxide",
+  "formula": "La2O3",
+  "state": "solid",
+  "color": "8672AF",
+  "formation_enthalpy": -1791.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "cerium_oxide",
+  "name": "Cerium Oxide",
+  "formula": "Ce2O3",
+  "state": "solid",
+  "color": "708BB7",
+  "formation_enthalpy": -1796.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "praseodymium_oxide",
+  "name": "Praseodymium Oxide",
+  "formula": "Pr2O3",
+  "state": "solid",
+  "color": "A46FB1",
+  "formation_enthalpy": -1809.6,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "neodymium_oxide",
+  "name": "Neodymium Oxide",
+  "formula": "Nd2O3",
+  "state": "solid",
+  "color": "A7989C",
+  "formation_enthalpy": -1807.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "samarium_oxide",
+  "name": "Samarium Oxide",
+  "formula": "Sm2O3",
+  "state": "solid",
+  "color": "6F6FA4",
+  "formation_enthalpy": -1823.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "europium_oxide",
+  "name": "Europium Oxide",
+  "formula": "Eu2O3",
+  "state": "solid",
+  "color": "8FA1D3",
+  "formation_enthalpy": -1651.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "gadolinium_oxide",
+  "name": "Gadolinium Oxide",
+  "formula": "Gd2O3",
+  "state": "solid",
+  "color": "A88EB4",
+  "formation_enthalpy": -1819.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "terbium_oxide",
+  "name": "Terbium Oxide",
+  "formula": "Tb2O3",
+  "state": "solid",
+  "color": "CF7A8D",
+  "formation_enthalpy": -1865.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "dysprosium_oxide",
+  "name": "Dysprosium Oxide",
+  "formula": "Dy2O3",
+  "state": "solid",
+  "color": "BA72C1",
+  "formation_enthalpy": -1863.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "holmium_oxide",
+  "name": "Holmium Oxide",
+  "formula": "Ho2O3",
+  "state": "solid",
+  "color": "CFAB8C",
+  "formation_enthalpy": -1881.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "erbium_oxide",
+  "name": "Erbium Oxide",
+  "formula": "Er2O3",
+  "state": "solid",
+  "color": "9E7E85",
+  "formation_enthalpy": -1897.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "thulium_oxide",
+  "name": "Thulium Oxide",
+  "formula": "Tm2O3",
+  "state": "solid",
+  "color": "7FCCA6",
+  "formation_enthalpy": -1889.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "ytterbium_oxide",
+  "name": "Ytterbium Oxide",
+  "formula": "Yb2O3",
+  "state": "solid",
+  "color": "A5CAB1",
+  "formation_enthalpy": -1814.5,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lutetium_oxide",
+  "name": "Lutetium Oxide",
+  "formula": "Lu2O3",
+  "state": "solid",
+  "color": "7F91B8",
+  "formation_enthalpy": -1878.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "yttrium_oxide",
+  "name": "Yttrium Oxide",
+  "formula": "Y2O3",
+  "state": "solid",
+  "color": "89D071",
+  "formation_enthalpy": -1905.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lanthanum_phosphate",
+  "name": "Lanthanum Phosphate",
+  "formula": "LaPO4",
+  "state": "solid",
+  "color": "738EBF",
+  "formation_enthalpy": -1970.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "cerium_phosphate",
+  "name": "Cerium Phosphate",
+  "formula": "CePO4",
+  "state": "solid",
+  "color": "A1C0CF",
+  "formation_enthalpy": -1960.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "praseodymium_phosphate",
+  "name": "Praseodymium Phosphate",
+  "formula": "PrPO4",
+  "state": "solid",
+  "color": "73BDA7",
+  "formation_enthalpy": -1975.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "neodymium_phosphate",
+  "name": "Neodymium Phosphate",
+  "formula": "NdPO4",
+  "state": "solid",
+  "color": "87D7AB",
+  "formation_enthalpy": -1978.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "samarium_phosphate",
+  "name": "Samarium Phosphate",
+  "formula": "SmPO4",
+  "state": "solid",
+  "color": "849092",
+  "formation_enthalpy": -1965.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "yttrium_phosphate",
+  "name": "Yttrium Phosphate",
+  "formula": "YPO4",
+  "state": "solid",
+  "color": "AB8E70",
+  "formation_enthalpy": -1855.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "dysprosium_phosphate",
+  "name": "Dysprosium Phosphate",
+  "formula": "DyPO4",
+  "state": "solid",
+  "color": "727F7E",
+  "formation_enthalpy": -1920.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "erbium_phosphate",
+  "name": "Erbium Phosphate",
+  "formula": "ErPO4",
+  "state": "solid",
+  "color": "7C978F",
+  "formation_enthalpy": -1912.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "ytterbium_phosphate",
+  "name": "Ytterbium Phosphate",
+  "formula": "YbPO4",
+  "state": "solid",
+  "color": "CD83D1",
+  "formation_enthalpy": -1890.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "spodumene",
+  "name": "Spodumene",
+  "formula": "LiAlSi2O6",
+  "state": "solid",
+  "color": "A89196",
+  "ore": {
+   "min_y": 32,
+   "max_y": 96,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -3053.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "pollucite",
+  "name": "Pollucite",
+  "formula": "CsAlSi2O6",
+  "state": "solid",
+  "color": "72D0DB",
+  "ore": {
+   "min_y": 32,
+   "max_y": 80,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -2930.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "rubicline",
+  "name": "Rubicline",
+  "formula": "RbAlSi3O8",
+  "state": "solid",
+  "color": "8E738E",
+  "ore": {
+   "min_y": 32,
+   "max_y": 80,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -3840.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "beryl",
+  "name": "Beryl",
+  "formula": "Be3Al2Si6O18",
+  "state": "solid",
+  "color": "8587A4",
+  "ore": {
+   "min_y": 24,
+   "max_y": 80,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -9005.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "celestine",
+  "name": "Celestine",
+  "formula": "SrSO4",
+  "state": "solid",
+  "color": "7F9FBA",
+  "ore": {
+   "min_y": 40,
+   "max_y": 100,
+   "size": 8,
+   "count": 3
+  },
+  "formation_enthalpy": -1453.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "baryte",
+  "name": "Baryte",
+  "formula": "BaSO4",
+  "state": "solid",
+  "color": "74B19F",
+  "ore": {
+   "min_y": 40,
+   "max_y": 100,
+   "size": 8,
+   "count": 3
+  },
+  "formation_enthalpy": -1473.2,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "thortveitite",
+  "name": "Thortveitite",
+  "formula": "Sc2Si2O7",
+  "state": "solid",
+  "color": "D8A0CC",
+  "ore": {
+   "min_y": 0,
+   "max_y": 64,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -3800.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "zircon",
+  "name": "Zircon",
+  "formula": "ZrSiO4",
+  "state": "solid",
+  "color": "CFBC91",
+  "ore": {
+   "min_y": -16,
+   "max_y": 56,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -2034.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "hafnon",
+  "name": "Hafnon",
+  "formula": "HfSiO4",
+  "state": "solid",
+  "color": "AB75CA",
+  "ore": {
+   "min_y": -16,
+   "max_y": 40,
+   "size": 3,
+   "count": 1
+  },
+  "formation_enthalpy": -2078.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "scheelite",
+  "name": "Scheelite",
+  "formula": "CaWO4",
+  "state": "solid",
+  "color": "81B98C",
+  "ore": {
+   "min_y": -40,
+   "max_y": 32,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -1645.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "columbite",
+  "name": "Columbite",
+  "formula": "FeNb2O6",
+  "state": "solid",
+  "color": "C586D5",
+  "ore": {
+   "min_y": -40,
+   "max_y": 24,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -2250.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "tantalite",
+  "name": "Tantalite",
+  "formula": "FeTa2O6",
+  "state": "solid",
+  "color": "839180",
+  "ore": {
+   "min_y": -48,
+   "max_y": 16,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -2400.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "bromargyrite",
+  "name": "Bromargyrite",
+  "formula": "AgBr",
+  "state": "solid",
+  "color": "908B7A",
+  "ore": {
+   "min_y": 0,
+   "max_y": 56,
+   "size": 4,
+   "count": 2
+  },
+  "formation_enthalpy": -100.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "iodargyrite",
+  "name": "Iodargyrite",
+  "formula": "AgI",
+  "state": "solid",
+  "color": "748DB1",
+  "ore": {
+   "min_y": 0,
+   "max_y": 56,
+   "size": 4,
+   "count": 2
+  },
+  "formation_enthalpy": -61.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "naumannite",
+  "name": "Naumannite",
+  "formula": "Ag2Se",
+  "state": "solid",
+  "color": "7CA5B3",
+  "ore": {
+   "min_y": -32,
+   "max_y": 32,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -43.1,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "calaverite",
+  "name": "Calaverite",
+  "formula": "AuTe2",
+  "state": "solid",
+  "color": "A985D5",
+  "ore": {
+   "min_y": -48,
+   "max_y": 16,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -40.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "patronite",
+  "name": "Patronite",
+  "formula": "VS4",
+  "state": "solid",
+  "color": "8A969E",
+  "ore": {
+   "min_y": -40,
+   "max_y": 24,
+   "size": 4,
+   "count": 2
+  },
+  "formation_enthalpy": -200.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "rheniite",
+  "name": "Rheniite",
+  "formula": "ReS2",
+  "state": "solid",
+  "color": "C07D96",
+  "ore": {
+   "min_y": -56,
+   "max_y": 0,
+   "size": 3,
+   "count": 1
+  },
+  "formation_enthalpy": -179.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "linnaeite",
+  "name": "Linnaeite",
+  "formula": "Co3S4",
+  "state": "solid",
+  "color": "C872AA",
+  "ore": {
+   "min_y": -40,
+   "max_y": 32,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -330.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "gallite",
+  "name": "Gallite",
+  "formula": "CuGaS2",
+  "state": "solid",
+  "color": "977AD8",
+  "ore": {
+   "min_y": -24,
+   "max_y": 40,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -200.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "indite",
+  "name": "Indite",
+  "formula": "FeIn2S4",
+  "state": "solid",
+  "color": "C38F84",
+  "ore": {
+   "min_y": -24,
+   "max_y": 40,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -430.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "argyrodite",
+  "name": "Argyrodite",
+  "formula": "Ag8GeS6",
+  "state": "solid",
+  "color": "B993D3",
+  "ore": {
+   "min_y": -32,
+   "max_y": 32,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -250.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "arsenopyrite",
+  "name": "Arsenopyrite",
+  "formula": "FeAsS",
+  "state": "solid",
+  "color": "9BB590",
+  "ore": {
+   "min_y": -32,
+   "max_y": 48,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -115.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "stibnite",
+  "name": "Stibnite",
+  "formula": "Sb2S3",
+  "state": "solid",
+  "color": "959EA7",
+  "ore": {
+   "min_y": -16,
+   "max_y": 56,
+   "size": 6,
+   "count": 3
+  },
+  "formation_enthalpy": -157.7,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "greenockite",
+  "name": "Greenockite",
+  "formula": "CdS",
+  "state": "solid",
+  "color": "7691A6",
+  "ore": {
+   "min_y": -24,
+   "max_y": 48,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -161.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "lorandite",
+  "name": "Lorandite",
+  "formula": "TlAsS2",
+  "state": "solid",
+  "color": "74B96F",
+  "ore": {
+   "min_y": -24,
+   "max_y": 40,
+   "size": 3,
+   "count": 1
+  },
+  "formation_enthalpy": -130.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "laurite",
+  "name": "Laurite",
+  "formula": "RuS2",
+  "state": "solid",
+  "color": "A08DC9",
+  "ore": {
+   "min_y": -56,
+   "max_y": 0,
+   "size": 3,
+   "count": 1
+  },
+  "formation_enthalpy": -200.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "bowieite",
+  "name": "Bowieite",
+  "formula": "Rh2S3",
+  "state": "solid",
+  "color": "CBB2D0",
+  "ore": {
+   "min_y": -56,
+   "max_y": 0,
+   "size": 3,
+   "count": 1
+  },
+  "formation_enthalpy": -260.0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "uranium_dioxide",
+  "name": "Uranium Dioxide",
+  "formula": "UO2",
+  "state": "solid",
+  "color": "BBC678",
+  "formation_enthalpy": -1085.0,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "thorianite",
+  "name": "Thorianite",
+  "formula": "ThO2",
+  "state": "solid",
+  "color": "7AB272",
+  "ore": {
+   "min_y": -56,
+   "max_y": 16,
+   "size": 4,
+   "count": 1
+  },
+  "formation_enthalpy": -1226.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "sassolite",
+  "name": "Sassolite",
+  "formula": "H3BO3",
+  "state": "solid",
+  "color": "818FBD",
+  "ore": {
+   "min_y": 40,
+   "max_y": 100,
+   "size": 5,
+   "count": 2
+  },
+  "formation_enthalpy": -1094.3,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "uraninite",
+  "name": "Uraninite",
+  "state": "solid",
+  "color": "92CF8F",
+  "components": {
+   "uranium_dioxide": 8,
+   "radium_226": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Radiochemical separation"
+  },
+  "ore_name": "Uraninite",
+  "ore": {
+   "min_y": -56,
+   "max_y": 16,
+   "size": 4,
+   "count": 1
+  }
+ },
+ {
+  "id": "monazite",
+  "name": "Monazite",
+  "state": "solid",
+  "color": "AA9191",
+  "components": {
+   "cerium_phosphate": 3,
+   "lanthanum_phosphate": 2,
+   "neodymium_phosphate": 2,
+   "praseodymium_phosphate": 1,
+   "samarium_phosphate": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Magnetic separation"
+  },
+  "ore_name": "Monazite",
+  "ore": {
+   "min_y": -32,
+   "max_y": 40,
+   "size": 5,
+   "count": 2
+  }
+ },
+ {
+  "id": "xenotime",
+  "name": "Xenotime",
+  "state": "solid",
+  "color": "7391C3",
+  "components": {
+   "yttrium_phosphate": 3,
+   "dysprosium_phosphate": 1,
+   "erbium_phosphate": 1,
+   "ytterbium_phosphate": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Magnetic separation"
+  },
+  "ore_name": "Xenotime",
+  "ore": {
+   "min_y": -40,
+   "max_y": 24,
+   "size": 4,
+   "count": 1
+  }
+ },
+ {
+  "id": "gadolinite",
+  "name": "Gadolinite",
+  "state": "solid",
+  "color": "728596",
+  "components": {
+   "gadolinium_oxide": 1,
+   "terbium_oxide": 1,
+   "holmium_oxide": 1,
+   "thulium_oxide": 1,
+   "lutetium_oxide": 1,
+   "europium_oxide": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Acid leaching"
+  },
+  "ore_name": "Gadolinite",
+  "ore": {
+   "min_y": -48,
+   "max_y": 16,
+   "size": 4,
+   "count": 1
+  }
+ },
+ {
+  "id": "osmiridium",
+  "name": "Osmiridium",
+  "state": "solid",
+  "color": "9CCDB7",
+  "components": {
+   "osmium": 1,
+   "iridium": 1
+  },
+  "separation": {
+   "machine": "ore_separator",
+   "method": "Gravity concentration"
+  },
+  "ore_name": "Osmiridium",
+  "ore": {
+   "min_y": -56,
+   "max_y": 0,
+   "size": 3,
+   "count": 1
+  }
  }
 ]

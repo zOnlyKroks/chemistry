@@ -6,6 +6,7 @@ import de.zonlykroks.chemistry.chem.OreSpec;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import java.util.List;
+import java.util.function.BiConsumer;
 
 import net.minecraft.core.HolderGetter;
 import net.minecraft.core.registries.Registries;
@@ -43,7 +44,7 @@ public final class ChemistryWorldgen {
 	}
 
 	public static void registerBiomeModifications() {
-		ChemistryRegistry.get().ores().keySet().forEach(id -> BiomeModifications.addFeature(
+		ChemistryRegistry.get().materials().ores().keySet().forEach(id -> BiomeModifications.addFeature(
 			BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, placedKey(id)));
 	}
 
@@ -51,7 +52,7 @@ public final class ChemistryWorldgen {
 		RuleTest stone = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
 		RuleTest deepslate = new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES);
 		forEachOre((id, spec) -> {
-			BlockState state = ChemistryRegistry.get().ores().get(id).defaultBlockState();
+			BlockState state = ChemistryRegistry.get().materials().ores().get(id).defaultBlockState();
 			List<BlockReplacement> targets = List.of(BlockReplacement.replace(stone, state), BlockReplacement.replace(deepslate, state));
 			context.register(featureKey(id), new OreFeature(targets, spec.veinSize()));
 		});
@@ -70,8 +71,8 @@ public final class ChemistryWorldgen {
 		));
 	}
 
-	private static void forEachOre(java.util.function.BiConsumer<String, OreSpec> action) {
+	private static void forEachOre(BiConsumer<String, OreSpec> action) {
 		ChemistryData data = ChemistryData.get();
-		ChemistryRegistry.get().ores().keySet().forEach(id -> action.accept(id, data.require(id).ore().orElseThrow()));
+		ChemistryRegistry.get().materials().ores().keySet().forEach(id -> action.accept(id, data.require(id).ore().orElseThrow()));
 	}
 }

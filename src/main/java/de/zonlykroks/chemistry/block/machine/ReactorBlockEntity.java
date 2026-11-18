@@ -55,7 +55,9 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	public static final int DATA_ROLES = 4;
 	public static final int DATA_TANKS = 5;
 	public static final int ROLE_COUNT = ITEM_SLOTS + TANKS;
-	public static final int DATA_COUNT = DATA_TANKS + TANKS * 2;
+	public static final int DATA_EXTRA = DATA_TANKS + TANKS * 2;
+	public static final int DATA_EXTRA_2 = DATA_EXTRA + 1;
+	public static final int DATA_COUNT = DATA_EXTRA_2 + 1;
 	public static final int STATUS_IDLE = 0;
 	public static final int STATUS_REACTING = 1;
 	public static final int AMBIENT_PRESSURE_BAR = 1;
@@ -76,15 +78,23 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	private static final double VESSEL_KJ_PER_K = 10.0;
 
 	private final ThermalStorage thermal = new ThermalStorage(VESSEL_KJ_PER_K);
-	private int status = STATUS_IDLE;
+	protected int status = STATUS_IDLE;
 	protected int pressure = AMBIENT_PRESSURE_BAR;
 
 	public ReactorBlockEntity(BlockPos pos, BlockState state) {
-		this(ChemistryRegistry.get().reactor().type(), pos, state);
+		this(ChemistryRegistry.get().machines().reactor().type(), pos, state);
 	}
 
 	protected ReactorBlockEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
 		super(type, pos, state);
+	}
+
+	protected SimpleContainer items() {
+		return items;
+	}
+
+	protected SingleFluidStorage tank(int index) {
+		return tanks.get(index);
 	}
 
 	public ThermalStorage thermal() {
@@ -92,7 +102,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	}
 
 	protected MenuType<ReactorMenu> menuType() {
-		return ChemistryRegistry.get().reactor().menu();
+		return ChemistryRegistry.get().machines().reactorMenuFor(getType());
 	}
 
 	protected void tickPressure(Level level, BlockPos pos) {
@@ -109,6 +119,10 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 				return pressure;
 			case DATA_ROLES:
 				return outputRoles;
+			case DATA_EXTRA:
+				return extraData();
+			case DATA_EXTRA_2:
+				return extraData2();
 			default:
 				SingleFluidStorage tank = tanks.get((id - DATA_TANKS) / 2);
 				if ((id - DATA_TANKS) % 2 == 0) {
@@ -171,6 +185,18 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 		return ReactionType.THERMAL;
 	}
 
+	protected int extraData() {
+		return 0;
+	}
+
+	protected int extraData2() {
+		return 0;
+	}
+
+	protected boolean canRunHere(Reaction reaction) {
+		return true;
+	}
+
 	protected int runsPerCycle() {
 		return 1;
 	}
@@ -205,6 +231,9 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 			if (!ReactionEngine.canRun(reaction, reactionType(), thermal.roundedKelvin(), pressure)) {
 				continue;
 			}
+			if (!canRunHere(reaction)) {
+				continue;
+			}
 			long cost = energyCost(reaction);
 			if (cost > 0 && !hasEnergy(cost)) {
 				continue;
@@ -226,10 +255,10 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 		double capacity = 0;
 		for (int slot = 0; slot < items.getContainerSize(); slot++) {
 			ItemStack stack = items.getItem(slot);
-			capacity += registry.substanceOf(stack.getItem()).map(id -> stack.getCount() * data.require(id).heatCapacity()).orElse(0.0);
+			capacity += registry.materials().substanceOf(stack.getItem()).map(id -> stack.getCount() * data.require(id).heatCapacity()).orElse(0.0);
 		}
 		for (SingleFluidStorage tank : tanks) {
-			capacity += registry.substanceOf(tank.getResource().getFluid())
+			capacity += registry.materials().substanceOf(tank.getResource().getFluid())
 				.map(id -> tank.getAmount() / (double) FluidConstants.BUCKET * data.require(id).heatCapacity())
 				.orElse(0.0);
 		}

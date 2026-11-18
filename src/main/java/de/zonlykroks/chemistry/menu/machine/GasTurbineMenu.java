@@ -22,7 +22,7 @@ public class GasTurbineMenu extends MachineMenu implements TankSource {
 	}
 
 	public GasTurbineMenu(int containerId, Inventory inventory, ContainerData data, Storage<FluidVariant> tank) {
-		super(ChemistryRegistry.get().gasTurbine().menu(), containerId, inventory, data, tank == null ? List.of() : List.of(tank), List.of(), INVENTORY_Y);
+		super(ChemistryRegistry.get().machines().gasTurbine().menu(), containerId, inventory, data, tank == null ? List.of() : List.of(tank), List.of(), INVENTORY_Y);
 	}
 
 	public int output() {

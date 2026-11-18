@@ -14,7 +14,7 @@ import team.reborn.energy.api.EnergyStorage;
 import team.reborn.energy.api.EnergyStorageUtil;
 import team.reborn.energy.api.base.SimpleEnergyStorage;
 
-public class CableBlockEntity extends ConduitBlockEntity {
+public class CableBlockEntity extends StorageConduitBlockEntity<EnergyStorage> {
 	private static final long CAPACITY = 2_000;
 	private static final long RATE = 400;
 
@@ -26,26 +26,32 @@ public class CableBlockEntity extends ConduitBlockEntity {
 	};
 
 	public CableBlockEntity(BlockPos pos, BlockState state) {
-		super(ChemistryRegistry.get().cable().type(), pos, state);
+		super(ChemistryRegistry.get().machines().cable().type(), pos, state);
 	}
 
-	private EnergyStorage storageAt(Direction direction) {
+	@Override
+	protected EnergyStorage buffer() {
+		return buffer;
+	}
+
+	@Override
+	protected EnergyStorage storageAt(Direction direction) {
 		return EnergyStorage.SIDED.find(level, worldPosition.relative(direction), direction.getOpposite());
 	}
 
 	@Override
-	protected boolean hasStorageAt(Direction direction) {
-		return storageAt(direction) != null;
+	protected boolean accepts(EnergyStorage storage) {
+		return storage.supportsInsertion();
 	}
 
 	@Override
-	protected void pullFrom(Direction direction) {
-		move(storageAt(direction), buffer, RATE);
+	protected boolean gives(EnergyStorage storage) {
+		return storage.supportsExtraction();
 	}
 
 	@Override
-	protected void pushTo(Direction direction) {
-		move(buffer, storageAt(direction), RATE);
+	protected void transfer(EnergyStorage from, EnergyStorage to) {
+		move(from, to, RATE);
 	}
 
 	@Override
@@ -57,7 +63,7 @@ public class CableBlockEntity extends ConduitBlockEntity {
 	}
 
 	private static void move(EnergyStorage from, EnergyStorage to, long amount) {
-		if (from == null || to == null || amount <= 0) {
+		if (amount <= 0) {
 			return;
 		}
 		try (Transaction transaction = Transaction.openOuter()) {

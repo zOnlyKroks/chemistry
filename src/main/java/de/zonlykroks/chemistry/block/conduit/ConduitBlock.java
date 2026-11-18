@@ -29,6 +29,7 @@ public class ConduitBlock extends TickingEntityBlock {
 
 	private static final VoxelShape CORE = Block.box(5, 5, 5, 11, 11, 11);
 	private static final Map<Direction, VoxelShape> ARMS = new EnumMap<>(Direction.class);
+	private static final VoxelShape[] SHAPES = new VoxelShape[1 << Direction.values().length];
 
 	static {
 		for (Direction direction : Direction.values()) {
@@ -40,6 +41,15 @@ public class ConduitBlock extends TickingEntityBlock {
 		ARMS.put(Direction.EAST, Block.box(11, 5, 5, 16, 11, 11));
 		ARMS.put(Direction.DOWN, Block.box(5, 0, 5, 11, 5, 11));
 		ARMS.put(Direction.UP, Block.box(5, 11, 5, 11, 16, 11));
+		for (int mask = 0; mask < SHAPES.length; mask++) {
+			VoxelShape shape = CORE;
+			for (Direction direction : Direction.values()) {
+				if ((mask >> direction.ordinal() & 1) == 1) {
+					shape = Shapes.or(shape, ARMS.get(direction));
+				}
+			}
+			SHAPES[mask] = shape;
+		}
 	}
 
 	public ConduitBlock(Properties properties, Supplier<? extends BlockEntityType<?>> type, BlockEntityType.BlockEntitySupplier<? extends ConduitBlockEntity> factory) {
@@ -58,13 +68,13 @@ public class ConduitBlock extends TickingEntityBlock {
 
 	@Override
 	protected @NonNull VoxelShape getShape(@NonNull BlockState state, @NonNull BlockGetter level, @NonNull BlockPos pos, @NonNull CollisionContext context) {
-		VoxelShape shape = CORE;
+		int mask = 0;
 		for (Direction direction : Direction.values()) {
 			if (state.getValue(FACE_PROPERTIES.get(direction)) != ConduitMode.DISABLED) {
-				shape = Shapes.or(shape, ARMS.get(direction));
+				mask |= 1 << direction.ordinal();
 			}
 		}
-		return shape;
+		return SHAPES[mask];
 	}
 
 	@Override

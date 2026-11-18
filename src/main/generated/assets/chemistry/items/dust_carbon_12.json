@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_carbon_12",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13948117
+      }
+    ]
+  }
+}

@@ -6,6 +6,7 @@ import de.zonlykroks.chemistry.registry.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.MaterialForm;
 
 import java.util.List;
+import java.util.Objects;
 import java.util.concurrent.CompletableFuture;
 
 import org.jspecify.annotations.NonNull;
@@ -50,14 +51,14 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 
 			private void crush(String name, ItemLike input, Item result, int count) {
 				shapeless(RecipeCategory.MISC, result, count)
-					.requires(registry.mortar())
+					.requires(registry.tools().mortar())
 					.requires(input)
-					.unlockedBy("has_mortar", has(registry.mortar()))
+					.unlockedBy("has_mortar", has(registry.tools().mortar()))
 					.save(output, key("crushing_" + name));
 			}
 
 			private Item dust(String id) {
-				return java.util.Objects.requireNonNull(registry.items(MaterialForm.DUST).get(id), id);
+				return Objects.requireNonNull(registry.materials().items(MaterialForm.DUST).get(id), id);
 			}
 
 			private void bridge(String name, ItemLike result, int count, Part... parts) {
@@ -73,11 +74,11 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 			}
 
 			private Item ingot(String id) {
-				return java.util.Objects.requireNonNull(registry.items(MaterialForm.INGOT).get(id), id);
+				return Objects.requireNonNull(registry.materials().items(MaterialForm.INGOT).get(id), id);
 			}
 
 			private Item plate(String id) {
-				return java.util.Objects.requireNonNull(registry.items(MaterialForm.PLATE).get(id), id);
+				return Objects.requireNonNull(registry.materials().items(MaterialForm.PLATE).get(id), id);
 			}
 
 			private void craft(String name, ItemLike result, int count, String[] rows, Object... keys) {
@@ -100,7 +101,7 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 			}
 
 			private void machine(ItemLike result, String top, String middle, String bottom, Object... keys) {
-				Item plate = registry.items(MaterialForm.PLATE).get("iron");
+				Item plate = registry.materials().items(MaterialForm.PLATE).get("iron");
 				ShapedRecipeBuilder builder = shaped(RecipeCategory.MISC, result).pattern(top).pattern(middle).pattern(bottom).define('P', plate);
 				for (int i = 0; i < keys.length; i += 2) {
 					builder.define((Character) keys[i], (ItemLike) keys[i + 1]);
@@ -112,7 +113,7 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 				bridge("alloy_bronze", ingot("bronze"), 8, part(ingot("copper"), 7), part(ingot("tin"), 1));
 				bridge("alloy_steel", ingot("steel"), 8, part(ingot("iron"), 8), part(dust("carbon"), 1));
 				bridge("alloy_stainless_steel", ingot("stainless_steel"), 9, part(ingot("iron"), 6), part(ingot("chromium"), 2), part(ingot("nickel"), 1));
-				registry.tools().forEach((alloy, kinds) -> kinds.forEach((kind, tool) -> craft(alloy + "_" + kind.path(), tool, 1, switch (kind) {
+				registry.tools().tools().forEach((alloy, kinds) -> kinds.forEach((kind, tool) -> craft(alloy + "_" + kind.path(), tool, 1, switch (kind) {
 					case PICKAXE -> new String[] {"III", " S ", " S "};
 					case AXE -> new String[] {"II", "IS", " S"};
 					case SHOVEL -> new String[] {"I", "S", "S"};
@@ -160,32 +161,39 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 				bridge("pigment_sulfur_yellow", Items.DYE.yellow(), 2, part(dust("sulfur"), 1));
 				bridge("pigment_copper_blue", Items.DYE.blue(), 2, part(dust("copper_sulfate"), 1));
 				bridge("portland_cement_concrete", Items.CONCRETE_POWDER.white(), 8, part(dust("tricalcium_silicate"), 1), part(Items.SAND, 4), part(Items.GRAVEL, 4));
+				bridge("bleach_white_dye", Items.DYE.white(), 2, part(dust("sodium_hypochlorite"), 1));
+				bridge("sulfate_glass", Items.GLASS, 4, part(dust("sodium_sulfate"), 1), part(dust("silicon_dioxide"), 4), part(dust("carbon"), 1));
+				bridge("waterglass_glass", Items.GLASS, 2, part(dust("sodium_silicate"), 1), part(dust("calcium_carbonate"), 1));
+				bridge("gypsum_fertilizer", Items.BONE_MEAL, 2, part(dust("calcium_sulfate"), 1));
+				bridge("potash_fertilizer", Items.BONE_MEAL, 4, part(dust("potassium_sulfate"), 1));
+				bridge("polyethylene_string", Items.STRING, 4, part(dust("polyethylene"), 1));
+				bridge("pvc_leather", Items.LEATHER, 1, part(dust("polyvinyl_chloride"), 2));
 				bridgeIngots("iron", Items.IRON_INGOT);
 				bridgeIngots("copper", Items.COPPER_INGOT);
 				bridgeIngots("gold", Items.GOLD_INGOT);
 			}
 
 			private void bridgeIngots(String element, Item vanilla) {
-				Item chemistry = registry.items(MaterialForm.INGOT).get(element);
+				Item chemistry = registry.materials().items(MaterialForm.INGOT).get(element);
 				bridge(element + "_ingot_to_vanilla", vanilla, 1, part(chemistry, 1));
 				bridge(element + "_ingot_from_vanilla", chemistry, 1, part(vanilla, 1));
 			}
 
 			@Override
 			public void buildRecipes() {
-				Item ingotIron = registry.items(MaterialForm.INGOT).get("iron");
-				registry.items(MaterialForm.INGOT).forEach((id, ingot) -> {
-					Item dust = registry.items(MaterialForm.DUST).get(id);
+				Item ingotIron = registry.materials().items(MaterialForm.INGOT).get("iron");
+				registry.materials().items(MaterialForm.INGOT).forEach((id, ingot) -> {
+					Item dust = registry.materials().items(MaterialForm.DUST).get(id);
 					if (dust != null) {
 						smelt(id, dust, ingot, 0.0F);
 					}
-					Item ore = registry.items(MaterialForm.ORE).get(id);
+					Item ore = registry.materials().items(MaterialForm.ORE).get(id);
 					if (ore != null) {
 						smelt(id, ore, ingot, 0.7F);
 					}
 				});
 
-				shaped(RecipeCategory.TOOLS, registry.mortar())
+				shaped(RecipeCategory.TOOLS, registry.tools().mortar())
 					.pattern(" F ")
 					.pattern("C C")
 					.pattern(" C ")
@@ -196,19 +204,37 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 
 				CrushingRecipes.all().forEach(entry -> crush(entry.name(), entry.input(), entry.output(), entry.count()));
 
-				Item waterCell = registry.items(MaterialForm.CELL).get("water");
+				Item waterCell = registry.materials().items(MaterialForm.CELL).get("water");
 				shapeless(RecipeCategory.MISC, waterCell).requires(Items.WATER_BUCKET).unlockedBy("has_water_bucket", has(Items.WATER_BUCKET)).save(output, key("water_cell_from_bucket"));
 				shapeless(RecipeCategory.MISC, Items.WATER_BUCKET).requires(waterCell).unlockedBy("has_water_cell", has(waterCell)).save(output, key("bucket_from_water_cell"));
 
-				machine(registry.reactor().block(), "PGP", "GFG", "PIP", 'G', Items.GLASS, 'F', Items.FURNACE, 'I', ingotIron);
-				machine(registry.heater().block(), "PBP", "RDR", "PFP", 'B', Items.BLAZE_ROD, 'R', Items.REDSTONE, 'D', Items.DIAMOND, 'F', Items.BLAST_FURNACE);
-				machine(registry.crusher().block(), "PTP", "IFI", "PIP", 'T', Items.PISTON, 'F', Items.FURNACE, 'I', ingotIron);
-				Item plateIron = registry.items(MaterialForm.PLATE).get("iron");
-				Item plateCopper = registry.items(MaterialForm.PLATE).get("copper");
-				conduit(registry.tube().block(), 8, plateIron, "PPP", "   ", "PPP");
-				conduit(registry.heatPipe().block(), 8, plateCopper, "PPP", "   ", "PPP");
-				conduit(registry.cable().block(), 6, plateCopper, "PPP");
-				shaped(RecipeCategory.MISC, registry.pressureTube().block(), 4)
+				machine(registry.machines().reactor().block(), "PGP", "GFG", "PIP", 'G', Items.GLASS, 'F', Items.FURNACE, 'I', ingotIron);
+				shaped(RecipeCategory.MISC, registry.machines().press().block())
+					.pattern("ITI")
+					.pattern("IBI")
+					.pattern("III")
+					.define('I', ingotIron)
+					.define('T', Items.PISTON)
+					.define('B', Items.IRON_BLOCK)
+					.unlockedBy("has_iron_ingot", has(ingotIron))
+					.save(output);
+				machine(registry.machines().heater().block(), "PBP", "RDR", "PFP", 'B', Items.BLAZE_ROD, 'R', Items.REDSTONE, 'D', Items.DIAMOND, 'F', Items.BLAST_FURNACE);
+				machine(registry.machines().crusher().block(), "PTP", "IFI", "PIP", 'T', Items.PISTON, 'F', Items.FURNACE, 'I', ingotIron);
+				Item plateIron = registry.materials().items(MaterialForm.PLATE).get("iron");
+				Item plateCopper = registry.materials().items(MaterialForm.PLATE).get("copper");
+				Item pvc = dust("polyvinyl_chloride");
+				Item polyethylene = dust("polyethylene");
+				shaped(RecipeCategory.MISC, registry.machines().tube().block(), 8)
+					.pattern("PPP")
+					.pattern("V V")
+					.pattern("PPP")
+					.define('P', plateIron)
+					.define('V', pvc)
+					.unlockedBy("has_pvc", has(pvc))
+					.save(output);
+				conduit(registry.machines().heatPipe().block(), 8, plateCopper, "PPP", "   ", "PPP");
+				conduit(registry.machines().cable().block(), 6, plateCopper, "PPP");
+				shaped(RecipeCategory.MISC, registry.machines().pressureTube().block(), 4)
 					.pattern("PPP")
 					.pattern("PGP")
 					.pattern("PPP")
@@ -216,15 +242,25 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 					.define('G', Items.GLASS)
 					.unlockedBy("has_iron_plate", has(plateIron))
 					.save(output);
-				shaped(RecipeCategory.MISC, registry.itemPipe().block(), 4)
-					.pattern(" P ")
+				shaped(RecipeCategory.MISC, registry.machines().itemPipe().block(), 4)
+					.pattern("DPD")
 					.pattern("PHP")
-					.pattern(" P ")
+					.pattern("DPD")
 					.define('P', plateIron)
+					.define('D', polyethylene)
 					.define('H', Items.HOPPER)
+					.unlockedBy("has_polyethylene", has(polyethylene))
+					.save(output);
+				shaped(RecipeCategory.TOOLS, registry.tools().geiger())
+					.pattern("PCP")
+					.pattern("PRP")
+					.pattern("PPP")
+					.define('P', plateIron)
+					.define('C', plateCopper)
+					.define('R', Items.REDSTONE)
 					.unlockedBy("has_iron_plate", has(plateIron))
 					.save(output);
-				shaped(RecipeCategory.TOOLS, registry.wrench())
+				shaped(RecipeCategory.TOOLS, registry.tools().wrench())
 					.pattern("I I")
 					.pattern(" P ")
 					.pattern(" I ")
@@ -232,7 +268,7 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 					.define('P', plateIron)
 					.unlockedBy("has_iron_plate", has(plateIron))
 					.save(output);
-				shaped(RecipeCategory.MISC, registry.heatShunt().block())
+				shaped(RecipeCategory.MISC, registry.machines().heatShunt().block())
 					.pattern("C C")
 					.pattern("CIC")
 					.pattern("C C")
@@ -243,11 +279,11 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 				buildVanillaBridges();
 				buildAlloysAndTools();
 				buildPlateGear();
-				machine(registry.gasVent().block(), "PBP", "B B", "PPP", 'B', Items.IRON_BARS);
-				machine(registry.itemVoid().block(), "PPP", "PHP", "PLP", 'H', Items.HOPPER, 'L', Items.LAVA_BUCKET);
-				Item plateLead = registry.items(MaterialForm.PLATE).get("lead");
-				Item acidCell = registry.items(MaterialForm.CELL).get("sulfuric_acid");
-				shaped(RecipeCategory.MISC, registry.battery().block())
+				machine(registry.machines().gasVent().block(), "PBP", "B B", "PPP", 'B', Items.IRON_BARS);
+				machine(registry.machines().itemVoid().block(), "PPP", "PHP", "PLP", 'H', Items.HOPPER, 'L', Items.LAVA_BUCKET);
+				Item plateLead = registry.materials().items(MaterialForm.PLATE).get("lead");
+				Item acidCell = registry.materials().items(MaterialForm.CELL).get("sulfuric_acid");
+				shaped(RecipeCategory.MISC, registry.machines().battery().block())
 					.pattern("LLL")
 					.pattern("LAL")
 					.pattern("LLL")
@@ -255,11 +291,94 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 					.define('A', acidCell)
 					.unlockedBy("has_lead_plate", has(plateLead))
 					.save(output);
-				machine(registry.pressureGenerator().block(), "PTP", "CRC", "PIP", 'T', Items.PISTON, 'C', plateCopper, 'R', Items.REDSTONE_BLOCK, 'I', ingotIron);
-				machine(registry.pressureReactor().block(), "PTP", "PRP", "PDP", 'T', Items.PISTON, 'R', registry.reactor().block(), 'D', Items.DIAMOND);
-				machine(registry.gasTurbine().block(), "PTP", "CBC", "PIP", 'T', Items.PISTON, 'C', plateCopper, 'B', Items.BLAST_FURNACE, 'I', ingotIron);
-				machine(registry.solarPanel(), "GGG", "SSS", "CPC", 'G', Items.GLASS, 'S', registry.items(MaterialForm.DUST).get("silicon"), 'C', plateCopper);
-				machine(registry.airSeparator().block(), "PGP", "HFH", "PIP", 'G', Items.GLASS, 'H', Items.HOPPER, 'F', Items.FURNACE, 'I', ingotIron);
+				machine(registry.machines().pressureGenerator().block(), "PTP", "CRC", "PIP", 'T', Items.PISTON, 'C', plateCopper, 'R', Items.REDSTONE_BLOCK, 'I', ingotIron);
+				machine(registry.machines().pressureReactor().block(), "PTP", "PRP", "PDP", 'T', Items.PISTON, 'R', registry.machines().reactor().block(), 'D', Items.DIAMOND);
+				machine(registry.machines().gasTurbine().block(), "PTP", "CBC", "PIP", 'T', Items.PISTON, 'C', plateCopper, 'B', Items.BLAST_FURNACE, 'I', ingotIron);
+				machine(registry.machines().solarPanel(), "GGG", "SSS", "CPC", 'G', Items.GLASS, 'S', registry.materials().items(MaterialForm.DUST).get("silicon"), 'C', plateCopper);
+				machine(registry.machines().airSeparator().block(), "PGP", "HFH", "PIP", 'G', Items.GLASS, 'H', Items.HOPPER, 'F', Items.FURNACE, 'I', ingotIron);
+				machine(registry.machines().electrolyzer().block(), "PCP", "GBG", "PIP", 'C', plateCopper, 'G', Items.GLASS, 'B', Items.BUCKET, 'I', ingotIron);
+				machine(registry.machines().oreSeparator().block(), "PHP", "BCB", "PIP", 'H', Items.HOPPER, 'B', Items.IRON_BARS, 'C', Items.CAULDRON, 'I', ingotIron);
+				machine(registry.machines().distillationColumn().block(), "PBP", "GCG", "PFP", 'B', Items.IRON_BARS, 'G', Items.GLASS, 'C', Items.CAULDRON, 'F', Items.FURNACE);
+				Item plateSteel = registry.materials().items(MaterialForm.PLATE).get("steel");
+				shaped(RecipeCategory.MISC, registry.machines().acceleratorTube().asItem(), 2)
+					.pattern("SGS")
+					.pattern("CRC")
+					.pattern("SGS")
+					.define('S', plateSteel)
+					.define('G', Items.GLASS)
+					.define('C', plateCopper)
+					.define('R', Items.REDSTONE_BLOCK)
+					.unlockedBy("has_steel_plate", has(plateSteel))
+					.save(output);
+				shaped(RecipeCategory.MISC, registry.machines().acceleratorMagnet().asItem(), 4)
+					.pattern("CPC")
+					.pattern("PRP")
+					.pattern("CPC")
+					.define('C', plateCopper)
+					.define('P', plateIron)
+					.define('R', Items.REDSTONE_BLOCK)
+					.unlockedBy("has_copper_plate", has(plateCopper))
+					.save(output);
+				machine(registry.machines().isotopeSeparator().block(), "PMP", "CRC", "PDP", 'M', registry.machines().acceleratorMagnet(), 'C', plateCopper, 'R', Items.REDSTONE_BLOCK, 'D', Items.DIAMOND);
+				Item plateLeadShield = registry.materials().items(MaterialForm.PLATE).get("lead");
+				shaped(RecipeCategory.MISC, registry.machines().decayChamber().block())
+					.pattern("LLL")
+					.pattern("LGL")
+					.pattern("LRL")
+					.define('L', plateLeadShield)
+					.define('G', Items.GLASS)
+					.define('R', Items.REDSTONE_BLOCK)
+					.unlockedBy("has_lead_plate", has(plateLeadShield))
+					.save(output);
+				Item plateSteelCore = registry.materials().items(MaterialForm.PLATE).get("steel");
+				Item plateLeadCore = registry.materials().items(MaterialForm.PLATE).get("lead");
+				Item ingotZirconium = registry.materials().items(MaterialForm.INGOT).get("zirconium");
+				Item ingotCadmium = registry.materials().items(MaterialForm.INGOT).get("cadmium");
+				shaped(RecipeCategory.MISC, registry.machines().reactorCasing().asItem(), 4)
+					.pattern("SLS")
+					.pattern("LBL")
+					.pattern("SLS")
+					.define('S', plateSteelCore)
+					.define('L', plateLeadCore)
+					.define('B', Items.IRON_BLOCK)
+					.unlockedBy("has_steel_plate", has(plateSteelCore))
+					.save(output);
+				shapeless(RecipeCategory.MISC, registry.machines().reactorPort().asItem())
+					.requires(registry.machines().reactorCasing().asItem())
+					.requires(Items.HOPPER)
+					.unlockedBy("has_casing", has(registry.machines().reactorCasing().asItem()))
+					.save(output);
+				shaped(RecipeCategory.MISC, registry.machines().fuelRod().asItem(), 2)
+					.pattern("Z")
+					.pattern("S")
+					.pattern("Z")
+					.define('Z', ingotZirconium)
+					.define('S', plateSteelCore)
+					.unlockedBy("has_zirconium", has(ingotZirconium))
+					.save(output);
+				shaped(RecipeCategory.MISC, registry.machines().controlRod().asItem(), 2)
+					.pattern("C")
+					.pattern("S")
+					.pattern("C")
+					.define('C', ingotCadmium)
+					.define('S', plateSteelCore)
+					.unlockedBy("has_cadmium", has(ingotCadmium))
+					.save(output);
+				shaped(RecipeCategory.MISC, registry.machines().nuclearReactor().block())
+					.pattern("SLS")
+					.pattern("FRF")
+					.pattern("SDS")
+					.define('S', plateSteelCore)
+					.define('L', plateLeadCore)
+					.define('F', registry.machines().fuelRod().asItem())
+					.define('R', registry.machines().reactor().block())
+					.define('D', Items.DIAMOND)
+					.unlockedBy("has_fuel_rod", has(registry.machines().fuelRod().asItem()))
+					.save(output);
+				machine(registry.machines().waterPump().block(), "PTP", "BHB", "PIP", 'T', Items.PISTON, 'B', Items.BUCKET, 'H', Items.HOPPER, 'I', ingotIron);
+				machine(registry.machines().condenser().block(), "PGP", "BCB", "PIP", 'G', Items.GLASS, 'B', Items.IRON_BARS, 'C', Items.CAULDRON, 'I', ingotIron);
+				machine(registry.machines().fluidTank().block(), "PGP", "GBG", "PGP", 'G', Items.GLASS, 'B', Items.BUCKET);
+				machine(registry.machines().particleAccelerator().block(), "PDP", "MRM", "PDP", 'D', Items.DIAMOND, 'M', registry.machines().acceleratorMagnet(), 'R', registry.machines().reactor().block());
 			}
 		};
 	}
