@@ -1,16 +1,16 @@
 package de.zonlykroks.chemistry.client.rrv;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.Chemistry;
-import de.zonlykroks.chemistry.block.machine.DecayChamberBlockEntity;
-import de.zonlykroks.chemistry.block.machine.ElectrolyzerBlockEntity;
-import de.zonlykroks.chemistry.block.machine.IsotopeSeparatorBlockEntity;
-import de.zonlykroks.chemistry.block.machine.NuclearReactorBlockEntity;
-import de.zonlykroks.chemistry.block.machine.ParticleAcceleratorBlockEntity;
+import de.zonlykroks.chemistry.block.machine.reactor.DecayChamberBlockEntity;
+import de.zonlykroks.chemistry.block.machine.reactor.ElectrolyzerBlockEntity;
+import de.zonlykroks.chemistry.block.machine.reactor.IsotopeSeparatorBlockEntity;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Compound;
 import de.zonlykroks.chemistry.chem.Isotope;
-import de.zonlykroks.chemistry.chem.Reaction;
+import de.zonlykroks.chemistry.chem.reaction.Reaction;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
+import de.zonlykroks.chemistry.multiblock.NuclearReactorBlockEntity;
+import de.zonlykroks.chemistry.multiblock.ParticleAcceleratorBlockEntity;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import java.util.ArrayList;
@@ -28,9 +28,6 @@ import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.resources.Identifier;
 
-/**
- * A {@link Reaction}: inputs on the left, outputs on the right, catalysts in the middle and the conditions below.
- */
 final class ReactionClientRecipe implements ReliableClientRecipe {
 	static final int WIDTH = 170;
 	static final int HEIGHT = 92;

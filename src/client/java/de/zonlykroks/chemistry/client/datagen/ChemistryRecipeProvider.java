@@ -1,8 +1,8 @@
 package de.zonlykroks.chemistry.client.datagen;
 
 import de.zonlykroks.chemistry.Chemistry;
+import de.zonlykroks.chemistry.recipe.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
-import de.zonlykroks.chemistry.registry.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.MaterialForm;
 
 import java.util.List;

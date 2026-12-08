@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry;
 
 import de.zonlykroks.chemistry.chem.ChemistryData;
-import de.zonlykroks.chemistry.chem.ReactionLoader;
+import de.zonlykroks.chemistry.chem.reaction.ReactionLoader;
 import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.network.ChemistrySync;
 import de.zonlykroks.chemistry.radiation.RadiationEffects;

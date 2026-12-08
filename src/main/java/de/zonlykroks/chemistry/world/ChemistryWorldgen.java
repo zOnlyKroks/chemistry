@@ -2,8 +2,8 @@ package de.zonlykroks.chemistry.world;
 
 import de.zonlykroks.chemistry.Chemistry;
 import de.zonlykroks.chemistry.chem.ChemistryData;
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.chem.OreSpec;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import java.util.List;

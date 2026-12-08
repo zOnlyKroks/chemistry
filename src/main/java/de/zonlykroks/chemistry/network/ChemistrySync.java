@@ -1,9 +1,9 @@
 package de.zonlykroks.chemistry.network;
 
 import de.zonlykroks.chemistry.Chemistry;
-import de.zonlykroks.chemistry.chem.Reaction;
-import de.zonlykroks.chemistry.chem.ReactionType;
-import de.zonlykroks.chemistry.chem.Reactions;
+import de.zonlykroks.chemistry.chem.reaction.Reaction;
+import de.zonlykroks.chemistry.chem.reaction.ReactionType;
+import de.zonlykroks.chemistry.chem.reaction.Reactions;
 import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.config.ConfigFile;
 
@@ -24,10 +24,8 @@ import net.fabricmc.fabric.api.networking.v1.ServerConfigurationConnectionEvents
 import net.fabricmc.fabric.api.networking.v1.ServerConfigurationNetworking;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 
-/**
- * Sends the server's reactions and config to clients: while they join (in the configuration phase, before the recipe
- * viewer builds its recipes) and after every {@code /reload}.
- */
+// Sends reactions + config to clients. Has to go out in the configuration phase, otherwise
+// RRV already built its recipe list by the time we join.
 public final class ChemistrySync {
 	private static final int MAX_SIZE = 16 * 1024 * 1024;
 

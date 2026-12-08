@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.client.rrv;
 
 import de.zonlykroks.chemistry.Chemistry;
-import de.zonlykroks.chemistry.registry.ProcessingRecipe;
+import de.zonlykroks.chemistry.recipe.ProcessingRecipe;
 
 import java.util.List;
 
@@ -14,9 +14,6 @@ import cc.cassian.rrv.common.recipe.inventory.SlotContent;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 
-/**
- * A single item in, single item out recipe of the crusher (or mortar) and the press.
- */
 final class ProcessingClientRecipe implements ReliableClientRecipe {
 	static final int WIDTH = 90;
 	static final int HEIGHT = 32;

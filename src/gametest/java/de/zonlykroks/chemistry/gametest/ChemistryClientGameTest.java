@@ -1,13 +1,13 @@
 package de.zonlykroks.chemistry.gametest;
 
-import de.zonlykroks.chemistry.block.machine.ItemProcessorBlockEntity;
-import de.zonlykroks.chemistry.chem.Reactions;
+import de.zonlykroks.chemistry.block.machine.processing.ItemProcessorBlockEntity;
+import de.zonlykroks.chemistry.chem.reaction.Reactions;
 import de.zonlykroks.chemistry.client.screen.BatteryScreen;
 import de.zonlykroks.chemistry.client.screen.ItemProcessorScreen;
 import de.zonlykroks.chemistry.client.screen.ReactorScreen;
 import de.zonlykroks.chemistry.config.ConfigFile;
+import de.zonlykroks.chemistry.recipe.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
-import de.zonlykroks.chemistry.registry.CrushingRecipes;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -30,10 +30,6 @@ import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
 import net.fabricmc.fabric.api.transfer.v1.storage.StorageUtil;
 import net.fabricmc.fabric.api.transfer.v1.transaction.Transaction;
 
-/**
- * Plays the mod in a real singleplayer world: custom reactions from the config folder, a crusher running a recipe
- * on power, and the machine screens, which it screenshots to {@code run/screenshots} for a look.
- */
 public class ChemistryClientGameTest implements FabricClientGameTest {
 	private static final String CUSTOM_REACTIONS = """
 		[
@@ -159,6 +155,6 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 		if (!condition) {
 			throw new AssertionError("Expected: " + what);
 		}
-		System.out.println("[chemistry-gametest] OK: " + what);
+		System.out.println("[chemistry-gametest] ok: " + what);
 	}
 }

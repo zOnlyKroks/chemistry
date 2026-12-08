@@ -26,7 +26,7 @@
 			"de.zonlykroks.chemistry.client.rrv.ChemistryRrvPlugin"
 		],
 		"fabric-datagen": [
-			"de.zonlykroks.chemistry.client.ChemistryDataGenerator"
+			"de.zonlykroks.chemistry.client.datagen.ChemistryDataGenerator"
 		]
 	},
 

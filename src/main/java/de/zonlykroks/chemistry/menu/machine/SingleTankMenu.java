@@ -1,6 +1,6 @@
 package de.zonlykroks.chemistry.menu.machine;
 
-import de.zonlykroks.chemistry.block.machine.SingleTankBlockEntity;
+import de.zonlykroks.chemistry.block.machine.tank.SingleTankBlockEntity;
 import de.zonlykroks.chemistry.menu.MachineMenu;
 import de.zonlykroks.chemistry.menu.TankSource;
 

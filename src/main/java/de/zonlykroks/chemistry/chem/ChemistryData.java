@@ -1,5 +1,9 @@
 package de.zonlykroks.chemistry.chem;
 
+import de.zonlykroks.chemistry.chem.reaction.Reaction;
+import de.zonlykroks.chemistry.chem.reaction.ReactionType;
+import de.zonlykroks.chemistry.chem.reaction.Reactions;
+
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
@@ -55,9 +59,7 @@ public final class ChemistryData {
 		return compounds.values();
 	}
 
-	/**
-	 * The reactions bundled with the mod. The reactions in play, after datapacks and the config folder, are {@link Reactions#all()}.
-	 */
+	// only the bundled ones, use Reactions.all() for what's actually loaded
 	public Collection<Reaction> builtinReactions() {
 		return builtinReactions.values();
 	}
@@ -179,9 +181,6 @@ public final class ChemistryData {
 			.orElseThrow(() -> new IllegalStateException("Unknown element " + symbol));
 	}
 
-	/**
-	 * @throws IllegalStateException if the reaction is unbalanced or refers to an unknown substance
-	 */
 	public void validate(Reaction reaction) {
 		if (reaction.inputs().isEmpty() || reaction.outputs().isEmpty()) {
 			throw new IllegalStateException("Reaction " + reaction.id() + " needs at least one input and one output");

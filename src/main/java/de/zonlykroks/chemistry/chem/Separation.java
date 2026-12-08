@@ -1,5 +1,7 @@
 package de.zonlykroks.chemistry.chem;
 
+import de.zonlykroks.chemistry.chem.reaction.ReactionType;
+
 import com.google.gson.JsonObject;
 
 public record Separation(ReactionType type, String method, int minKelvin, int maxKelvin) {

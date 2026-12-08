@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.block.power;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.MachineBlockEntity;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.menu.machine.BatteryMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 

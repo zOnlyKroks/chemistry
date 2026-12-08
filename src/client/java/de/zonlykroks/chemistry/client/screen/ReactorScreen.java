@@ -1,6 +1,6 @@
 package de.zonlykroks.chemistry.client.screen;
 
-import de.zonlykroks.chemistry.block.machine.ReactorBlockEntity;
+import de.zonlykroks.chemistry.block.machine.reactor.ReactorBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.ReactorMenu;
 
 import java.util.ArrayList;

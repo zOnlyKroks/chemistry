@@ -1,7 +1,6 @@
 package de.zonlykroks.chemistry.block.thermal;
 
 import de.zonlykroks.chemistry.block.MachineBlockEntity;
-import de.zonlykroks.chemistry.heat.ThermalStorage;
 import de.zonlykroks.chemistry.menu.SetpointMenu;
 import de.zonlykroks.chemistry.menu.machine.HeatShuntMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;

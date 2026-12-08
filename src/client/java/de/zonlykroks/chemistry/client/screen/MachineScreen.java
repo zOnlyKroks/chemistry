@@ -38,9 +38,7 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 		extractMachineTooltip(graphics, graphics.mouseX(), graphics.mouseY());
 	}
 
-	/**
-	 * Container screens lost their tooltip hook in 26.4: called after the screen is extracted.
-	 */
+	// 26.4 removed renderTooltip from container screens
 	protected void extractMachineTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		boolean overEnergy = menu.hasEnergy()
 			&& mouseX >= leftPos + ENERGY_X && mouseX < leftPos + ENERGY_X + ENERGY_WIDTH

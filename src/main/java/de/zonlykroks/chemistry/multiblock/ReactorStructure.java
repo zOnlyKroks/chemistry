@@ -1,6 +1,5 @@
 package de.zonlykroks.chemistry.multiblock;
 
-import de.zonlykroks.chemistry.block.machine.ReactorPortBlockEntity;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 import de.zonlykroks.chemistry.registry.MachineRegistry;
 

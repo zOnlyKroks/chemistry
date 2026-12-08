@@ -14,11 +14,6 @@ import net.minecraft.world.level.material.FlowingFluid;
 import net.minecraft.world.level.material.FluidState;
 import org.jspecify.annotations.NonNull;
 
-/**
- * A chemistry fluid. Since 26.4 source and flowing states are the same {@link FlowingFluid},
- * told apart by {@link FlowingFluid#SOURCE}; bucket, pickup sound and explosion resistance
- * come from the {@link net.minecraft.world.level.material.Fluid.Properties}.
- */
 public final class ChemFluid extends FlowingFluid {
 	private final FluidSet set;
 

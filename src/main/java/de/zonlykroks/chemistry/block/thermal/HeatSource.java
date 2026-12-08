@@ -1,7 +1,5 @@
 package de.zonlykroks.chemistry.block.thermal;
 
-import de.zonlykroks.chemistry.heat.ThermalStorage;
-
 import java.util.OptionalInt;
 
 import net.minecraft.core.BlockPos;

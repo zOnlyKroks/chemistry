@@ -3,12 +3,7 @@ package de.zonlykroks.chemistry.config;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * The gameplay config, read from {@code config/chemistry/config.json}.
- *
- * <p>On a server the server's values apply: they are sent to clients when they join, so screens and the recipe viewer
- * show the same numbers the machines use. {@link #get()} returns those while connected, the local file otherwise.
- */
+// Server values win while connected, see ChemistrySync
 public final class ChemistryConfig {
 	private static ChemistryConfig local = new ChemistryConfig();
 	private static ChemistryConfig fromServer;
@@ -28,12 +23,11 @@ public final class ChemistryConfig {
 	@ConfigEntry("Ore generation. Only applies to newly generated chunks, and needs a restart.")
 	public Worldgen worldgen = new Worldgen();
 
-	@ConfigEntry("Reactions. Add or replace reactions with JSON files in config/chemistry/reactions or in a datapack under data/<namespace>/chemistry/reactions; see config/chemistry/reactions/README.md.")
+	@ConfigEntry("Reactions. Add or replace reactions with JSON files in config/chemistry/reactions or in a datapack under data/<namespace>/chemistry/reactions.")
 	public Reactions reactions = new Reactions();
 
 	public static ChemistryConfig get() {
-		ChemistryConfig server = fromServer;
-		return server != null ? server : local;
+		return fromServer != null ? fromServer : local;
 	}
 
 	public static ChemistryConfig local() {
@@ -44,9 +38,6 @@ public final class ChemistryConfig {
 		local = ConfigFile.load();
 	}
 
-	/**
-	 * Applies the server's config on a client, or clears it with {@code null} on disconnect.
-	 */
 	public static void setFromServer(ChemistryConfig config) {
 		fromServer = config;
 	}

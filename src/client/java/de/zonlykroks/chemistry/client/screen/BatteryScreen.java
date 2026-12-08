@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.client.screen;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.power.BatteryBlockEntity;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.menu.machine.BatteryMenu;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;

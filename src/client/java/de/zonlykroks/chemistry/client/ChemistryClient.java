@@ -1,30 +1,31 @@
 package de.zonlykroks.chemistry.client;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
-import de.zonlykroks.chemistry.block.machine.CrusherBlockEntity;
-import de.zonlykroks.chemistry.block.machine.HeaterBlockEntity;
-import de.zonlykroks.chemistry.block.machine.PressBlockEntity;
-import de.zonlykroks.chemistry.block.machine.PressureGeneratorBlockEntity;
+import de.zonlykroks.chemistry.block.machine.processing.CrusherBlockEntity;
+import de.zonlykroks.chemistry.block.machine.processing.PressBlockEntity;
+import de.zonlykroks.chemistry.block.pressure.PressureGeneratorBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatShuntBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatSource;
+import de.zonlykroks.chemistry.block.thermal.HeaterBlockEntity;
 import de.zonlykroks.chemistry.chem.ChemistryData;
+import de.zonlykroks.chemistry.client.network.ClientSync;
 import de.zonlykroks.chemistry.client.screen.AcceleratorScreen;
 import de.zonlykroks.chemistry.client.screen.AirSeparatorScreen;
-import de.zonlykroks.chemistry.client.screen.CondenserScreen;
-import de.zonlykroks.chemistry.client.screen.NuclearReactorScreen;
-import de.zonlykroks.chemistry.client.screen.SingleTankScreen;
 import de.zonlykroks.chemistry.client.screen.BatteryScreen;
-import de.zonlykroks.chemistry.client.screen.ItemProcessorScreen;
+import de.zonlykroks.chemistry.client.screen.CondenserScreen;
 import de.zonlykroks.chemistry.client.screen.GasTurbineScreen;
+import de.zonlykroks.chemistry.client.screen.ItemProcessorScreen;
+import de.zonlykroks.chemistry.client.screen.NuclearReactorScreen;
 import de.zonlykroks.chemistry.client.screen.ReactorScreen;
 import de.zonlykroks.chemistry.client.screen.SetpointScreen;
+import de.zonlykroks.chemistry.client.screen.SingleTankScreen;
 import de.zonlykroks.chemistry.client.screen.VoidScreen;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.menu.machine.CrusherMenu;
 import de.zonlykroks.chemistry.menu.machine.HeatShuntMenu;
 import de.zonlykroks.chemistry.menu.machine.HeaterMenu;
 import de.zonlykroks.chemistry.menu.machine.PressMenu;
-import de.zonlykroks.chemistry.menu.machine.SingleTankMenu;
 import de.zonlykroks.chemistry.menu.machine.PressureGeneratorMenu;
+import de.zonlykroks.chemistry.menu.machine.SingleTankMenu;
 import de.zonlykroks.chemistry.menu.machine.VoidMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
@@ -90,9 +91,6 @@ public class ChemistryClient implements ClientModInitializer {
 		});
 	}
 
-	/**
-	 * Since 26.4 screen constructors live in {@link BuiltInClientRegistries#MENU_SCREEN}, keyed by the menu type's id.
-	 */
 	private static <M extends AbstractContainerMenu, U extends Screen & MenuAccess<M>> void screen(MenuType<? extends M> type, MenuScreens.ScreenConstructor<M, U> constructor) {
 		Registry.register(BuiltInClientRegistries.MENU_SCREEN, BuiltInRegistries.MENU.getKey(type), constructor);
 	}

@@ -12,9 +12,6 @@ import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 
-/**
- * Shared drawing and slot helpers for the RRV recipes.
- */
 final class RecipeArt {
 	static final int TEXT_COLOR = 0xFF404040;
 	static final int ARROW_WIDTH = 24;
@@ -28,9 +25,7 @@ final class RecipeArt {
 		return units * FluidStack.AMOUNT_FULL;
 	}
 
-	/**
-	 * A substance as RRV shows it: fluids as a fluid stack of {@code units} buckets, everything else as {@code units} items.
-	 */
+	// fluids as fluid stacks, everything else as items
 	static SlotContent substance(Substance substance, int units) {
 		var fluid = ChemistryRegistry.get().materials().fluids().get(substance.id());
 		if (fluid != null) {

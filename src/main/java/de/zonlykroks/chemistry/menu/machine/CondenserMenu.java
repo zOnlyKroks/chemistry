@@ -1,6 +1,6 @@
 package de.zonlykroks.chemistry.menu.machine;
 
-import de.zonlykroks.chemistry.block.machine.CondenserBlockEntity;
+import de.zonlykroks.chemistry.block.machine.tank.CondenserBlockEntity;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import java.util.List;

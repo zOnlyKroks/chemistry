@@ -1,8 +1,8 @@
 package de.zonlykroks.chemistry.client.datagen;
 
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
-import de.zonlykroks.chemistry.registry.ToolRegistry;
 import de.zonlykroks.chemistry.registry.MaterialForm;
+import de.zonlykroks.chemistry.registry.ToolRegistry;
 
 import java.util.concurrent.CompletableFuture;
 

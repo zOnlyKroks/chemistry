@@ -1,9 +1,9 @@
 package de.zonlykroks.chemistry.multiblock;
 
 import de.zonlykroks.chemistry.chem.ChemistryData;
-import de.zonlykroks.chemistry.chem.Reaction;
-import de.zonlykroks.chemistry.chem.Reactions;
-import de.zonlykroks.chemistry.chem.ReactionType;
+import de.zonlykroks.chemistry.chem.reaction.Reaction;
+import de.zonlykroks.chemistry.chem.reaction.ReactionType;
+import de.zonlykroks.chemistry.chem.reaction.Reactions;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import java.util.LinkedHashMap;

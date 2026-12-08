@@ -1,11 +1,11 @@
 package de.zonlykroks.chemistry.client.rrv;
 
-import de.zonlykroks.chemistry.chem.Reactions;
-import de.zonlykroks.chemistry.chem.ReactionType;
+import de.zonlykroks.chemistry.chem.reaction.ReactionType;
+import de.zonlykroks.chemistry.chem.reaction.Reactions;
+import de.zonlykroks.chemistry.recipe.CrushingRecipes;
+import de.zonlykroks.chemistry.recipe.PressingRecipes;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
-import de.zonlykroks.chemistry.registry.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.MachineRegistry;
-import de.zonlykroks.chemistry.registry.PressingRecipes;
 
 import java.util.EnumMap;
 import java.util.Map;
@@ -13,12 +13,6 @@ import java.util.Map;
 import cc.cassian.rrv.api.ReliableRecipeViewerClientPlugin;
 import cc.cassian.rrv.api.recipe.ItemView;
 
-/**
- * Reliable Recipe Viewer integration, loaded by RRV through the {@code rrv_client} entrypoint.
- *
- * <p>The recipes are built from the bundled chemistry data, which the client has as well as the server,
- * so they are provided on the client directly and nothing is synchronized.
- */
 public class ChemistryRrvPlugin implements ReliableRecipeViewerClientPlugin {
 	private Types types;
 
@@ -33,7 +27,7 @@ public class ChemistryRrvPlugin implements ReliableRecipeViewerClientPlugin {
 		});
 	}
 
-	// Built on first use, once the machines are registered, and kept so every reload shares the same type instances.
+	// cached so every reload reuses the same type instances
 	private Types types() {
 		if (types == null) {
 			ChemistryRegistry registry = ChemistryRegistry.get();

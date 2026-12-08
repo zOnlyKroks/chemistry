@@ -146,7 +146,7 @@ public final class MaterialRegistry {
 			.soundEvent(SoundEvents.BUCKET_FILL)
 			.explosionResistance(100.0F)));
 		set.bindFluid(fluid);
-		// Before 26.4 the flowing state was its own fluid: keep worlds with scheduled ticks of it loading.
+		// old worlds still have flowing_* ids from before 26.4
 		BuiltInRegistries.FLUID.addAlias(Chemistry.id("flowing_" + id), Chemistry.id(id));
 
 		ResourceKey<Block> blockKey = Registrar.key(Registries.BLOCK, id);

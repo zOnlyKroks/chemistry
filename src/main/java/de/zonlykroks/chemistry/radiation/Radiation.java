@@ -1,12 +1,11 @@
 package de.zonlykroks.chemistry.radiation;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.api.event.RadiationEvents;
-
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Element;
 import de.zonlykroks.chemistry.chem.Isotope;
 import de.zonlykroks.chemistry.chem.Substance;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 import de.zonlykroks.chemistry.registry.MaterialForm;
 
@@ -62,9 +61,6 @@ public final class Radiation {
 		return 0;
 	}
 
-	/**
-	 * The dose from the player's inventory, as modified by {@link RadiationEvents#MODIFY_DOSE}, before lead plate shielding.
-	 */
 	public static double rawDose(Player player) {
 		return RadiationEvents.MODIFY_DOSE.invoker().modifyDose(inventoryDose(player), player);
 	}

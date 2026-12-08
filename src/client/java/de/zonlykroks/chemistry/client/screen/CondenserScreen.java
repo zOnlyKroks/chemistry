@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.client.screen;
 
+import de.zonlykroks.chemistry.block.machine.tank.CondenserBlockEntity;
 import de.zonlykroks.chemistry.config.ChemistryConfig;
-import de.zonlykroks.chemistry.block.machine.CondenserBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.CondenserMenu;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;

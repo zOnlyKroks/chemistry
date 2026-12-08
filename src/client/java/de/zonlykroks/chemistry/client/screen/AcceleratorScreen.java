@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.client.screen;
 
-import de.zonlykroks.chemistry.block.machine.ParticleAcceleratorBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.ReactorMenu;
+import de.zonlykroks.chemistry.multiblock.ParticleAcceleratorBlockEntity;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;

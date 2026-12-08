@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.block.power;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.ServerTicking;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import org.jspecify.annotations.NonNull;

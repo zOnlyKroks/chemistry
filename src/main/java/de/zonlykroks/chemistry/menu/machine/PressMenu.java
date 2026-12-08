@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.menu.machine;
 
-import de.zonlykroks.chemistry.block.machine.ItemProcessorBlockEntity;
-import de.zonlykroks.chemistry.block.machine.PressBlockEntity;
+import de.zonlykroks.chemistry.block.machine.processing.ItemProcessorBlockEntity;
+import de.zonlykroks.chemistry.block.machine.processing.PressBlockEntity;
 import de.zonlykroks.chemistry.menu.ItemProcessorMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 

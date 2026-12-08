@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.block.power;
 
-import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.api.event.FuelEvents;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 
 import java.util.Map;
 import java.util.Optional;

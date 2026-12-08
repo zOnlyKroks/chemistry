@@ -1,7 +1,7 @@
 package de.zonlykroks.chemistry.block.conduit;
 
-import de.zonlykroks.chemistry.pressure.PressureConsumer;
-import de.zonlykroks.chemistry.pressure.PressureSource;
+import de.zonlykroks.chemistry.block.pressure.PressureConsumer;
+import de.zonlykroks.chemistry.block.pressure.PressureSource;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import org.jspecify.annotations.Nullable;

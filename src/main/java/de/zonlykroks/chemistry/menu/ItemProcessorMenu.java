@@ -1,6 +1,6 @@
 package de.zonlykroks.chemistry.menu;
 
-import de.zonlykroks.chemistry.block.machine.ItemProcessorBlockEntity;
+import de.zonlykroks.chemistry.block.machine.processing.ItemProcessorBlockEntity;
 
 import java.util.List;
 import java.util.function.BiPredicate;

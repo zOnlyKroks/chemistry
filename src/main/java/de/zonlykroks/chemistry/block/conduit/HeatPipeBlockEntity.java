@@ -1,6 +1,6 @@
 package de.zonlykroks.chemistry.block.conduit;
 
-import de.zonlykroks.chemistry.heat.ThermalStorage;
+import de.zonlykroks.chemistry.block.thermal.ThermalStorage;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import net.minecraft.core.BlockPos;

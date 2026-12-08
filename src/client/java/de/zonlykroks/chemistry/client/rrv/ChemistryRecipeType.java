@@ -14,9 +14,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 
-/**
- * A recipe category. It has no background texture: the recipes draw their own arrow and slot backgrounds.
- */
 final class ChemistryRecipeType implements ReliableClientRecipeType {
 	private final Identifier id;
 	private final Component title;
