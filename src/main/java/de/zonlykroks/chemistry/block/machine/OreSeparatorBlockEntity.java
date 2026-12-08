@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.chem.Reaction;
 import de.zonlykroks.chemistry.chem.ReactionType;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
@@ -8,7 +9,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class OreSeparatorBlockEntity extends ReactorBlockEntity {
-	private static final long ENERGY_PER_RUN = 150;
 	private static final int RUNS_PER_CYCLE = 4;
 
 	public OreSeparatorBlockEntity(BlockPos pos, BlockState state) {
@@ -28,6 +28,6 @@ public class OreSeparatorBlockEntity extends ReactorBlockEntity {
 
 	@Override
 	protected long energyCost(Reaction reaction) {
-		return ENERGY_PER_RUN;
+		return ChemistryConfig.get().machines.oreSeparatorEnergy;
 	}
 }

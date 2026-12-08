@@ -57,7 +57,7 @@ public final class ReactionEngine {
 		ChemistryRegistry registry = ChemistryRegistry.get();
 		FluidSet fluid = registry.materials().fluids().get(id);
 		if (fluid != null) {
-			FluidVariant variant = FluidVariant.of(fluid.still());
+			FluidVariant variant = FluidVariant.of(fluid.fluid());
 			long amount = units * FluidConstants.BUCKET;
 			long moved = insert ? ports.fluids().insert(variant, amount, transaction) : ports.fluids().extract(variant, amount, transaction);
 			return moved == amount;

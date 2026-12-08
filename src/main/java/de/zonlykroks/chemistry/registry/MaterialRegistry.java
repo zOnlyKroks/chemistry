@@ -22,12 +22,13 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.LiquidBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.FlowingFluid;
 import net.minecraft.world.level.material.Fluid;
@@ -68,7 +69,7 @@ public final class MaterialRegistry {
 	}
 
 	public FluidVariant variant(String id) {
-		return FluidVariant.of(fluids.get(id).still());
+		return FluidVariant.of(fluids.get(id).fluid());
 	}
 
 	public Optional<String> substanceOfCell(Item item) {
@@ -129,7 +130,7 @@ public final class MaterialRegistry {
 		Block block = Registrar.block("ore_" + substance.id(), Block::new, BlockBehaviour.Properties.of()
 			.strength(3.0F, 3.0F)
 			.requiresCorrectToolForDrops()
-			.sound(SoundType.STONE));
+			.sound(BlockSoundSets.STONE));
 		ores.put(substance.id(), block);
 		oreBlocks.add(block);
 		items.get(MaterialForm.ORE).put(substance.id(), block.asItem());
@@ -139,23 +140,28 @@ public final class MaterialRegistry {
 		FluidSet set = new FluidSet();
 		String id = substance.id();
 
-		FlowingFluid still = Registry.register(BuiltInRegistries.FLUID, Chemistry.id(id), new ChemFluid.Source(set));
-		FlowingFluid flowing = Registry.register(BuiltInRegistries.FLUID, Chemistry.id("flowing_" + id), new ChemFluid.Flowing(set));
-		set.bindFluids(still, flowing);
+		String cellId = MaterialForm.CELL.prefix() + "_" + id;
+		FlowingFluid fluid = Registry.register(BuiltInRegistries.FLUID, Chemistry.id(id), new ChemFluid(set, Fluid.Properties.of()
+			.bucketItem(Registrar.key(Registries.ITEM, cellId))
+			.soundEvent(SoundEvents.BUCKET_FILL)
+			.explosionResistance(100.0F)));
+		set.bindFluid(fluid);
+		// Before 26.4 the flowing state was its own fluid: keep worlds with scheduled ticks of it loading.
+		BuiltInRegistries.FLUID.addAlias(Chemistry.id("flowing_" + id), Chemistry.id(id));
 
 		ResourceKey<Block> blockKey = Registrar.key(Registries.BLOCK, id);
-		Block block = Registry.register(BuiltInRegistries.BLOCK, blockKey, new LiquidBlock(still, BlockBehaviour.Properties.of()
+		Block block = Registry.register(BuiltInRegistries.BLOCK, blockKey, new LiquidBlock(fluid, BlockBehaviour.Properties.of()
 			.replaceable()
 			.noCollision()
 			.strength(100.0F)
 			.pushReaction(PushReaction.POPPED)
 			.noLootTable()
 			.liquid()
-			.sound(SoundType.EMPTY)
+			.noSound()
 			.setId(blockKey)));
 		set.bindBlock(block);
 
-		Item cell = Registrar.item(MaterialForm.CELL.prefix() + "_" + id, properties -> new BucketItem(still, properties),
+		Item cell = Registrar.item(cellId, properties -> new BucketItem(fluid, properties),
 			new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1));
 		set.bindContainer(cell);
 
@@ -163,7 +169,6 @@ public final class MaterialRegistry {
 		substanceByCell.put(cell, id);
 		substanceByItem.put(cell, id);
 		fluids.put(id, set);
-		substanceByFluid.put(still, id);
-		substanceByFluid.put(flowing, id);
+		substanceByFluid.put(fluid, id);
 	}
 }

@@ -1,5 +1,8 @@
 package de.zonlykroks.chemistry.block.power;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
+import de.zonlykroks.chemistry.api.event.FuelEvents;
+
 import java.util.Map;
 import java.util.Optional;
 
@@ -24,6 +27,15 @@ public final class Fuels {
 	}
 
 	public static Optional<Integer> energyPerUnit(String substanceId) {
-		return Optional.ofNullable(KILOJOULES_PER_UNIT.get(substanceId)).map(kilojoules -> kilojoules * ENERGY_PER_KILOJOULE);
+		Integer custom = FuelEvents.ENERGY_PER_UNIT.invoker().energyPerUnit(substanceId);
+		if (custom != null) {
+			return scaled(custom);
+		}
+		return Optional.ofNullable(KILOJOULES_PER_UNIT.get(substanceId)).flatMap(kilojoules -> scaled(kilojoules * ENERGY_PER_KILOJOULE));
+	}
+
+	private static Optional<Integer> scaled(int energy) {
+		long scaled = Math.round(energy * ChemistryConfig.get().power.fuelEnergyMultiplier);
+		return scaled > 0 ? Optional.of((int) Math.min(Integer.MAX_VALUE, scaled)) : Optional.empty();
 	}
 }

@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.power;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.ServerTicking;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
@@ -17,7 +18,6 @@ import team.reborn.energy.api.EnergyStorage;
 import team.reborn.energy.api.base.SimpleEnergyStorage;
 
 public class SolarPanelBlockEntity extends BlockEntity implements ServerTicking {
-	private static final int OUTPUT_PER_TICK = 8;
 	private static final long PUSH_RATE = 200;
 	private static final int FULL_SKY_LIGHT = 15;
 
@@ -40,7 +40,7 @@ public class SolarPanelBlockEntity extends BlockEntity implements ServerTicking 
 	public void serverTick(Level level, BlockPos pos, BlockState state) {
 		boolean sunlit = level.isBrightOutside() && !level.isRaining() && level.getBrightness(LightLayer.SKY, pos.above()) >= FULL_SKY_LIGHT;
 		if (sunlit && storage.amount < storage.capacity) {
-			storage.amount = Math.min(storage.capacity, storage.amount + OUTPUT_PER_TICK);
+			storage.amount = Math.min(storage.capacity, storage.amount + ChemistryConfig.get().power.solarOutputPerTick);
 			setChanged();
 		}
 		EnergyPush.toNeighbours(level, pos, storage, PUSH_RATE);

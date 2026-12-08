@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.client.screen;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.power.BatteryBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.BatteryMenu;
 
@@ -18,9 +19,9 @@ public class BatteryScreen extends MachineScreen<BatteryMenu> {
 
 	@Override
 	protected void extractMachineLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		long stored = (long) menu.energyPermille() * BatteryBlockEntity.CAPACITY / 1000;
+		long stored = (long) menu.energyPermille() * ChemistryConfig.get().power.batteryCapacity / 1000;
 		label(graphics, "Charge: " + menu.energyPermille() / 10 + "%", 8, 24);
-		label(graphics, "~" + stored + " / " + BatteryBlockEntity.CAPACITY + " E", 8, 38);
+		label(graphics, "~" + stored + " / " + ChemistryConfig.get().power.batteryCapacity + " E", 8, 38);
 		label(graphics, "Max " + BatteryBlockEntity.TRANSFER_PER_TICK + " E/t in or out", 8, 52);
 	}
 }

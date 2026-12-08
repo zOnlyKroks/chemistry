@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.chem.Reaction;
 import de.zonlykroks.chemistry.chem.ReactionType;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
@@ -8,7 +9,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class DecayChamberBlockEntity extends ReactorBlockEntity {
-	public static final long COST_PER_RUN = 120;
 
 	private static final int DECAYS_PER_CYCLE = 4;
 
@@ -29,6 +29,6 @@ public class DecayChamberBlockEntity extends ReactorBlockEntity {
 
 	@Override
 	protected long energyCost(Reaction reaction) {
-		return COST_PER_RUN;
+		return ChemistryConfig.get().machines.decayChamberEnergy;
 	}
 }

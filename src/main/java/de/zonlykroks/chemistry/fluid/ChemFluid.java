@@ -1,13 +1,8 @@
 package de.zonlykroks.chemistry.fluid;
 
-import java.util.Optional;
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
@@ -15,32 +10,21 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.material.FlowingFluid;
-import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import org.jspecify.annotations.NonNull;
 
-public abstract class ChemFluid extends FlowingFluid {
+/**
+ * A chemistry fluid. Since 26.4 source and flowing states are the same {@link FlowingFluid},
+ * told apart by {@link FlowingFluid#SOURCE}; bucket, pickup sound and explosion resistance
+ * come from the {@link net.minecraft.world.level.material.Fluid.Properties}.
+ */
+public final class ChemFluid extends FlowingFluid {
 	private final FluidSet set;
 
-	protected ChemFluid(FluidSet set) {
+	public ChemFluid(FluidSet set, Properties properties) {
+		super(properties);
 		this.set = set;
-	}
-
-	@Override
-	public @NonNull Fluid getFlowing() {
-		return set.flowing();
-	}
-
-	@Override
-	public @NonNull Fluid getSource() {
-		return set.still();
-	}
-
-	@Override
-	public @NonNull Item getBucket() {
-		return set.container();
 	}
 
 	@Override
@@ -55,12 +39,12 @@ public abstract class ChemFluid extends FlowingFluid {
 	}
 
 	@Override
-	public int getSlopeFindDistance(LevelReader level) {
+	protected int getSlopeFindDistance(LevelReader level) {
 		return 4;
 	}
 
 	@Override
-	public int getDropOff(LevelReader level) {
+	protected int getDropOff(LevelReader level) {
 		return 1;
 	}
 
@@ -70,65 +54,12 @@ public abstract class ChemFluid extends FlowingFluid {
 	}
 
 	@Override
-	public @NonNull BlockState createLegacyBlock(FluidState fluidState) {
+	protected @NonNull BlockState createLegacyBlock(FluidState fluidState) {
 		return set.block().defaultBlockState().setValue(LiquidBlock.LEVEL, getLegacyLevel(fluidState));
 	}
 
 	@Override
-	public boolean isSame(Fluid other) {
-		return other == set.still() || other == set.flowing();
-	}
-
-	@Override
-	public boolean canBeReplacedWith(FluidState state, BlockGetter level, BlockPos pos, Fluid other, Direction direction) {
+	protected boolean canBeReplacedWith(FluidState state, BlockGetter level, BlockPos pos, FluidState other, Direction direction) {
 		return false;
-	}
-
-	@Override
-	protected float getExplosionResistance() {
-		return 100.0F;
-	}
-
-	@Override
-	public @NonNull Optional<SoundEvent> getPickupSound() {
-		return Optional.of(SoundEvents.BUCKET_FILL);
-	}
-
-	public static final class Flowing extends ChemFluid {
-		public Flowing(FluidSet set) {
-			super(set);
-		}
-
-		@Override
-		protected void createFluidStateDefinition(StateDefinition.Builder<Fluid, FluidState> builder) {
-			super.createFluidStateDefinition(builder);
-			builder.add(LEVEL);
-		}
-
-		@Override
-		public int getAmount(FluidState fluidState) {
-			return fluidState.getValue(LEVEL);
-		}
-
-		@Override
-		public boolean isSource(FluidState fluidState) {
-			return false;
-		}
-	}
-
-	public static final class Source extends ChemFluid {
-		public Source(FluidSet set) {
-			super(set);
-		}
-
-		@Override
-		public int getAmount(FluidState fluidState) {
-			return 8;
-		}
-
-		@Override
-		public boolean isSource(FluidState fluidState) {
-			return true;
-		}
 	}
 }

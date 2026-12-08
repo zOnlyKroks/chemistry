@@ -48,7 +48,7 @@ public abstract class MachineMenu extends AbstractContainerMenu {
 
 		for (int i = 0; i < slotPositions.size(); i++) {
 			int index = i;
-			addSlot(new Slot(container, i, slotPositions.get(i).x(), slotPositions.get(i).y()) {
+			addSlot(new Slot(container, i, slotPositions.get(i).x(), slotPositions.get(i).y(), Slot.Section.CONTAINER) {
 				@Override
 				public boolean mayPlace(@NonNull ItemStack stack) {
 					return MachineMenu.this.mayPlace(index, stack);

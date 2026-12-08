@@ -5,11 +5,10 @@ plugins {
 
 repositories {
 	maven {
-		name = "BlameJared"
-		url = uri("https://maven.blamejared.com/")
+		name = "Modrinth"
+		url = uri("https://api.modrinth.com/maven")
 		content {
-			includeGroup("mezz.jei")
-			includeGroup("net.mezzdev.config")
+			includeGroup("maven.modrinth")
 		}
 	}
 
@@ -36,6 +35,15 @@ fabricApi {
 		client = true
 		modId = "chemistry"
 	}
+
+	// Client game tests in src/gametest: they start a real singleplayer world. Run with ./gradlew runClientGameTest.
+	configureTests {
+		createSourceSet = true
+		modId = "chemistry-gametest"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
 }
 
 dependencies {
@@ -49,10 +57,11 @@ dependencies {
 	implementation("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 	include("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 
-	// JEI is optional at runtime: the plugin only compiles against its API and is loaded by JEI itself.
-	add("clientCompileOnly", "mezz.jei:jei-26.3-common-api:${providers.gradleProperty("jei_version").get()}")
-	add("clientCompileOnly", "mezz.jei:jei-26.3-fabric-api:${providers.gradleProperty("jei_version").get()}")
-	runtimeOnly("mezz.jei:jei-26.3-fabric:${providers.gradleProperty("jei_version").get()}")
+	// Reliable Recipe Viewer is optional: the plugin only compiles against its API and is loaded by RRV itself.
+	add("clientCompileOnly", "maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}")
+	// RRV 9.0.2 is built for 26.4-rc-2 and crashes on 26.4 while registering its fluid items (item registry already frozen).
+	// Re-enable once a build for 26.4 final is out.
+	// localRuntime("maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}")
 }
 
 tasks.processResources {

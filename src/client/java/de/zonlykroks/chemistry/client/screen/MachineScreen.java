@@ -20,8 +20,8 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 	}
 
 	@Override
-	public void extractBackground(@NonNull GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractBackground(graphics, mouseX, mouseY, partialTick);
+	public void extractBackground(@NonNull GuiGraphicsExtractor graphics) {
+		super.extractBackground(graphics);
 		ScreenPainter.panel(graphics, leftPos, topPos, imageWidth, imageHeight);
 		for (Slot slot : menu.slots) {
 			ScreenPainter.slot(graphics, leftPos + slot.x, topPos + slot.y, slotColor(slot));
@@ -29,12 +29,19 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 		if (menu.hasEnergy()) {
 			ScreenPainter.bar(graphics, leftPos + ENERGY_X, topPos + energyY(), ENERGY_WIDTH, 4, menu.energyPermille() * (ENERGY_WIDTH - 2) / 1000, 0xFF3BD16F);
 		}
-		extractMachineBackground(graphics, mouseX, mouseY);
+		extractMachineBackground(graphics, graphics.mouseX(), graphics.mouseY());
 	}
 
 	@Override
-	protected void extractTooltip(@NonNull GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractTooltip(graphics, mouseX, mouseY);
+	public void extractRenderState(@NonNull GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
+		extractMachineTooltip(graphics, graphics.mouseX(), graphics.mouseY());
+	}
+
+	/**
+	 * Container screens lost their tooltip hook in 26.4: called after the screen is extracted.
+	 */
+	protected void extractMachineTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		boolean overEnergy = menu.hasEnergy()
 			&& mouseX >= leftPos + ENERGY_X && mouseX < leftPos + ENERGY_X + ENERGY_WIDTH
 			&& mouseY >= topPos + energyY() && mouseY < topPos + energyY() + 4;
@@ -48,9 +55,9 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 	}
 
 	@Override
-	protected void extractLabels(@NonNull GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractLabels(graphics, mouseX, mouseY);
-		extractMachineLabels(graphics, mouseX, mouseY);
+	protected void extractLabels(@NonNull GuiGraphicsExtractor graphics) {
+		super.extractLabels(graphics);
+		extractMachineLabels(graphics, graphics.mouseX(), graphics.mouseY());
 	}
 
 	protected int slotColor(Slot slot) {

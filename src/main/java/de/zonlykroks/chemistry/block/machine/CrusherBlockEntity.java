@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.menu.machine.CrusherMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 import de.zonlykroks.chemistry.registry.CrushingRecipes;
@@ -16,7 +17,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class CrusherBlockEntity extends ItemProcessorBlockEntity {
-	public static final int CRUSH_TICKS = 100;
 
 	private static final long POWER_PER_TICK = 25;
 
@@ -36,7 +36,7 @@ public class CrusherBlockEntity extends ItemProcessorBlockEntity {
 
 	@Override
 	protected int processTicks() {
-		return CRUSH_TICKS;
+		return ChemistryConfig.get().machines.crusherTicks;
 	}
 
 	@Override

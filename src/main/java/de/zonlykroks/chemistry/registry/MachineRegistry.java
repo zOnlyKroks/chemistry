@@ -63,7 +63,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -421,7 +421,7 @@ public final class MachineRegistry {
 		Block block = Registrar.block(id, properties -> new MachineBlock(properties, machine::type, blockEntityFactory), BlockBehaviour.Properties.of()
 			.strength(strength)
 			.requiresCorrectToolForDrops()
-			.sound(SoundType.METAL));
+			.sound(BlockSoundSets.METAL));
 		machine.bind(
 			block,
 			blockEntityType(id, blockEntityFactory, block),
@@ -437,7 +437,7 @@ public final class MachineRegistry {
 		Block block = Registrar.block(id, properties -> new ConduitBlock(properties, conduit::type, factory), BlockBehaviour.Properties.of()
 			.strength(2.0F)
 			.requiresCorrectToolForDrops()
-			.sound(SoundType.METAL)
+			.sound(BlockSoundSets.METAL)
 			.noOcclusion());
 		conduit.bind(block, blockEntityType(id, factory, block));
 		conduits.add(conduit);
@@ -449,7 +449,7 @@ public final class MachineRegistry {
 		Block block = Registrar.block(id, factory, BlockBehaviour.Properties.of()
 			.strength(2.5F)
 			.requiresCorrectToolForDrops()
-			.sound(SoundType.METAL));
+			.sound(BlockSoundSets.METAL));
 		cubeBlocks.add(block);
 		return block;
 	}

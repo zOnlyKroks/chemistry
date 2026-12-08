@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.radiation;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import java.util.Locale;
@@ -13,7 +14,6 @@ import net.minecraft.world.item.ItemStack;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 
 public final class RadiationEffects {
-	private static final int INTERVAL_TICKS = 40;
 	private static final int EFFECT_TICKS = 120;
 
 	private RadiationEffects() {
@@ -21,14 +21,14 @@ public final class RadiationEffects {
 
 	public static void register() {
 		ServerTickEvents.END_SERVER_TICK.register(server -> {
-			if (server.getTickCount() % INTERVAL_TICKS != 0) {
+			if (server.getTickCount() % ChemistryConfig.get().radiation.checkIntervalTicks != 0) {
 				return;
 			}
 			for (ServerPlayer player : server.getPlayerList().getPlayers()) {
 				double raw = Radiation.rawDose(player);
 				double shielding = Radiation.shielding(player);
 				double dose = raw * (1 - shielding);
-				if (!player.isCreative() && !player.isSpectator()) {
+				if (ChemistryConfig.get().radiation.enabled && !player.isCreative() && !player.isSpectator()) {
 					apply(player, dose);
 				}
 				if (holdsGeiger(player)) {
@@ -40,13 +40,13 @@ public final class RadiationEffects {
 	}
 
 	private static void apply(ServerPlayer player, double dose) {
-		if (dose >= Radiation.MILD) {
+		if (dose >= ChemistryConfig.get().radiation.mildDose) {
 			player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, EFFECT_TICKS, 0));
 		}
-		if (dose >= Radiation.SEVERE) {
+		if (dose >= ChemistryConfig.get().radiation.severeDose) {
 			player.addEffect(new MobEffectInstance(MobEffects.POISON, EFFECT_TICKS, 0));
 		}
-		if (dose >= Radiation.LETHAL) {
+		if (dose >= ChemistryConfig.get().radiation.lethalDose) {
 			player.addEffect(new MobEffectInstance(MobEffects.WITHER, EFFECT_TICKS, 0));
 		}
 	}

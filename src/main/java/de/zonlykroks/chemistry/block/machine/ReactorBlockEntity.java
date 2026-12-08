@@ -1,9 +1,12 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
+import de.zonlykroks.chemistry.api.event.ReactionEvents;
 import de.zonlykroks.chemistry.block.MachineBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatSource;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Reaction;
+import de.zonlykroks.chemistry.chem.Reactions;
 import de.zonlykroks.chemistry.chem.ReactionEngine;
 import de.zonlykroks.chemistry.chem.ReactionType;
 import de.zonlykroks.chemistry.heat.ThermalStorage;
@@ -65,7 +68,6 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	// Bit i set means role slot i is an output; items 0-5 then tanks 0-3. Defaults: second half of each group outputs.
 	private static final int DEFAULT_OUTPUT_ROLES = 0b11_0011_1000;
 	private static final long TANK_CAPACITY = 16 * FluidConstants.BUCKET;
-	private static final int TICKS_PER_REACTION = 20;
 
 	private final SimpleContainer items = container(ITEM_SLOTS);
 	private final ContainerStorage itemStorage = ContainerStorage.of(items, null);
@@ -209,7 +211,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	public void serverTick(Level level, BlockPos pos, BlockState state) {
 		tickPressure(level, pos);
 		HeatSource.exchange(level, pos, thermal);
-		if (level.getGameTime() % TICKS_PER_REACTION != 0) {
+		if (level.getGameTime() % ChemistryConfig.get().machines.reactionIntervalTicks != 0) {
 			return;
 		}
 		thermal.setCapacity(VESSEL_KJ_PER_K + contentsHeatCapacity());
@@ -227,11 +229,11 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	private boolean runOnce() {
 		ReactionEngine.Ports inputs = new ReactionEngine.Ports(itemsWithRole(false), fluidsWithRole(false));
 		ReactionEngine.Ports outputs = new ReactionEngine.Ports(itemsWithRole(true), fluidsWithRole(true));
-		for (Reaction reaction : ChemistryData.get().reactions()) {
+		for (Reaction reaction : Reactions.all()) {
 			if (!ReactionEngine.canRun(reaction, reactionType(), thermal.roundedKelvin(), pressure)) {
 				continue;
 			}
-			if (!canRunHere(reaction)) {
+			if (!canRunHere(reaction) || !ReactionEvents.ALLOW.invoker().allowReaction(level, worldPosition, reaction)) {
 				continue;
 			}
 			long cost = energyCost(reaction);
@@ -243,6 +245,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 				if (reactionType() == ReactionType.THERMAL) {
 					ChemistryData.get().reactionEnthalpy(reaction, thermal.kelvin()).ifPresent(enthalpy -> thermal.addHeat(-enthalpy));
 				}
+				ReactionEvents.AFTER.invoker().afterReaction(level, worldPosition, reaction);
 				return true;
 			}
 		}

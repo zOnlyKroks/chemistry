@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.fluid.ProducerTank;
 import de.zonlykroks.chemistry.menu.machine.SingleTankMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
@@ -28,8 +29,6 @@ import net.fabricmc.fabric.api.transfer.v1.transaction.Transaction;
 public class WaterPumpBlockEntity extends SingleTankBlockEntity {
 	private static final long TANK_CAPACITY = 16 * FluidConstants.BUCKET;
 	private static final int TICKS_PER_CYCLE = 20;
-	private static final long BUCKETS_PER_CYCLE = 4;
-	private static final long POWER_PER_BUCKET = 150;
 
 	private final ProducerTank tank = new ProducerTank(TANK_CAPACITY, this::setChanged);
 
@@ -49,8 +48,8 @@ public class WaterPumpBlockEntity extends SingleTankBlockEntity {
 			return;
 		}
 		if (tank.getAmount() < TANK_CAPACITY && hasSource(level, pos)) {
-			long buckets = Math.min(BUCKETS_PER_CYCLE, (TANK_CAPACITY - tank.getAmount()) / FluidConstants.BUCKET);
-			if (buckets > 0 && drawEnergy(POWER_PER_BUCKET * buckets)) {
+			long buckets = Math.min(ChemistryConfig.get().machines.waterPumpBucketsPerSecond, (TANK_CAPACITY - tank.getAmount()) / FluidConstants.BUCKET);
+			if (buckets > 0 && drawEnergy(ChemistryConfig.get().machines.waterPumpEnergyPerBucket * buckets)) {
 				tank.produce(ChemistryRegistry.get().materials().variant("water"), buckets * FluidConstants.BUCKET);
 			}
 		}

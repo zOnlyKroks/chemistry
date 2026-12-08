@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.power;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.MachineBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.GasTurbineMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
@@ -35,7 +36,6 @@ import team.reborn.energy.api.base.SimpleEnergyStorage;
 public class GasTurbineBlockEntity extends MachineBlockEntity implements SidedStorageBlockEntity {
 	public static final int DATA_OUTPUT = 3;
 	public static final int DATA_COUNT = 4;
-	public static final long OUTPUT_PER_TICK = 120;
 
 	private static final long TANK_CAPACITY = 8 * FluidConstants.BUCKET;
 	private static final long PUSH_RATE = 400;
@@ -61,15 +61,15 @@ public class GasTurbineBlockEntity extends MachineBlockEntity implements SidedSt
 	public void serverTick(Level level, BlockPos pos, BlockState state) {
 		output = 0;
 		long energyPerUnit = fuelEnergyPerUnit();
-		if (energyPerUnit > 0 && energy.capacity - energy.amount >= OUTPUT_PER_TICK) {
-			long droplets = Math.ceilDiv(OUTPUT_PER_TICK * FluidConstants.BUCKET, energyPerUnit);
+		if (energyPerUnit > 0 && energy.capacity - energy.amount >= ChemistryConfig.get().power.gasTurbineOutputPerTick) {
+			long droplets = Math.ceilDiv(ChemistryConfig.get().power.gasTurbineOutputPerTick * FluidConstants.BUCKET, energyPerUnit);
 			if (tank.amount >= droplets) {
 				tank.amount -= droplets;
 				if (tank.amount == 0) {
 					tank.variant = FluidVariant.blank();
 				}
-				energy.amount += OUTPUT_PER_TICK;
-				output = (int) OUTPUT_PER_TICK;
+				energy.amount += ChemistryConfig.get().power.gasTurbineOutputPerTick;
+				output = (int) ChemistryConfig.get().power.gasTurbineOutputPerTick;
 				setChanged();
 			}
 		}

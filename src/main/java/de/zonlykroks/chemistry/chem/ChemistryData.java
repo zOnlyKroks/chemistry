@@ -27,13 +27,13 @@ public final class ChemistryData {
 	private final Map<String, Element> elements;
 	private final Map<String, Isotope> isotopes;
 	private final Map<String, Compound> compounds;
-	private final Map<String, Reaction> reactions;
+	private final Map<String, Reaction> builtinReactions;
 
 	private ChemistryData(Map<String, Element> elements, Map<String, Isotope> isotopes, Map<String, Compound> compounds, Map<String, Reaction> reactions) {
 		this.elements = elements;
 		this.isotopes = isotopes;
 		this.compounds = compounds;
-		this.reactions = reactions;
+		this.builtinReactions = reactions;
 	}
 
 	public static synchronized ChemistryData get() {
@@ -55,8 +55,11 @@ public final class ChemistryData {
 		return compounds.values();
 	}
 
-	public Collection<Reaction> reactions() {
-		return reactions.values();
+	/**
+	 * The reactions bundled with the mod. The reactions in play, after datapacks and the config folder, are {@link Reactions#all()}.
+	 */
+	public Collection<Reaction> builtinReactions() {
+		return builtinReactions.values();
 	}
 
 	public Optional<Substance> substance(String id) {
@@ -176,7 +179,16 @@ public final class ChemistryData {
 			.orElseThrow(() -> new IllegalStateException("Unknown element " + symbol));
 	}
 
-	private void validate(Reaction reaction) {
+	/**
+	 * @throws IllegalStateException if the reaction is unbalanced or refers to an unknown substance
+	 */
+	public void validate(Reaction reaction) {
+		if (reaction.inputs().isEmpty() || reaction.outputs().isEmpty()) {
+			throw new IllegalStateException("Reaction " + reaction.id() + " needs at least one input and one output");
+		}
+		if (reaction.inputs().values().stream().anyMatch(amount -> amount <= 0) || reaction.outputs().values().stream().anyMatch(amount -> amount <= 0)) {
+			throw new IllegalStateException("Reaction " + reaction.id() + " has an amount below 1");
+		}
 		if (reaction.type() == ReactionType.ACCELERATOR || reaction.type() == ReactionType.FISSION) {
 			int before = protons(reaction.inputs());
 			int after = protons(reaction.outputs());
@@ -334,7 +346,7 @@ public final class ChemistryData {
 		return present ? Optional.of(OreSpec.parse(json.getAsJsonObject("ore"))) : Optional.empty();
 	}
 
-	private static Reaction parseReaction(JsonObject json) {
+	public static Reaction parseReaction(JsonObject json) {
 		return new Reaction(
 			json.get("id").getAsString(),
 			parseAmounts(json.getAsJsonObject("inputs")),

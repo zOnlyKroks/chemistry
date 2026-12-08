@@ -2,6 +2,7 @@ package de.zonlykroks.chemistry.world;
 
 import de.zonlykroks.chemistry.Chemistry;
 import de.zonlykroks.chemistry.chem.ChemistryData;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.chem.OreSpec;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
@@ -44,8 +45,14 @@ public final class ChemistryWorldgen {
 	}
 
 	public static void registerBiomeModifications() {
-		ChemistryRegistry.get().materials().ores().keySet().forEach(id -> BiomeModifications.addFeature(
-			BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, placedKey(id)));
+		ChemistryConfig.Worldgen config = ChemistryConfig.local().worldgen;
+		if (!config.oresEnabled) {
+			return;
+		}
+		ChemistryRegistry.get().materials().ores().keySet().stream()
+			.filter(id -> !config.disabledOres.contains(id))
+			.forEach(id -> BiomeModifications.addFeature(
+				BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, placedKey(id)));
 	}
 
 	public static void bootstrapFeatures(BootstrapContext<Feature> context) {

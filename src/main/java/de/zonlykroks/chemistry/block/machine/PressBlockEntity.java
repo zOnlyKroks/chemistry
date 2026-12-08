@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.menu.machine.PressMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 import de.zonlykroks.chemistry.registry.PressingRecipes;
@@ -16,7 +17,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class PressBlockEntity extends ItemProcessorBlockEntity {
-	public static final int PRESS_TICKS = 60;
 
 	private static final long POWER_PER_TICK = 20;
 
@@ -36,7 +36,7 @@ public class PressBlockEntity extends ItemProcessorBlockEntity {
 
 	@Override
 	protected int processTicks() {
-		return PRESS_TICKS;
+		return ChemistryConfig.get().machines.pressTicks;
 	}
 
 	@Override

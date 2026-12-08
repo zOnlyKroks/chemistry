@@ -5,17 +5,12 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.material.FlowingFluid;
 
 public final class FluidSet {
-	private FlowingFluid still;
-	private FlowingFluid flowing;
+	private FlowingFluid fluid;
 	private Block block;
 	private Item container;
 
-	public FlowingFluid still() {
-		return still;
-	}
-
-	public FlowingFluid flowing() {
-		return flowing;
+	public FlowingFluid fluid() {
+		return fluid;
 	}
 
 	public Block block() {
@@ -26,9 +21,8 @@ public final class FluidSet {
 		return container;
 	}
 
-	public void bindFluids(FlowingFluid still, FlowingFluid flowing) {
-		this.still = still;
-		this.flowing = flowing;
+	public void bindFluid(FlowingFluid fluid) {
+		this.fluid = fluid;
 	}
 
 	public void bindBlock(Block block) {

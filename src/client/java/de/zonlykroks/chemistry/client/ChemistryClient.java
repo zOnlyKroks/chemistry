@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.client;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.machine.CrusherBlockEntity;
 import de.zonlykroks.chemistry.block.machine.HeaterBlockEntity;
 import de.zonlykroks.chemistry.block.machine.PressBlockEntity;
@@ -28,7 +29,14 @@ import de.zonlykroks.chemistry.menu.machine.VoidMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
 import net.minecraft.client.color.block.BlockTintSources;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.gui.screens.MenuScreens;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.MenuAccess;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.inventory.MenuType;
 import net.minecraft.client.renderer.block.FluidModel;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.resources.Identifier;
@@ -42,43 +50,50 @@ public class ChemistryClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
-		MenuScreens.register(ChemistryRegistry.get().machines().reactor().menu(), ReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().pressureReactor().menu(), ReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().electrolyzer().menu(), ReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().oreSeparator().menu(), ReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().distillationColumn().menu(), ReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().gasTurbine().menu(), GasTurbineScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().battery().menu(), BatteryScreen::new);
-		MenuScreens.<HeaterMenu, SetpointScreen<HeaterMenu>>register(ChemistryRegistry.get().machines().heater().menu(),
+		ClientSync.register();
+		screen(ChemistryRegistry.get().machines().reactor().menu(), ReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().pressureReactor().menu(), ReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().electrolyzer().menu(), ReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().oreSeparator().menu(), ReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().distillationColumn().menu(), ReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().gasTurbine().menu(), GasTurbineScreen::new);
+		screen(ChemistryRegistry.get().machines().battery().menu(), BatteryScreen::new);
+		ChemistryClient.<HeaterMenu, SetpointScreen<HeaterMenu>>screen(ChemistryRegistry.get().machines().heater().menu(),
 			(menu, inventory, title) -> new SetpointScreen<>(menu, inventory, title, "K", HeatSource.AMBIENT_KELVIN, HeaterBlockEntity.MAX_TARGET, 0xFFE0401C));
-		MenuScreens.<HeatShuntMenu, SetpointScreen<HeatShuntMenu>>register(ChemistryRegistry.get().machines().heatShunt().menu(),
+		ChemistryClient.<HeatShuntMenu, SetpointScreen<HeatShuntMenu>>screen(ChemistryRegistry.get().machines().heatShunt().menu(),
 			(menu, inventory, title) -> new SetpointScreen<>(menu, inventory, title, "K", HeatSource.AMBIENT_KELVIN, HeatShuntBlockEntity.MAX_THRESHOLD, 0xFFE08A2C));
-		MenuScreens.<VoidMenu, VoidScreen>register(ChemistryRegistry.get().machines().gasVent().menu(), VoidScreen::new);
-		MenuScreens.<VoidMenu, VoidScreen>register(ChemistryRegistry.get().machines().itemVoid().menu(), VoidScreen::new);
-		MenuScreens.<PressureGeneratorMenu, SetpointScreen<PressureGeneratorMenu>>register(ChemistryRegistry.get().machines().pressureGenerator().menu(),
+		ChemistryClient.<VoidMenu, VoidScreen>screen(ChemistryRegistry.get().machines().gasVent().menu(), VoidScreen::new);
+		ChemistryClient.<VoidMenu, VoidScreen>screen(ChemistryRegistry.get().machines().itemVoid().menu(), VoidScreen::new);
+		ChemistryClient.<PressureGeneratorMenu, SetpointScreen<PressureGeneratorMenu>>screen(ChemistryRegistry.get().machines().pressureGenerator().menu(),
 			(menu, inventory, title) -> new SetpointScreen<>(menu, inventory, title, "bar", PressureGeneratorBlockEntity.MIN_TARGET_BAR, PressureGeneratorBlockEntity.MAX_TARGET_BAR, 0xFF5AA0E0));
-		MenuScreens.register(ChemistryRegistry.get().machines().particleAccelerator().menu(), AcceleratorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().isotopeSeparator().menu(), ReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().decayChamber().menu(), ReactorScreen::new);
-		MenuScreens.<SingleTankMenu, SingleTankScreen>register(ChemistryRegistry.get().machines().waterPump().menu(),
+		screen(ChemistryRegistry.get().machines().particleAccelerator().menu(), AcceleratorScreen::new);
+		screen(ChemistryRegistry.get().machines().isotopeSeparator().menu(), ReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().decayChamber().menu(), ReactorScreen::new);
+		ChemistryClient.<SingleTankMenu, SingleTankScreen>screen(ChemistryRegistry.get().machines().waterPump().menu(),
 			(menu, inventory, title) -> new SingleTankScreen(menu, inventory, title, "Needs water beside it"));
-		MenuScreens.register(ChemistryRegistry.get().machines().condenser().menu(), CondenserScreen::new);
-		MenuScreens.<SingleTankMenu, SingleTankScreen>register(ChemistryRegistry.get().machines().fluidTank().menu(),
+		screen(ChemistryRegistry.get().machines().condenser().menu(), CondenserScreen::new);
+		ChemistryClient.<SingleTankMenu, SingleTankScreen>screen(ChemistryRegistry.get().machines().fluidTank().menu(),
 			(menu, inventory, title) -> new SingleTankScreen(menu, inventory, title, "Middle-click tank to void"));
-		MenuScreens.register(ChemistryRegistry.get().machines().nuclearReactor().menu(), NuclearReactorScreen::new);
-		MenuScreens.register(ChemistryRegistry.get().machines().airSeparator().menu(), AirSeparatorScreen::new);
-		MenuScreens.<CrusherMenu, ItemProcessorScreen<CrusherMenu>>register(ChemistryRegistry.get().machines().crusher().menu(),
-			(menu, inventory, title) -> new ItemProcessorScreen<>(menu, inventory, title, CrusherBlockEntity.CRUSH_TICKS, 0xFF9A9AA8, "Ore", "Dust"));
-		MenuScreens.<PressMenu, ItemProcessorScreen<PressMenu>>register(ChemistryRegistry.get().machines().press().menu(),
-			(menu, inventory, title) -> new ItemProcessorScreen<>(menu, inventory, title, PressBlockEntity.PRESS_TICKS, 0xFFC8B48C, "Ingot", "Plate"));
+		screen(ChemistryRegistry.get().machines().nuclearReactor().menu(), NuclearReactorScreen::new);
+		screen(ChemistryRegistry.get().machines().airSeparator().menu(), AirSeparatorScreen::new);
+		ChemistryClient.<CrusherMenu, ItemProcessorScreen<CrusherMenu>>screen(ChemistryRegistry.get().machines().crusher().menu(),
+			(menu, inventory, title) -> new ItemProcessorScreen<>(menu, inventory, title, ChemistryConfig.get().machines.crusherTicks, 0xFF9A9AA8, "Ore", "Dust"));
+		ChemistryClient.<PressMenu, ItemProcessorScreen<PressMenu>>screen(ChemistryRegistry.get().machines().press().menu(),
+			(menu, inventory, title) -> new ItemProcessorScreen<>(menu, inventory, title, ChemistryConfig.get().machines.pressTicks, 0xFFC8B48C, "Ingot", "Plate"));
 		ChemistryData data = ChemistryData.get();
 		ChemistryRegistry.get().materials().fluids().forEach((id, set) -> {
 			int color = data.require(id).argb();
 			FluidRenderingRegistry.register(
-				set.still(),
-				set.flowing(),
+				set.fluid(),
 				new FluidModel.Unbaked(WATER_STILL, WATER_FLOW, null, BlockTintSources.constant(color))
 			);
 		});
+	}
+
+	/**
+	 * Since 26.4 screen constructors live in {@link BuiltInClientRegistries#MENU_SCREEN}, keyed by the menu type's id.
+	 */
+	private static <M extends AbstractContainerMenu, U extends Screen & MenuAccess<M>> void screen(MenuType<? extends M> type, MenuScreens.ScreenConstructor<M, U> constructor) {
+		Registry.register(BuiltInClientRegistries.MENU_SCREEN, BuiltInRegistries.MENU.getKey(type), constructor);
 	}
 }

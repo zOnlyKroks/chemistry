@@ -3,13 +3,14 @@
 	"id": "chemistry",
 	"version": "${version}",
 	"name": "Chemistry",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Chemistry in your favourite block game. every element, hundreds of isotopes and compounds, and over 700 reactions. Mine ores, separate, react and electrolyse them, run a particle accelerator or a nuclear reactor, and keep an eye on your radiation dose",
 	"authors": [
-		"Me!"
+		"zOnlyKroks"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/zOnlyKroks/chemistry",
+		"sources": "https://github.com/zOnlyKroks/chemistry",
+		"issues": "https://github.com/zOnlyKroks/chemistry/issues"
 	},
 	"license": "AGPL-3.0",
 	"icon": "assets/chemistry/icon.png",
@@ -21,8 +22,8 @@
 		"client": [
 			"de.zonlykroks.chemistry.client.ChemistryClient"
 		],
-		"jei_mod_plugin": [
-			"de.zonlykroks.chemistry.client.jei.ChemistryJeiPlugin"
+		"rrv_client": [
+			"de.zonlykroks.chemistry.client.rrv.ChemistryRrvPlugin"
 		],
 		"fabric-datagen": [
 			"de.zonlykroks.chemistry.client.ChemistryDataGenerator"
@@ -30,11 +31,11 @@
 	},
 
 	"suggests": {
-		"jei": "*"
+		"rrv": "*"
 	},
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.3",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*",
 		"team_reborn_energy": ">=5.0.0"

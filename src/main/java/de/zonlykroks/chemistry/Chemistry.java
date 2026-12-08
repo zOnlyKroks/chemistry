@@ -1,13 +1,18 @@
 package de.zonlykroks.chemistry;
 
 import de.zonlykroks.chemistry.chem.ChemistryData;
+import de.zonlykroks.chemistry.chem.ReactionLoader;
+import de.zonlykroks.chemistry.config.ChemistryConfig;
+import de.zonlykroks.chemistry.network.ChemistrySync;
 import de.zonlykroks.chemistry.radiation.RadiationEffects;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 import de.zonlykroks.chemistry.world.ChemistryWorldgen;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
 
 import net.minecraft.resources.Identifier;
+import net.minecraft.server.packs.PackType;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -20,14 +25,17 @@ public class Chemistry implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		long start = System.nanoTime();
+		ChemistryConfig.loadLocal();
 		ChemistryData data = ChemistryData.get();
 		long loaded = System.nanoTime();
 		ChemistryRegistry.get().registerAll();
 		long registered = System.nanoTime();
 		ChemistryWorldgen.registerBiomeModifications();
 		RadiationEffects.register();
-		LOGGER.info("Loaded {} elements, {} isotopes, {} compounds, {} reactions (data {} ms, registration {} ms)",
-			data.elements().size(), data.isotopes().size(), data.compounds().size(), data.reactions().size(),
+		ResourceLoader.get(PackType.SERVER_DATA).registerReloadListener(ReactionLoader.ID, new ReactionLoader());
+		ChemistrySync.register();
+		LOGGER.info("Loaded {} elements, {} isotopes, {} compounds, {} built-in reactions (data {} ms, registration {} ms)",
+			data.elements().size(), data.isotopes().size(), data.compounds().size(), data.builtinReactions().size(),
 			(loaded - start) / 1_000_000, (registered - loaded) / 1_000_000);
 	}
 

@@ -1,5 +1,7 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
+import de.zonlykroks.chemistry.api.event.NuclearReactorEvents;
 import de.zonlykroks.chemistry.block.power.EnergyPush;
 import de.zonlykroks.chemistry.block.power.Fuels;
 import de.zonlykroks.chemistry.block.thermal.HeatSource;
@@ -29,7 +31,6 @@ public class NuclearReactorBlockEntity extends MultiblockControllerBlockEntity {
 	public static final int NEUTRON_TANK = 2;
 	public static final int ASSEMBLED_FLAG = 1 << 14;
 	public static final int ROD_MASK = ASSEMBLED_FLAG - 1;
-	public static final double MELTDOWN_KELVIN = 1500;
 	public static final double OPERATING_KELVIN = 330;
 
 	private static final int CYCLE_TICKS = 20;
@@ -38,7 +39,6 @@ public class NuclearReactorBlockEntity extends MultiblockControllerBlockEntity {
 	private static final double THERMAL_RATIO = 3.0;
 	private static final double POWER_PER_ROD_TICK = 20;
 	private static final double COOLANT_KJ_PER_BUCKET = 12_000;
-	private static final double ENERGY_PER_ITEM = 600_000;
 	private static final long PUSH_RATE = 2_000;
 	private static final double BACKGROUND_NEUTRON_CHANCE = 0.25;
 	private static final double CONTROL_ABSORPTION = 2.5;
@@ -55,11 +55,11 @@ public class NuclearReactorBlockEntity extends MultiblockControllerBlockEntity {
 	}
 
 	public static long energyPerBurn() {
-		return Math.round(ENERGY_PER_ITEM);
+		return Math.round(ChemistryConfig.get().nuclear.energyPerFuelItem);
 	}
 
 	public static double heatPerBurn() {
-		return ENERGY_PER_ITEM * THERMAL_RATIO / Fuels.ENERGY_PER_KILOJOULE;
+		return ChemistryConfig.get().nuclear.energyPerFuelItem * THERMAL_RATIO / Fuels.ENERGY_PER_KILOJOULE;
 	}
 
 	public static boolean isAssembled(int extra) {
@@ -115,11 +115,11 @@ public class NuclearReactorBlockEntity extends MultiblockControllerBlockEntity {
 			return;
 		}
 		thermal().setCapacity(VESSEL_KJ_PER_K_BASE + VESSEL_KJ_PER_K_PER_ROD * fuelRods);
-		double produced = isAssembled() && !level.hasNeighborSignal(pos) ? produce(level) : 0;
+		boolean overheated = thermal().kelvin() >= ChemistryConfig.get().nuclear.meltdownKelvin;
+		double produced = isAssembled() && !level.hasNeighborSignal(pos) && !overheated ? produce(level) : 0;
 		cool();
 		status = produced > 0 ? STATUS_REACTING : STATUS_IDLE;
-		if (isAssembled() && thermal().kelvin() >= MELTDOWN_KELVIN) {
-			meltdown(level, pos);
+		if (isAssembled() && thermal().kelvin() >= ChemistryConfig.get().nuclear.meltdownKelvin && meltdown(level, pos)) {
 			return;
 		}
 		setChanged();
@@ -161,7 +161,7 @@ public class NuclearReactorBlockEntity extends MultiblockControllerBlockEntity {
 		Tanks.drain(neutrons, FluidConstants.BUCKET);
 		Tanks.fill(neutrons, materials.variant(FissionFuels.NEUTRON), reaction.outputs().getOrDefault(FissionFuels.NEUTRON, 0) * FluidConstants.BUCKET);
 		FissionFuels.depositFragments(items, FUEL_SLOTS, reaction);
-		fuelEnergy += ENERGY_PER_ITEM;
+		fuelEnergy += ChemistryConfig.get().nuclear.energyPerFuelItem;
 	}
 
 	private void cool() {
@@ -177,9 +177,22 @@ public class NuclearReactorBlockEntity extends MultiblockControllerBlockEntity {
 		thermal().addHeat(-Math.min(excess * thermal().capacity(), used * COOLANT_KJ_PER_BUCKET));
 	}
 
-	private void meltdown(Level level, BlockPos pos) {
-		float power = Math.min(12F, 4F + fuelRods / 2F);
+	/**
+	 * @return whether the reactor exploded
+	 */
+	private boolean meltdown(Level level, BlockPos pos) {
+		ChemistryConfig.Nuclear config = ChemistryConfig.get().nuclear;
+		float power = Math.min(config.maxExplosionPower, 4F + fuelRods / 2F);
+		if (NuclearReactorEvents.MELTDOWN.invoker().onMeltdown(level, pos, power)) {
+			return false;
+		}
+		if (!config.meltdownExplosions || power <= 0) {
+			// Shut down instead: the loaded fuel is spent, and the reactor stays off until it has cooled.
+			fuelEnergy = 0;
+			return false;
+		}
 		level.explode(null, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, power, Level.ExplosionInteraction.BLOCK);
+		return true;
 	}
 
 	@Override

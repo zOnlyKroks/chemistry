@@ -27,8 +27,8 @@ public abstract class TankMachineScreen<M extends MachineMenu & TankSource> exte
 	}
 
 	@Override
-	protected void extractTooltip(@NonNull GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractTooltip(graphics, mouseX, mouseY);
+	protected void extractMachineTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
+		super.extractMachineTooltip(graphics, mouseX, mouseY);
 		tanks.tooltip(menu, mouseX, mouseY, leftPos, topPos).ifPresent(text -> graphics.setTooltipForNextFrame(text, mouseX, mouseY));
 	}
 

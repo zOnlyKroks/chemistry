@@ -2,6 +2,7 @@ package de.zonlykroks.chemistry.multiblock;
 
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Reaction;
+import de.zonlykroks.chemistry.chem.Reactions;
 import de.zonlykroks.chemistry.chem.ReactionType;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
@@ -19,13 +20,21 @@ public final class FissionFuels {
 
 	private static Map<Item, Reaction> fuels;
 
+	static {
+		Reactions.onChange(FissionFuels::invalidate);
+	}
+
 	private FissionFuels() {
+	}
+
+	private static synchronized void invalidate() {
+		fuels = null;
 	}
 
 	private static synchronized Map<Item, Reaction> fuels() {
 		if (fuels == null) {
 			Map<Item, Reaction> built = new LinkedHashMap<>();
-			for (Reaction reaction : ChemistryData.get().reactions()) {
+			for (Reaction reaction : Reactions.all()) {
 				if (reaction.type() == ReactionType.FISSION) {
 					fuelItem(reaction).ifPresent(item -> built.put(item, reaction));
 				}

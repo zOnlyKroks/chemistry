@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.MachineBlockEntity;
 import de.zonlykroks.chemistry.menu.SetpointMenu;
 import de.zonlykroks.chemistry.menu.machine.PressureGeneratorMenu;
@@ -27,7 +28,6 @@ public class PressureGeneratorBlockEntity extends MachineBlockEntity implements 
 	private static final double COMPRESSION_BAR_PER_TICK = 2.0;
 	private static final double VENTING_BAR_PER_TICK = 2.0;
 	private static final double LEAK_FRACTION_PER_TICK = 0.002;
-	private static final long ENERGY_PER_BAR = 30;
 
 	private final ContainerData data = syncData(SetpointMenu.DATA_COUNT, this::dataValue);
 	private int target = DEFAULT_TARGET_BAR;
@@ -58,7 +58,7 @@ public class PressureGeneratorBlockEntity extends MachineBlockEntity implements 
 		pressure = Math.max(AMBIENT_BAR, pressure - LEAK_FRACTION_PER_TICK * (pressure - AMBIENT_BAR));
 		if (pressure < target) {
 			double wanted = Math.min(COMPRESSION_BAR_PER_TICK, target - pressure);
-			pressure += drawEnergyUpTo((long) Math.ceil(wanted * ENERGY_PER_BAR)) / (double) ENERGY_PER_BAR;
+			pressure += drawEnergyUpTo((long) Math.ceil(wanted * ChemistryConfig.get().machines.pressureGeneratorEnergyPerBar)) / (double) ChemistryConfig.get().machines.pressureGeneratorEnergyPerBar;
 		} else if (pressure > target) {
 			pressure = Math.max(target, pressure - VENTING_BAR_PER_TICK);
 		}

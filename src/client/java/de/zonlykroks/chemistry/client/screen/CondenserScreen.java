@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.client.screen;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.block.machine.CondenserBlockEntity;
 import de.zonlykroks.chemistry.menu.machine.CondenserMenu;
 
@@ -16,7 +17,7 @@ public class CondenserScreen extends TankMachineScreen<CondenserMenu> {
 
 	@Override
 	protected void extractPanelBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		int fill = menu.progress() * (BAR_WIDTH - 2) / CondenserBlockEntity.CONDENSE_TICKS;
+		int fill = menu.progress() * (BAR_WIDTH - 2) / ChemistryConfig.get().machines.condenserTicks;
 		ScreenPainter.bar(graphics, leftPos + 72, topPos + 44, BAR_WIDTH, 8, fill, 0xFF8AB4E0);
 	}
 

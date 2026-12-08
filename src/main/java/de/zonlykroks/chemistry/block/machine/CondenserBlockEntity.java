@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Element;
 import de.zonlykroks.chemistry.chem.Isotope;
@@ -41,7 +42,6 @@ import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
 public class CondenserBlockEntity extends SingleTankBlockEntity {
 	public static final int DATA_PROGRESS = DATA_FIRST_FREE;
 	public static final int DATA_COUNT = DATA_PROGRESS + 1;
-	public static final int CONDENSE_TICKS = 40;
 
 	private static final long TANK_CAPACITY = 16 * FluidConstants.BUCKET;
 	private static final long POWER_PER_TICK = 8;
@@ -70,12 +70,12 @@ public class CondenserBlockEntity extends SingleTankBlockEntity {
 		Map<Fluid, Item> built = new HashMap<>();
 		for (Element element : ChemistryData.get().elements()) {
 			if (element.metal() && element.state() == MatterState.LIQUID && materials.fluids().containsKey(element.id())) {
-				built.put(materials.fluids().get(element.id()).still(), materials.items(MaterialForm.INGOT).get(element.id()));
+				built.put(materials.fluids().get(element.id()).fluid(), materials.items(MaterialForm.INGOT).get(element.id()));
 			}
 		}
 		for (Isotope isotope : ChemistryData.get().isotopes()) {
 			if (isotope.metal() && isotope.state() == MatterState.LIQUID && materials.fluids().containsKey(isotope.id())) {
-				built.put(materials.fluids().get(isotope.id()).still(), materials.items(MaterialForm.DUST).get(isotope.id()));
+				built.put(materials.fluids().get(isotope.id()).fluid(), materials.items(MaterialForm.DUST).get(isotope.id()));
 			}
 		}
 		return built;
@@ -97,7 +97,7 @@ public class CondenserBlockEntity extends SingleTankBlockEntity {
 		Item result = tank.getAmount() >= FluidConstants.BUCKET ? recipes().get(tank.getResource().getFluid()) : null;
 		if (result == null || !hasRoomFor(result)) {
 			progress = 0;
-		} else if (drawEnergy(POWER_PER_TICK) && ++progress >= CONDENSE_TICKS) {
+		} else if (drawEnergy(POWER_PER_TICK) && ++progress >= ChemistryConfig.get().machines.condenserTicks) {
 			Tanks.drain(tank, FluidConstants.BUCKET);
 			ItemStack output = items.getItem(0);
 			if (output.isEmpty()) {

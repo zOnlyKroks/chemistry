@@ -1,4 +1,4 @@
-// 26.3	-999999999-01-01T00:00:00	Chemistry/Block Loot Tables
+// 26.4	-999999999-01-01T00:00:00	Chemistry/Block Loot Tables
 2678e12c4ba115e724d4113aa0412329f6441c5f data/chemistry/loot_table/blocks/accelerator_magnet.json
 827d7b52608fd9285426eeaa982d81807881dffc data/chemistry/loot_table/blocks/accelerator_tube.json
 210178d3624169abbafbf78c618dd01652736f54 data/chemistry/loot_table/blocks/air_separator.json

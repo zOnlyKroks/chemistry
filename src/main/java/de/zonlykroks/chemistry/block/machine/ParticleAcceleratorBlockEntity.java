@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry.block.machine;
 
+import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Reaction;
 import de.zonlykroks.chemistry.chem.ReactionType;
@@ -16,8 +17,6 @@ public class ParticleAcceleratorBlockEntity extends MultiblockControllerBlockEnt
 	public static final int PROTONS_PER_EXTRA_RADIUS = 20;
 
 	private static final int RING_CHECK_INTERVAL = 20;
-	private static final long BASE_COST = 5_000;
-	private static final long COST_PER_PROTON = 1_500;
 
 	private int ringRadius;
 
@@ -35,7 +34,7 @@ public class ParticleAcceleratorBlockEntity extends MultiblockControllerBlockEnt
 	}
 
 	public static long energyCost(int protons) {
-		return BASE_COST + COST_PER_PROTON * protons;
+		return ChemistryConfig.get().machines.acceleratorEnergy + ChemistryConfig.get().machines.acceleratorEnergyPerProton * protons;
 	}
 
 	@Override
