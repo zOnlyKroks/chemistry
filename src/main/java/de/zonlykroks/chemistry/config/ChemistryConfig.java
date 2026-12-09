@@ -26,6 +26,9 @@ public final class ChemistryConfig {
 	@ConfigEntry("Reactions. Add or replace reactions with JSON files in config/chemistry/reactions or in a datapack under data/<namespace>/chemistry/reactions.")
 	public Reactions reactions = new Reactions();
 
+	@ConfigEntry("Item tooltips. Client side, the server does not override these.")
+	public Tooltips tooltips = new Tooltips();
+
 	public static ChemistryConfig get() {
 		return fromServer != null ? fromServer : local;
 	}
@@ -149,6 +152,17 @@ public final class ChemistryConfig {
 
 		@ConfigEntry("Ores that do not generate, by substance id, like \"uraninite\". Vein sizes and counts can be changed with a datapack overriding data/chemistry/worldgen/placed_feature/ore_<id>.json.")
 		public List<String> disabledOres = new ArrayList<>();
+	}
+
+	public static final class Tooltips {
+		@ConfigEntry("Whether item tooltips show the chemical composition, for vanilla items too.")
+		public boolean showFormulas = true;
+
+		@ConfigEntry("Whether the composition line also gives the molar mass in g/mol.")
+		public boolean showMolarMass = true;
+
+		@ConfigEntry("Whether the composition line only appears while the advanced tooltips key (F3+H) is on.")
+		public boolean onlyWithAdvancedTooltips = false;
 	}
 
 	public static final class Reactions {

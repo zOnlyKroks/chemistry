@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "chemistry:item/dust_beta_sitosterol",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1186097
+      }
+    ]
+  }
+}

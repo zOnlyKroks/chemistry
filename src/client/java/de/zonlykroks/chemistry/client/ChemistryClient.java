@@ -1,12 +1,12 @@
 package de.zonlykroks.chemistry.client;
 
-import de.zonlykroks.chemistry.block.machine.processing.CrusherBlockEntity;
-import de.zonlykroks.chemistry.block.machine.processing.PressBlockEntity;
 import de.zonlykroks.chemistry.block.pressure.PressureGeneratorBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatShuntBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatSource;
 import de.zonlykroks.chemistry.block.thermal.HeaterBlockEntity;
 import de.zonlykroks.chemistry.chem.ChemistryData;
+import de.zonlykroks.chemistry.chem.Compositions;
+import de.zonlykroks.chemistry.chem.Substance;
 import de.zonlykroks.chemistry.client.network.ClientSync;
 import de.zonlykroks.chemistry.client.screen.AcceleratorScreen;
 import de.zonlykroks.chemistry.client.screen.AirSeparatorScreen;
@@ -29,20 +29,32 @@ import de.zonlykroks.chemistry.menu.machine.SingleTankMenu;
 import de.zonlykroks.chemistry.menu.machine.VoidMenu;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
 
+import java.util.List;
+import java.util.Locale;
+import java.util.OptionalDouble;
+import java.util.stream.Stream;
+
+import net.minecraft.ChatFormatting;
 import net.minecraft.client.color.block.BlockTintSources;
 import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.MenuAccess;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.world.inventory.AbstractContainerMenu;
-import net.minecraft.world.inventory.MenuType;
 import net.minecraft.client.renderer.block.FluidModel;
 import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.inventory.MenuType;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
 
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.fabricmc.fabric.api.client.render.fluid.v1.FluidRenderingRegistry;
 
 public class ChemistryClient implements ClientModInitializer {
@@ -52,6 +64,7 @@ public class ChemistryClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		ClientSync.register();
+		ItemTooltipCallback.EVENT.register(ChemistryClient::appendComposition);
 		screen(ChemistryRegistry.get().machines().reactor().menu(), ReactorScreen::new);
 		screen(ChemistryRegistry.get().machines().pressureReactor().menu(), ReactorScreen::new);
 		screen(ChemistryRegistry.get().machines().electrolyzer().menu(), ReactorScreen::new);
@@ -89,6 +102,32 @@ public class ChemistryClient implements ClientModInitializer {
 				new FluidModel.Unbaked(WATER_STILL, WATER_FLOW, null, BlockTintSources.constant(color))
 			);
 		});
+	}
+
+	// The chemical composition of the item, GregTech style: the formula, and the molar mass when it can be worked out.
+	private static void appendComposition(ItemStack stack, Item.TooltipContext context, TooltipFlag flag, List<Component> lines) {
+		ChemistryConfig.Tooltips settings = ChemistryConfig.local().tooltips;
+		if (!settings.showFormulas || settings.onlyWithAdvancedTooltips && !flag.isAdvanced()) {
+			return;
+		}
+		Compositions.of(stack.getItem()).ifPresent(formula -> {
+			MutableComponent line = Component.literal(Compositions.display(formula)).withStyle(ChatFormatting.DARK_AQUA);
+			if (settings.showMolarMass) {
+				molarMass(formula).ifPresent(mass -> line.append(Component.literal(
+					String.format(Locale.ROOT, "  %.2f g/mol", mass)).withStyle(ChatFormatting.DARK_GRAY)));
+			}
+			lines.add(line);
+		});
+	}
+
+	// Only for a formula that names exactly one substance: a mixture written out by hand has no single mass.
+	private static OptionalDouble molarMass(String formula) {
+		ChemistryData data = ChemistryData.get();
+		List<Substance> matches = Stream.<Substance>concat(data.elements().stream(), data.compounds().stream())
+			.filter(substance -> substance.formula().equals(formula))
+			.limit(2)
+			.toList();
+		return matches.size() == 1 ? data.molarMass(matches.getFirst()) : OptionalDouble.empty();
 	}
 
 	private static <M extends AbstractContainerMenu, U extends Screen & MenuAccess<M>> void screen(MenuType<? extends M> type, MenuScreens.ScreenConstructor<M, U> constructor) {

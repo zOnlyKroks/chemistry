@@ -2121,5 +2121,203 @@
    "size": 3,
    "count": 1
   }
+ },
+ {
+  "id": "soda_lime_glass",
+  "name": "Soda-Lime Glass",
+  "state": "solid",
+  "color": "C8E4EA",
+  "formula": "Na2CaSi6O14",
+  "item": "minecraft:glass",
+  "formation_enthalpy": -6750,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "diamond",
+  "name": "Diamond",
+  "state": "solid",
+  "color": "B9F2FF",
+  "formula": "C",
+  "item": "minecraft:diamond",
+  "formation_enthalpy": 1.9,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "quartz",
+  "name": "Quartz",
+  "state": "solid",
+  "color": "EDE8E0",
+  "formula": "(SiO2)2",
+  "item": "minecraft:quartz",
+  "formation_enthalpy": -1821.4,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "amethyst",
+  "name": "Amethyst",
+  "state": "solid",
+  "color": "9A5CC6",
+  "formula": "SiO2",
+  "item": "minecraft:amethyst_shard",
+  "formation_enthalpy": -910.7,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "calcite",
+  "name": "Calcite",
+  "state": "solid",
+  "color": "E8E4DA",
+  "formula": "(CaCO3)2",
+  "item": "minecraft:calcite",
+  "formation_enthalpy": -2413.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "dripstone",
+  "name": "Dripstone",
+  "state": "solid",
+  "color": "866043",
+  "formula": "CaCO3",
+  "item": "minecraft:dripstone_block",
+  "formation_enthalpy": -1206.9,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "concrete",
+  "name": "Hydrated Cement",
+  "state": "solid",
+  "color": "A0A09C",
+  "formula": "Ca3Si2O7(H2O)4",
+  "item": "minecraft:light_gray_concrete"
+ },
+ {
+  "id": "gunpowder",
+  "name": "Black Powder",
+  "state": "solid",
+  "color": "4A4A4F",
+  "components": {
+   "potassium_nitrate": 2,
+   "carbon": 3,
+   "sulfur": 1
+  },
+  "item": "minecraft:gunpowder"
+ },
+ {
+  "id": "hydroxyapatite",
+  "name": "Hydroxyapatite",
+  "state": "solid",
+  "color": "E8E2D0",
+  "formula": "Ca5(PO4)3OH",
+  "item": "minecraft:bone_meal",
+  "formation_enthalpy": -6738,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "kaolinite",
+  "name": "Kaolinite",
+  "state": "solid",
+  "color": "A9B2C4",
+  "formula": "Al2Si2O5(OH)4",
+  "item": "minecraft:clay_ball",
+  "formation_enthalpy": -4120,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "terracotta",
+  "name": "Metakaolin",
+  "state": "solid",
+  "color": "9E5B40",
+  "formula": "Al2Si2O7",
+  "item": "minecraft:terracotta"
+ },
+ {
+  "id": "obsidian",
+  "name": "Obsidian",
+  "state": "solid",
+  "color": "15101E",
+  "components": {
+   "silicon_dioxide": 8,
+   "magnesium_oxide": 1,
+   "iron_ii_oxide": 1
+  },
+  "item": "minecraft:obsidian"
+ },
+ {
+  "id": "slime",
+  "name": "Slime",
+  "state": "solid",
+  "color": "7EBF6E",
+  "components": {
+   "polyvinyl_chloride": 1,
+   "sassolite": 1,
+   "water": 2
+  },
+  "item": "minecraft:slime_ball"
+ },
+ {
+  "id": "copper_patina",
+  "name": "Copper Patina",
+  "state": "solid",
+  "color": "43B39D",
+  "formula": "Cu2(OH)2CO3",
+  "item": "minecraft:oxidized_copper",
+  "formation_enthalpy": -1054,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "coal",
+  "name": "Coal",
+  "state": "solid",
+  "color": "2B2B2B",
+  "formula": "C2",
+  "item": "minecraft:coal",
+  "formation_enthalpy": 0,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "beta_sitosterol",
+  "name": "beta-Sitosterol",
+  "formula": "C29H50O",
+  "state": "solid",
+  "color": "EDE6CF"
+ },
+ {
+  "id": "androstenedione",
+  "name": "Androstenedione",
+  "formula": "C19H26O2",
+  "state": "solid",
+  "color": "F2EEE4"
+ },
+ {
+  "id": "estrone",
+  "name": "Estrone",
+  "formula": "C18H22O2",
+  "state": "solid",
+  "color": "F4F0EA"
+ },
+ {
+  "id": "estradiol",
+  "name": "Estradiol",
+  "formula": "C18H24O2",
+  "state": "solid",
+  "color": "F8F4F0"
+ },
+ {
+  "id": "formic_acid",
+  "name": "Formic Acid",
+  "formula": "CH2O2",
+  "state": "liquid",
+  "color": "E4ECE0",
+  "formation_enthalpy": -424.7,
+  "formation_enthalpy_gas": -378.7,
+  "boiling_point": 373.8,
+  "enthalpy_verified": true
+ },
+ {
+  "id": "androstadienedione",
+  "name": "Androstadienedione",
+  "formula": "C19H24O2",
+  "state": "solid",
+  "color": "EFEAD8"
  }
 ]

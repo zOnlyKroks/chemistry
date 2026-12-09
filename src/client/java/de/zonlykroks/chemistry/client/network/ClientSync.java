@@ -1,6 +1,8 @@
 package de.zonlykroks.chemistry.client.network;
 
 import de.zonlykroks.chemistry.Chemistry;
+import de.zonlykroks.chemistry.chem.CompositionLoader;
+import de.zonlykroks.chemistry.chem.Compositions;
 import de.zonlykroks.chemistry.chem.reaction.Reactions;
 import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.config.ConfigFile;
@@ -20,6 +22,8 @@ public final class ClientSync {
 		ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> {
 			ChemistryConfig.setFromServer(null);
 			Reactions.reset();
+			// the server's datapack rules go away with it, ours stay
+			Compositions.setExtraRules(CompositionLoader.configRules());
 		});
 	}
 

@@ -8741,5 +8741,278 @@
   },
   "temperature": 298,
   "type": "electrolysis"
+ },
+ {
+  "id": "amethyst_growth",
+  "inputs": {
+   "silicon_dioxide": 1
+  },
+  "outputs": {
+   "amethyst": 1
+  },
+  "temperature": 700,
+  "catalyst": [
+   "water",
+   "iron_iii_oxide"
+  ],
+  "min_pressure": 120,
+  "type": "thermal"
+ },
+ {
+  "id": "quartz_growth",
+  "inputs": {
+   "silicon_dioxide": 2
+  },
+  "outputs": {
+   "quartz": 1
+  },
+  "temperature": 650,
+  "catalyst": "water",
+  "min_pressure": 100,
+  "type": "thermal"
+ },
+ {
+  "id": "diamond_synthesis",
+  "inputs": {
+   "carbon": 1
+  },
+  "outputs": {
+   "diamond": 1
+  },
+  "temperature": 1700,
+  "catalyst": [
+   "iron",
+   "nickel"
+  ],
+  "min_pressure": 250,
+  "type": "thermal"
+ },
+ {
+  "id": "glass_melting",
+  "inputs": {
+   "sodium_carbonate": 1,
+   "calcium_carbonate": 1,
+   "silicon_dioxide": 6
+  },
+  "outputs": {
+   "soda_lime_glass": 1,
+   "carbon_dioxide": 2
+  },
+  "temperature": 1700,
+  "type": "thermal"
+ },
+ {
+  "id": "dripstone_carbonation",
+  "inputs": {
+   "calcium_hydroxide": 1,
+   "carbon_dioxide": 1
+  },
+  "outputs": {
+   "dripstone": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "catalyst": "water",
+  "type": "thermal"
+ },
+ {
+  "id": "calcite_carbonation",
+  "inputs": {
+   "calcium_hydroxide": 2,
+   "carbon_dioxide": 2
+  },
+  "outputs": {
+   "calcite": 1,
+   "water": 2
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "cement_hydration",
+  "inputs": {
+   "tricalcium_silicate": 2,
+   "water": 7
+  },
+  "outputs": {
+   "concrete": 1,
+   "calcium_hydroxide": 3
+  },
+  "temperature": 298,
+  "type": "thermal"
+ },
+ {
+  "id": "gunpowder_mixing",
+  "inputs": {
+   "potassium_nitrate": 2,
+   "carbon": 3,
+   "sulfur": 1
+  },
+  "outputs": {
+   "gunpowder": 1
+  },
+  "temperature": 300,
+  "type": "thermal"
+ },
+ {
+  "id": "hydroxyapatite_exchange",
+  "inputs": {
+   "apatite": 1,
+   "water": 1
+  },
+  "outputs": {
+   "hydroxyapatite": 1,
+   "hydrogen_fluoride": 1
+  },
+  "temperature": 400,
+  "type": "thermal"
+ },
+ {
+  "id": "kaolinite_synthesis",
+  "inputs": {
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 2,
+   "water": 2
+  },
+  "outputs": {
+   "kaolinite": 1
+  },
+  "temperature": 450,
+  "type": "thermal"
+ },
+ {
+  "id": "terracotta_firing",
+  "inputs": {
+   "kaolinite": 1
+  },
+  "outputs": {
+   "terracotta": 1,
+   "water": 2
+  },
+  "temperature": 800,
+  "type": "thermal"
+ },
+ {
+  "id": "obsidian_fusion",
+  "inputs": {
+   "silicon_dioxide": 8,
+   "magnesium_oxide": 1,
+   "iron_ii_oxide": 1
+  },
+  "outputs": {
+   "obsidian": 1
+  },
+  "temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "slime_crosslinking",
+  "inputs": {
+   "polyvinyl_chloride": 1,
+   "sassolite": 1,
+   "water": 2
+  },
+  "outputs": {
+   "slime": 1
+  },
+  "temperature": 350,
+  "type": "thermal"
+ },
+ {
+  "id": "copper_patination",
+  "inputs": {
+   "copper": 2,
+   "water": 1,
+   "carbon_dioxide": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "copper_patina": 1
+  },
+  "temperature": 350,
+  "type": "thermal"
+ },
+ {
+  "id": "methane_pyrolysis",
+  "inputs": {
+   "methane": 2
+  },
+  "outputs": {
+   "coal": 1,
+   "hydrogen": 8
+  },
+  "temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "sterol_side_chain_cleavage",
+  "inputs": {
+   "beta_sitosterol": 1,
+   "oxygen": 33
+  },
+  "outputs": {
+   "androstenedione": 1,
+   "carbon_dioxide": 10,
+   "water": 12
+  },
+  "temperature": 300,
+  "max_temperature": 315,
+  "type": "thermal"
+ },
+ {
+  "id": "aromatase_reaction",
+  "inputs": {
+   "androstenedione": 1,
+   "oxygen": 6,
+   "hydrogen": 6
+  },
+  "outputs": {
+   "estrone": 1,
+   "formic_acid": 1,
+   "water": 4
+  },
+  "temperature": 300,
+  "max_temperature": 315,
+  "type": "thermal"
+ },
+ {
+  "id": "estrone_reduction",
+  "inputs": {
+   "estrone": 1,
+   "hydrogen": 2
+  },
+  "outputs": {
+   "estradiol": 1
+  },
+  "temperature": 300,
+  "max_temperature": 315,
+  "type": "thermal"
+ },
+ {
+  "id": "androstenedione_dehydrogenation",
+  "inputs": {
+   "androstenedione": 1
+  },
+  "outputs": {
+   "androstadienedione": 1,
+   "hydrogen": 2
+  },
+  "temperature": 300,
+  "max_temperature": 315,
+  "type": "thermal"
+ },
+ {
+  "id": "androstadienedione_pyrolysis",
+  "inputs": {
+   "androstadienedione": 1,
+   "hydrogen": 2
+  },
+  "outputs": {
+   "estrone": 1,
+   "methane": 1
+  },
+  "temperature": 800,
+  "max_temperature": 950,
+  "type": "thermal"
  }
 ]

@@ -31,7 +31,9 @@ public final class CrushingRecipes {
 		new VanillaSource("calcite", Items.CALCITE, "calcium_carbonate", 2),
 		new VanillaSource("bone_meal", Items.BONE_MEAL, "apatite", 1),
 		new VanillaSource("gunpowder", Items.GUNPOWDER, "potassium_nitrate", 1),
-		new VanillaSource("sugar", Items.SUGAR, "sucrose", 1)
+		new VanillaSource("sugar", Items.SUGAR, "sucrose", 1),
+		// plant sterols come out of seed oil, pumpkin seeds are rich in them
+		new VanillaSource("pumpkin_seeds", Items.PUMPKIN_SEEDS, "beta_sitosterol", 1)
 	);
 
 	private static List<Entry> cache;

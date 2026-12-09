@@ -16,6 +16,7 @@ import java.io.Reader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -25,6 +26,8 @@ import java.util.TreeMap;
 
 public final class ChemistryData {
 	private static final String BASE_PATH = "/chemistry_data/";
+	// the free neutron, which carries no protons and one nucleon
+	public static final String NEUTRON_SYMBOL = "n";
 
 	private static ChemistryData instance;
 
@@ -32,12 +35,15 @@ public final class ChemistryData {
 	private final Map<String, Isotope> isotopes;
 	private final Map<String, Compound> compounds;
 	private final Map<String, Reaction> builtinReactions;
+	// element symbol -> standard atomic weight in g/mol, derived from the isotope table
+	private final Map<String, Double> atomicWeights;
 
 	private ChemistryData(Map<String, Element> elements, Map<String, Isotope> isotopes, Map<String, Compound> compounds, Map<String, Reaction> reactions) {
 		this.elements = elements;
 		this.isotopes = isotopes;
 		this.compounds = compounds;
 		this.builtinReactions = reactions;
+		this.atomicWeights = atomicWeights(elements.values(), isotopes.values());
 	}
 
 	public static synchronized ChemistryData get() {
@@ -62,6 +68,49 @@ public final class ChemistryData {
 	// only the bundled ones, use Reactions.all() for what's actually loaded
 	public Collection<Reaction> builtinReactions() {
 		return builtinReactions.values();
+	}
+
+	// Weighted by natural abundance, so chlorine comes out near 35.5. Elements without stable isotopes fall back to
+	// their longest-lived one, the way a periodic table cites those. Mass numbers stand in for isotope masses, which
+	// keeps every value within about 0.1% of the real atomic weight.
+	public OptionalDouble atomicWeight(String symbol) {
+		Double weight = atomicWeights.get(symbol);
+		return weight == null ? OptionalDouble.empty() : OptionalDouble.of(weight);
+	}
+
+	public OptionalDouble molarMass(Substance substance) {
+		if (substance instanceof Isotope isotope) {
+			return OptionalDouble.of(isotope.massNumber());
+		}
+		double total = 0;
+		for (Map.Entry<String, Integer> atom : substance.atoms().entrySet()) {
+			OptionalDouble weight = atomicWeight(atom.getKey());
+			if (weight.isEmpty()) {
+				return OptionalDouble.empty();
+			}
+			total += weight.getAsDouble() * atom.getValue();
+		}
+		return total > 0 ? OptionalDouble.of(total) : OptionalDouble.empty();
+	}
+
+	private static Map<String, Double> atomicWeights(Collection<Element> elements, Collection<Isotope> isotopes) {
+		Map<String, List<Isotope>> byElement = new LinkedHashMap<>();
+		isotopes.forEach(isotope -> byElement.computeIfAbsent(isotope.symbol(), _ -> new ArrayList<>()).add(isotope));
+		Map<String, Double> weights = new LinkedHashMap<>();
+		weights.put(NEUTRON_SYMBOL, 1.0);
+		for (Element element : elements) {
+			List<Isotope> known = byElement.getOrDefault(element.symbol(), List.of());
+			double abundance = known.stream().mapToDouble(isotope -> isotope.abundance().orElse(0)).sum();
+			if (abundance > 0) {
+				double mass = known.stream().mapToDouble(isotope -> isotope.massNumber() * isotope.abundance().orElse(0)).sum();
+				weights.put(element.symbol(), mass / abundance);
+				continue;
+			}
+			known.stream()
+				.max(Comparator.comparingDouble(isotope -> isotope.halfLifeSeconds().orElse(0)))
+				.ifPresent(longestLived -> weights.put(element.symbol(), (double) longestLived.massNumber()));
+		}
+		return Map.copyOf(weights);
 	}
 
 	public Optional<Substance> substance(String id) {
@@ -171,7 +220,7 @@ public final class ChemistryData {
 	}
 
 	private int atomicNumber(String symbol) {
-		if (symbol.equals("n")) {
+		if (symbol.equals(NEUTRON_SYMBOL)) {
 			return 0;
 		}
 		return elements.values().stream()
@@ -312,7 +361,7 @@ public final class ChemistryData {
 					throw new IllegalStateException("Mixture " + json.get("id").getAsString() + " uses unknown component " + component.getKey());
 				}
 				substance.atoms().forEach((symbol, count) -> atoms.merge(symbol, count * component.getValue(), Integer::sum));
-				parts.add(component.getValue() + " " + substance.formula());
+				parts.add(component.getValue() == 1 ? substance.formula() : component.getValue() + " " + substance.formula());
 				if (substance.formationEnthalpy().isPresent()) {
 					total += substance.formationEnthalpy().getAsDouble() * component.getValue();
 				} else {
@@ -336,7 +385,8 @@ public final class ChemistryData {
 			optionalDouble(json, "boiling_point"),
 			json.has("alloy") && json.get("alloy").getAsBoolean(),
 			Map.copyOf(components),
-			json.has("separation") ? Optional.of(Separation.parse(json.getAsJsonObject("separation"))) : Optional.empty()
+			json.has("separation") ? Optional.of(Separation.parse(json.getAsJsonObject("separation"))) : Optional.empty(),
+			json.has("item") ? Optional.of(json.get("item").getAsString()) : Optional.empty()
 		);
 	}
 

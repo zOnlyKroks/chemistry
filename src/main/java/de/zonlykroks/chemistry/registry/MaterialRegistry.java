@@ -21,6 +21,7 @@ import java.util.stream.Stream;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.BucketItem;
@@ -44,6 +45,8 @@ public final class MaterialRegistry {
 	private final Map<Item, String> substanceByDust = new HashMap<>();
 	private final Map<Item, String> substanceByCell = new HashMap<>();
 	private final Map<Item, String> substanceByItem = new HashMap<>();
+	private final Map<Item, String> substanceByOre = new HashMap<>();
+	private final Map<String, Item> vanillaItems = new HashMap<>();
 	private final List<Block> oreBlocks = new ArrayList<>();
 
 	MaterialRegistry() {
@@ -80,6 +83,11 @@ public final class MaterialRegistry {
 		return Optional.ofNullable(substanceByItem.get(item));
 	}
 
+	// For tooltips: any item that is a substance, ores and the vanilla items substances are bound to included
+	public Optional<String> substanceForDisplay(Item item) {
+		return Optional.ofNullable(substanceByItem.getOrDefault(item, substanceByOre.get(item)));
+	}
+
 	public Optional<String> substanceOf(Item item) {
 		return Optional.ofNullable(substanceByDust.get(item));
 	}
@@ -90,7 +98,7 @@ public final class MaterialRegistry {
 
 	public Optional<Item> itemFor(String id) {
 		MaterialForm form = fluids.containsKey(id) ? MaterialForm.CELL : MaterialForm.DUST;
-		return Optional.ofNullable(items.get(form).get(id));
+		return Optional.ofNullable(items.get(form).get(id)).or(() -> Optional.ofNullable(vanillaItems.get(id)));
 	}
 
 	void register() {
@@ -107,6 +115,10 @@ public final class MaterialRegistry {
 	}
 
 	private void registerSubstance(Substance substance) {
+		if (substance instanceof Compound compound && compound.item().isPresent()) {
+			bindVanilla(compound);
+			return;
+		}
 		boolean fluid = substance.state().isFluid();
 		if (fluid) {
 			registerFluid(substance);
@@ -115,6 +127,30 @@ public final class MaterialRegistry {
 		if (!fluid || metal) {
 			registerItem(MaterialForm.DUST, substance);
 		}
+	}
+
+	// A substance that already exists as an item in the game uses that item instead of getting a dust of its own,
+	// so a reaction can make glass or gunpowder. The checks keep a typo in the data from quietly dropping a fluid
+	// or handing two substances the same item.
+	private void bindVanilla(Compound compound) {
+		Identifier key = Identifier.parse(compound.item().orElseThrow());
+		Item item = BuiltInRegistries.ITEM.getValue(key);
+		if (item == Items.AIR) {
+			throw new IllegalStateException("Compound " + compound.id() + " is bound to unknown item " + key);
+		}
+		if (compound.state().isFluid()) {
+			throw new IllegalStateException("Compound " + compound.id() + " is bound to " + key + ", which only works for a solid");
+		}
+		if (compound.alloy()) {
+			throw new IllegalStateException("Compound " + compound.id() + " is an alloy, so it cannot be bound to " + key);
+		}
+		String taken = substanceByItem.get(item);
+		if (taken != null) {
+			throw new IllegalStateException("Both " + taken + " and " + compound.id() + " are bound to " + key);
+		}
+		vanillaItems.put(compound.id(), item);
+		substanceByDust.put(item, compound.id());
+		substanceByItem.put(item, compound.id());
 	}
 
 	private void registerItem(MaterialForm form, Substance substance) {
@@ -134,6 +170,7 @@ public final class MaterialRegistry {
 		ores.put(substance.id(), block);
 		oreBlocks.add(block);
 		items.get(MaterialForm.ORE).put(substance.id(), block.asItem());
+		substanceByOre.put(block.asItem(), substance.id());
 	}
 
 	private void registerFluid(Substance substance) {
