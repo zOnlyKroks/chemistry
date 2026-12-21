@@ -10,8 +10,12 @@ pluginManagement {
 
 	plugins {
 		id("net.fabricmc.fabric-loom") version providers.gradleProperty("loom_version")
+		id("net.neoforged.moddev") version providers.gradleProperty("moddev_version")
 	}
 }
 
-// Should match your modid
 rootProject.name = "chemistry"
+
+includeBuild("build-logic")
+include("common")
+include("fabric")
