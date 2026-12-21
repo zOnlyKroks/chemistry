@@ -1,5 +1,7 @@
 {
  "rules": [
+  {"match":"water","formula":"water"},
+  {"match":"lava","formula":"SiO2"},
   {"match":"air|barrier|light|structure_void|jigsaw|structure_block|test_block|test_instance_block|command_block|chain_command_block|repeating_command_block|command_block_minecart|debug_stick|knowledge_book","formula":""},
   {"match":".*_spawn_egg","formula":"CaCO3 + (C2H3NO)n"},
   {"match":".*_smithing_template","formula":"C + SiO2"},
