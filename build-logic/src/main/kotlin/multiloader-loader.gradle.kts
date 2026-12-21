@@ -6,6 +6,9 @@ plugins {
 val commonJava = configurations.create("commonJava") {
 	isCanBeConsumed = false
 }
+val commonClientJava = configurations.create("commonClientJava") {
+	isCanBeConsumed = false
+}
 val commonResources = configurations.create("commonResources") {
 	isCanBeConsumed = false
 }
@@ -17,6 +20,7 @@ dependencies {
 		}
 	}
 	commonJava(project(":common", "commonJava"))
+	commonClientJava(project(":common", "commonClientJava"))
 	commonResources(project(":common", "commonResources"))
 }
 
@@ -25,10 +29,15 @@ tasks.named<JavaCompile>("compileJava") {
 }
 
 tasks.named<ProcessResources>("processResources") {
-	from(commonResources)
+	from(commonResources) {
+		exclude(".cache/**")
+	}
 }
 
 tasks.named<Jar>("sourcesJar") {
 	from(commonJava)
-	from(commonResources)
+	from(commonClientJava)
+	from(commonResources) {
+		exclude(".cache/**")
+	}
 }

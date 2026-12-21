@@ -1,6 +1,7 @@
 package de.zonlykroks.chemistry.block.conduit;
 
 import de.zonlykroks.chemistry.block.ServerTicking;
+import de.zonlykroks.chemistry.platform.Platform;
 
 import java.util.EnumMap;
 import java.util.Map;
@@ -59,6 +60,7 @@ public abstract class ConduitBlockEntity extends BlockEntity implements ServerTi
 		modes.put(direction, next);
 		setChanged();
 		refreshConnections();
+		Platform.get().storagesChanged(level, worldPosition);
 		return next;
 	}
 

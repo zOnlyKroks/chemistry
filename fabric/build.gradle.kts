@@ -31,6 +31,8 @@ loom {
 
 fabricApi {
 	configureDataGeneration {
+		outputDirectory = rootProject.file("common/src/main/generated")
+		addToResources = false
 		client = true
 		modId = "chemistry"
 	}
@@ -45,21 +47,6 @@ fabricApi {
 	}
 }
 
-// Modonomicon publishes its 26.4 jars only as GitHub release assets, so fetch the jar once and keep it
-fun modonomiconJar(): File {
-	val version = providers.gradleProperty("modonomicon_version").get()
-	val name = "modonomicon-26.4-fabric-$version.jar"
-	val jar = rootProject.layout.projectDirectory.file(".gradle/modonomicon/$name").asFile
-	if (!jar.exists()) {
-		jar.parentFile.mkdirs()
-		val part = File(jar.path + ".part")
-		uri("https://github.com/klikli-dev/modonomicon/releases/download/release/v26.4-$version/$name")
-			.toURL().openStream().use { input -> part.outputStream().use { input.copyTo(it) } }
-		check(part.renameTo(jar)) { "Could not move $part to $jar" }
-	}
-	return jar
-}
-
 dependencies {
 	minecraft("com.mojang:minecraft:${providers.gradleProperty("minecraft_version").get()}")
 	implementation("net.fabricmc:fabric-loader:${providers.gradleProperty("loader_version").get()}")
@@ -68,11 +55,17 @@ dependencies {
 	implementation("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 	include("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 
-	implementation(files(modonomiconJar()))
+	implementation("maven.modrinth:modonomicon:${providers.gradleProperty("modonomicon_fabric").get()}")
+
+	add("clientCompileOnly", project(":common", "commonClientClasses"))
 
 	// optional at runtime
 	add("clientCompileOnly", "maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}-fabric")
 	localRuntime("maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}-fabric")
+}
+
+tasks.named<JavaCompile>("compileClientJava") {
+	source(configurations.named("commonClientJava"))
 }
 
 tasks.processResources {

@@ -19,3 +19,4 @@ rootProject.name = "chemistry"
 includeBuild("build-logic")
 include("common")
 include("fabric")
+include("neoforge")

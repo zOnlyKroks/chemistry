@@ -16,6 +16,15 @@ import de.zonlykroks.chemistry.client.screen.SetpointScreen;
 import de.zonlykroks.chemistry.config.ConfigFile;
 import de.zonlykroks.chemistry.recipe.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
+import de.zonlykroks.chemistry.transfer.CombinedStorage;
+import de.zonlykroks.chemistry.transfer.ContainerStorage;
+import de.zonlykroks.chemistry.transfer.FluidConstants;
+import de.zonlykroks.chemistry.transfer.FluidVariant;
+import de.zonlykroks.chemistry.transfer.ItemVariant;
+import de.zonlykroks.chemistry.transfer.SingleFluidStorage;
+import de.zonlykroks.chemistry.transfer.Storage;
+import de.zonlykroks.chemistry.transfer.StorageUtil;
+import de.zonlykroks.chemistry.transfer.Transaction;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -44,15 +53,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
-import net.fabricmc.fabric.api.transfer.v1.fluid.FluidConstants;
-import net.fabricmc.fabric.api.transfer.v1.fluid.FluidVariant;
-import net.fabricmc.fabric.api.transfer.v1.item.ContainerStorage;
-import net.fabricmc.fabric.api.transfer.v1.item.ItemVariant;
-import net.fabricmc.fabric.api.transfer.v1.storage.base.CombinedStorage;
-import net.fabricmc.fabric.api.transfer.v1.fluid.base.SingleFluidStorage;
-import net.fabricmc.fabric.api.transfer.v1.storage.Storage;
-import net.fabricmc.fabric.api.transfer.v1.storage.StorageUtil;
-import net.fabricmc.fabric.api.transfer.v1.transaction.Transaction;
 
 public class ChemistryClientGameTest implements FabricClientGameTest {
 	private static final String CUSTOM_REACTIONS = """
@@ -156,10 +156,10 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			inputItems.addItem(new ItemStack(registry.materials().itemFor("potassium_nitrate").orElseThrow(), 2));
 			inputItems.addItem(new ItemStack(registry.materials().itemFor("carbon").orElseThrow(), 3));
 			inputItems.addItem(new ItemStack(registry.materials().itemFor("sulfur").orElseThrow(), 1));
-			var noFluids = new CombinedStorage<FluidVariant, net.fabricmc.fabric.api.transfer.v1.storage.Storage<FluidVariant>>(List.of());
+			var noFluids = new CombinedStorage<FluidVariant, Storage<FluidVariant>>(List.of());
 			boolean ran = ReactionEngine.tryRun(Reactions.byId("gunpowder_mixing").orElseThrow(),
-				new ReactionEngine.Ports(ContainerStorage.of(inputItems, null), noFluids),
-				new ReactionEngine.Ports(ContainerStorage.of(outputItems, null), noFluids));
+				new ReactionEngine.Ports(ContainerStorage.of(inputItems), noFluids),
+				new ReactionEngine.Ports(ContainerStorage.of(outputItems), noFluids));
 			check(ran, "the gunpowder reaction runs");
 			check(outputItems.getItem(0).is(Items.GUNPOWDER) && outputItems.getItem(0).getCount() == 1, "it makes vanilla gunpowder");
 			check(inputItems.isEmpty(), "it uses up the dusts");
@@ -233,8 +233,8 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			.forEach(entry -> fill(entry.getKey(), entry.getValue(), inputs, inputFluids));
 		reaction.outputs().keySet().forEach(id -> fill(id, 0, outputs, outputFluids));
 		return ReactionEngine.tryRun(reaction,
-			new ReactionEngine.Ports(ContainerStorage.of(inputs, null), new CombinedStorage<>(inputFluids)),
-			new ReactionEngine.Ports(ContainerStorage.of(outputs, null), new CombinedStorage<>(outputFluids)));
+			new ReactionEngine.Ports(ContainerStorage.of(inputs), new CombinedStorage<>(inputFluids)),
+			new ReactionEngine.Ports(ContainerStorage.of(outputs), new CombinedStorage<>(outputFluids)));
 	}
 
 	// fluids go into tanks, everything else into the container

@@ -17,10 +17,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"de.zonlykroks.chemistry.Chemistry"
+			"de.zonlykroks.chemistry.fabric.ChemistryFabric"
 		],
 		"client": [
-			"de.zonlykroks.chemistry.client.ChemistryClient"
+			"de.zonlykroks.chemistry.fabric.client.ChemistryFabricClient"
 		],
 		"rrv_client": [
 			"de.zonlykroks.chemistry.client.rrv.ChemistryRrvPlugin"

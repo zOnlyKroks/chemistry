@@ -1,7 +1,7 @@
 # Chemistry
 
-Fabric mod for Minecraft 26.4 that adds the periodic table, isotopes, a lot of compounds and the machines to work with
-them. All reactions are balanced, and the ones that aren't get rejected when loading.
+Fabric and NeoForge mod for Minecraft 26.4 that adds the periodic table, isotopes, a lot of compounds and the machines to
+work with them. All reactions are balanced, and the ones that aren't get rejected when loading.
 
 Machines include reactors, an electrolyzer, distillation column, ore/isotope/air separators, crusher, press, heater,
 cryocooler, gas turbine and solar panels. There are two multiblocks, a fission reactor (which can melt down) and a
@@ -9,7 +9,7 @@ particle accelerator. Radioactive items give you a dose while you carry them, le
 
 ## Dependencies
 
-- Fabric API
+- Fabric API (Fabric only)
 - [Modonomicon](https://modrinth.com/mod/modonomicon) for the guide book (craft it from a book and a flint)
 - Reliable Recipe Viewer (optional)
 
@@ -72,12 +72,17 @@ hides the line. `alias` uses the formula of another item.
 ## Building
 
 ```
-./gradlew build
-./gradlew runDatagen
-./gradlew runClientGameTest
+./gradlew build --no-configuration-cache
+./gradlew :fabric:runDatagen
+./gradlew :fabric:runClientGameTest
+./gradlew :neoforge:runGameTestServer
 ```
 
+Use `--no-configuration-cache` for release jars, otherwise Loom leaves an entry out of the Fabric manifest. Datagen
+writes to `common/src/main/generated`.
+
 `runClientGameTest` starts a real client. It also fails if a vanilla item has no formula or a substance has no use.
+`runGameTestServer` runs the NeoForge game tests.
 
 ## License
 
