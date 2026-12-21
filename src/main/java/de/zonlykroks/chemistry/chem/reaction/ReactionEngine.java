@@ -24,7 +24,7 @@ public final class ReactionEngine {
 			&& pressureBar >= reaction.minPressureBar();
 	}
 
-	// Reactants are drawn only from the input ports and products are placed only into the output ports.
+	// takes from the input ports, puts into the output ports
 	public static boolean tryRun(Reaction reaction, Ports inputs, Ports outputs) {
 		try (Transaction transaction = Transaction.openOuter()) {
 			for (String catalyst : reaction.catalysts()) {

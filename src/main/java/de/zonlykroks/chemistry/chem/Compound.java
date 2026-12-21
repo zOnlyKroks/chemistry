@@ -19,7 +19,7 @@ public record Compound(
 	boolean alloy,
 	Map<String, Integer> components,
 	Optional<Separation> separation,
-	// a vanilla item this substance is, e.g. "minecraft:glass": no dust of its own then, reactions use the vanilla item
+	// e.g. "minecraft:glass", used instead of registering a dust
 	Optional<String> item
 ) implements Substance {
 	public Compound {

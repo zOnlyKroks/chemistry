@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "chemistry:plate_stainless_steel"
+  },
+  "pattern": [
+    " P",
+    "P "
+  ],
+  "result": {
+    "id": "minecraft:shears"
+  }
+}

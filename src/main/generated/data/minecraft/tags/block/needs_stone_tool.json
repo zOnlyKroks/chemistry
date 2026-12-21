@@ -73,6 +73,7 @@
     "chemistry:ore_separator",
     "chemistry:distillation_column",
     "chemistry:precision_heater",
+    "chemistry:cryocooler",
     "chemistry:air_separator",
     "chemistry:crusher",
     "chemistry:press",

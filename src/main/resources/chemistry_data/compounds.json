@@ -2319,5 +2319,51 @@
   "formula": "C19H24O2",
   "state": "solid",
   "color": "EFEAD8"
+ },
+ {
+  "id": "ultramarine",
+  "name": "Ultramarine",
+  "state": "solid",
+  "color": "2A4BA8",
+  "formula": "Na8Al6Si6O24S2",
+  "item": "minecraft:lapis_lazuli"
+ },
+ {
+  "id": "emerald",
+  "name": "Emerald",
+  "state": "solid",
+  "color": "17C25A",
+  "formula": "Be3Al2Si6O18",
+  "item": "minecraft:emerald",
+  "formation_enthalpy": -9005,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "ice",
+  "name": "Ice",
+  "state": "solid",
+  "color": "DCEBFF",
+  "formula": "H2O",
+  "item": "minecraft:ice",
+  "formation_enthalpy": -291.8,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "dry_ice",
+  "name": "Dry Ice",
+  "state": "solid",
+  "color": "F2F6F8",
+  "formula": "CO2",
+  "formation_enthalpy": -418.7,
+  "enthalpy_verified": false
+ },
+ {
+  "id": "methane_hydrate",
+  "name": "Methane Hydrate",
+  "state": "solid",
+  "color": "E4EEF2",
+  "formula": "CH4(H2O)6",
+  "formation_enthalpy": -1843.4,
+  "enthalpy_verified": false
  }
 ]

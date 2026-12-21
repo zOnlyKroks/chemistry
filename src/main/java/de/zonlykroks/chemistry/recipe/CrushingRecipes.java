@@ -32,7 +32,8 @@ public final class CrushingRecipes {
 		new VanillaSource("bone_meal", Items.BONE_MEAL, "apatite", 1),
 		new VanillaSource("gunpowder", Items.GUNPOWDER, "potassium_nitrate", 1),
 		new VanillaSource("sugar", Items.SUGAR, "sucrose", 1),
-		// plant sterols come out of seed oil, pumpkin seeds are rich in them
+		// both HgS
+		new VanillaSource("redstone", Items.REDSTONE, "cinnabar", 1),
 		new VanillaSource("pumpkin_seeds", Items.PUMPKIN_SEEDS, "beta_sitosterol", 1)
 	);
 
@@ -67,7 +68,15 @@ public final class CrushingRecipes {
 				entries.add(new Entry("ingot_" + id, ingot, dust, 1));
 			}
 		});
+		// 1 ingot = 1 plate = 1 dust
+		registry.materials().items(MaterialForm.PLATE).forEach((id, plate) -> {
+			Item dust = registry.materials().items(MaterialForm.DUST).get(id);
+			if (dust != null) {
+				entries.add(new Entry("plate_" + id, plate, dust, 1));
+			}
+		});
 		VANILLA.forEach(source -> entries.add(new Entry(source.name(), source.input(), registry.materials().items(MaterialForm.DUST).get(source.substance()), source.count())));
+		entries.add(new Entry("ice", Items.ICE, Items.SNOWBALL, 4));
 		return List.copyOf(entries);
 	}
 }

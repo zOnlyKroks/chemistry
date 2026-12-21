@@ -38,7 +38,7 @@ public abstract class ConduitBlockEntity extends BlockEntity implements ServerTi
 
 	protected abstract void balanceWith(ConduitBlockEntity other);
 
-	// Whether CONNECT also links to non-conduit storages (true for heat, where contact conducts both ways).
+	// whether CONNECT also links to machines, not just other conduits
 	protected boolean connectsToStorage() {
 		return false;
 	}

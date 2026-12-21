@@ -24,9 +24,8 @@ import net.minecraft.server.packs.resources.Resource;
 
 import net.fabricmc.fabric.api.resource.v1.reloader.SimpleReloadListener;
 
-// Loads extra composition rules on every (re)load: datapack files (data/<ns>/chemistry/compositions), then
-// config/chemistry/compositions. They come before the bundled rules, so a pack can give another mod's items a
-// formula, or change one of ours. Tooltips are drawn client side, so the client's own packs are what a player sees.
+// Extra composition rules from data/<ns>/chemistry/compositions and config/chemistry/compositions.
+// Checked before the bundled ones. Tooltips are client side, so the client needs the pack.
 public final class CompositionLoader extends SimpleReloadListener<List<CompositionLoader.Source>> {
 	public static final Identifier ID = Chemistry.id("compositions");
 
@@ -50,7 +49,7 @@ public final class CompositionLoader extends SimpleReloadListener<List<Compositi
 		Compositions.setExtraRules(merge(sources));
 	}
 
-	// What a client that is not running the server itself can see: its own config folder.
+	// for clients on a remote server
 	public static List<Compositions.Rule> configRules() {
 		return merge(readConfigFolder());
 	}

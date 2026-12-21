@@ -168,6 +168,16 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 				bridge("potash_fertilizer", Items.BONE_MEAL, 4, part(dust("potassium_sulfate"), 1));
 				bridge("polyethylene_string", Items.STRING, 4, part(dust("polyethylene"), 1));
 				bridge("pvc_leather", Items.LEATHER, 1, part(dust("polyvinyl_chloride"), 2));
+				// crusher does the reverse
+				bridge("vermilion_redstone", Items.REDSTONE, 1, part(dust("cinnabar"), 1));
+				// ZnS phosphor, activated with copper, radium or promethium
+				bridge("copper_phosphor_glowstone", Items.GLOWSTONE_DUST, 4, part(dust("sphalerite"), 4), part(dust("copper"), 1));
+				bridge("radium_paint_glowstone", Items.GLOWSTONE_DUST, 8, part(dust("sphalerite"), 8), part(dust("radium"), 1));
+				bridge("promethium_paint_glowstone", Items.GLOWSTONE_DUST, 8, part(dust("sphalerite"), 8), part(dust("promethium"), 1));
+				bridge("sucrose_sugar", Items.SUGAR, 1, part(dust("sucrose"), 1));
+				bridge("chert_flint", Items.FLINT, 1, part(dust("silicon_dioxide"), 2));
+				craft("bronze_bell", Items.BELL, 1, new String[] {"PPP", "P P", "P P"}, 'P', plate("bronze"));
+				craft("stainless_steel_shears", Items.SHEARS, 1, new String[] {" P", "P "}, 'P', plate("stainless_steel"));
 				bridgeIngots("iron", Items.IRON_INGOT);
 				bridgeIngots("copper", Items.COPPER_INGOT);
 				bridgeIngots("gold", Items.GOLD_INGOT);
@@ -219,6 +229,8 @@ public class ChemistryRecipeProvider extends FabricRecipeProvider {
 					.unlockedBy("has_iron_ingot", has(ingotIron))
 					.save(output);
 				machine(registry.machines().heater().block(), "PBP", "RDR", "PFP", 'B', Items.BLAZE_ROD, 'R', Items.REDSTONE, 'D', Items.DIAMOND, 'F', Items.BLAST_FURNACE);
+				// roughly a Gifford-McMahon cooler
+				machine(registry.machines().cryocooler().block(), "PCP", "TRT", "PCP", 'C', registry.materials().items(MaterialForm.PLATE).get("copper"), 'T', Items.PISTON, 'R', Items.REDSTONE_BLOCK);
 				machine(registry.machines().crusher().block(), "PTP", "IFI", "PIP", 'T', Items.PISTON, 'F', Items.FURNACE, 'I', ingotIron);
 				Item plateIron = registry.materials().items(MaterialForm.PLATE).get("iron");
 				Item plateCopper = registry.materials().items(MaterialForm.PLATE).get("copper");

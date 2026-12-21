@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_promethium_paint_glowstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_sphalerite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_promethium_paint_glowstone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_promethium_paint_glowstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_promethium_paint_glowstone"
+    ]
+  }
+}

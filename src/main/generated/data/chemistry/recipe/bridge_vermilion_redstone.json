@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:dust_cinnabar"
+  ],
+  "result": {
+    "id": "minecraft:redstone"
+  }
+}

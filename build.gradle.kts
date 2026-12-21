@@ -11,12 +11,6 @@ repositories {
 			includeGroup("maven.modrinth")
 		}
 	}
-
-	// Add repositories to retrieve artifacts from in here.
-	// You should only use this when depending on other mods because
-	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
-	// for more information about repositories.
 }
 
 loom {
@@ -36,7 +30,7 @@ fabricApi {
 		modId = "chemistry"
 	}
 
-	// Client game tests in src/gametest: they start a real singleplayer world. Run with ./gradlew runClientGameTest.
+	// ./gradlew runClientGameTest
 	configureTests {
 		createSourceSet = true
 		modId = "chemistry-gametest"
@@ -44,6 +38,21 @@ fabricApi {
 		enableClientGameTests = true
 		eula = true
 	}
+}
+
+// Modonomicon publishes its 26.4 jars only as GitHub release assets, so fetch the jar once and keep it
+fun modonomiconJar(): File {
+	val version = providers.gradleProperty("modonomicon_version").get()
+	val name = "modonomicon-26.4-fabric-$version.jar"
+	val jar = layout.projectDirectory.file(".gradle/modonomicon/$name").asFile
+	if (!jar.exists()) {
+		jar.parentFile.mkdirs()
+		val part = File(jar.path + ".part")
+		uri("https://github.com/klikli-dev/modonomicon/releases/download/release/v26.4-$version/$name")
+			.toURL().openStream().use { input -> part.outputStream().use { input.copyTo(it) } }
+		check(part.renameTo(jar)) { "Could not move $part to $jar" }
+	}
+	return jar
 }
 
 dependencies {
@@ -57,11 +66,11 @@ dependencies {
 	implementation("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 	include("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 
-	// Reliable Recipe Viewer is optional: the plugin only compiles against its API and is loaded by RRV itself.
+	implementation(files(modonomiconJar()))
+
+	// optional at runtime
 	add("clientCompileOnly", "maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}")
-	// RRV 9.0.2 is built for 26.4-rc-2 and crashes on 26.4 while registering its fluid items (item registry already frozen).
-	// Re-enable once a build for 26.4 final is out.
-	// localRuntime("maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}")
+	localRuntime("maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}")
 }
 
 tasks.processResources {

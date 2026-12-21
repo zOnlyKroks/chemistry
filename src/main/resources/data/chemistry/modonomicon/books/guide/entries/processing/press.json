@@ -1,0 +1,29 @@
+{
+  "type": "modonomicon:content",
+  "id": "chemistry:processing/press",
+  "category": "chemistry:processing",
+  "name": "Plate Press",
+  "icon": {
+    "id": "chemistry:press"
+  },
+  "x": 2,
+  "y": 0,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "chemistry:processing/crusher"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "title": "Plate Press",
+      "text": "Presses one ingot into one plate. Needs power.\n\nPlates are used in most machine recipes."
+    }
+  ]
+}

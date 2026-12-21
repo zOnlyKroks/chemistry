@@ -25,17 +25,9 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
 
-// The chemical composition shown on item tooltips, GregTech style.
-//
-// Our own items get the formula of the substance they are made of. Everything else is resolved through ordered rules
-// in chemistry_data/vanilla_compositions.json, so that vanilla items carry a formula too. The first rule whose "match"
-// regex covers the whole item path wins, within the rule's "namespace" (minecraft unless it says otherwise). A rule
-// either gives a "formula", or an "alias": another item path, with $1.. for the regex groups, resolved in its place.
-// A formula that is a substance id is replaced by that substance's formula, anything else is shown as written, and an
-// empty formula means the item deliberately has none.
-//
-// Datapacks (data/<namespace>/chemistry/compositions) and config/chemistry/compositions add rules that take priority
-// over the bundled ones, which is how other mods' items get a composition. See CompositionLoader.
+// Formulas for item tooltips. Our items use their substance, the rest goes through vanilla_compositions.json.
+// First rule whose regex matches the item path wins. "formula" is a formula or substance id (empty = no tooltip),
+// "alias" looks up another item path instead, $1 etc. work.
 public final class Compositions {
 	private static final String BUILTIN_FILE = "/chemistry_data/vanilla_compositions.json";
 	private static final int MAX_ALIAS_DEPTH = 8;
@@ -57,7 +49,6 @@ public final class Compositions {
 	private Compositions() {
 	}
 
-	// Formula of any item: our own by substance, everything else by rule. Empty when the item has no composition.
 	public static Optional<String> of(Item item) {
 		return CACHE.computeIfAbsent(BuiltInRegistries.ITEM.getKey(item), key -> {
 			Optional<Rule> rule = find(key, key.getPath(), 0);
@@ -68,7 +59,7 @@ public final class Compositions {
 		});
 	}
 
-	// "Ca5(PO4)3OH" -> "Ca₅(PO₄)₃OH". Coefficients of a mixture, like the 2 in "2 KNO3 + C", are left alone.
+	// Ca5(PO4)3OH -> Ca₅(PO₄)₃OH, leaves the 2 in "2 KNO3" alone
 	public static String display(String formula) {
 		return SUBSCRIPTABLE.matcher(formula).replaceAll(result -> {
 			StringBuilder subscript = new StringBuilder();
@@ -77,8 +68,7 @@ public final class Compositions {
 		});
 	}
 
-	// Vanilla items that no rule covers, so a Minecraft update that adds items is noticed instead of silently
-	// leaving them blank. Items a rule deliberately leaves blank, like air, do not count.
+	// vanilla items without a rule, logged so we notice new ones after an update
 	public static List<String> uncovered() {
 		TreeSet<String> missing = new TreeSet<>();
 		for (Identifier key : BuiltInRegistries.ITEM.keySet()) {
@@ -117,7 +107,6 @@ public final class Compositions {
 		return parsed;
 	}
 
-	// A formula given as a substance id stays in step with the substance it names.
 	private static String resolveSubstance(String formula, Pattern pattern) {
 		if (!SUBSTANCE_ID.matcher(formula).matches()) {
 			return formula;
@@ -135,7 +124,6 @@ public final class Compositions {
 			.map(Substance::formula);
 	}
 
-	// The rule that decides this item, following aliases. Empty when no rule applies at all.
 	private static Optional<Rule> find(Identifier item, String path, int depth) {
 		for (Rule rule : rules()) {
 			if (!rule.matchesNamespace(item)) {

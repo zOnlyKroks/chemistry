@@ -27,7 +27,7 @@ public class ElectrolyzerBlockEntity extends ReactorBlockEntity {
 		return energyCost(reaction, thermal().kelvin());
 	}
 
-	// The cell has to supply at least the reaction enthalpy, divided by the cell efficiency.
+	// reaction enthalpy / cell efficiency
 	public static long energyCost(Reaction reaction, double kelvin) {
 		return ChemistryData.get().reactionEnthalpy(reaction, kelvin)
 			.stream()

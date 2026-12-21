@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "chemistry:bridge_vermilion_redstone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_vermilion_redstone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "chemistry:dust_cinnabar"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_vermilion_redstone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "chemistry:bridge_vermilion_redstone"
+    ]
+  }
+}

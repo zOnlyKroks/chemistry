@@ -83,7 +83,7 @@ public final class MaterialRegistry {
 		return Optional.ofNullable(substanceByItem.get(item));
 	}
 
-	// For tooltips: any item that is a substance, ores and the vanilla items substances are bound to included
+	// also covers ores and vanilla items
 	public Optional<String> substanceForDisplay(Item item) {
 		return Optional.ofNullable(substanceByItem.getOrDefault(item, substanceByOre.get(item)));
 	}
@@ -129,9 +129,7 @@ public final class MaterialRegistry {
 		}
 	}
 
-	// A substance that already exists as an item in the game uses that item instead of getting a dust of its own,
-	// so a reaction can make glass or gunpowder. The checks keep a typo in the data from quietly dropping a fluid
-	// or handing two substances the same item.
+	// Compounds with an "item" use that instead of their own dust. Fail early on typos and duplicates.
 	private void bindVanilla(Compound compound) {
 		Identifier key = Identifier.parse(compound.item().orElseThrow());
 		Item item = BuiltInRegistries.ITEM.getValue(key);

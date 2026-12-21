@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "chemistry:mortar",
+    "chemistry:plate_bronze"
+  ],
+  "result": {
+    "id": "chemistry:dust_bronze"
+  }
+}

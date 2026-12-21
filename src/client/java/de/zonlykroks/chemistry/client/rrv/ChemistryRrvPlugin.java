@@ -27,7 +27,7 @@ public class ChemistryRrvPlugin implements ReliableRecipeViewerClientPlugin {
 		});
 	}
 
-	// cached so every reload reuses the same type instances
+	// keep the same instances across reloads
 	private Types types() {
 		if (types == null) {
 			ChemistryRegistry registry = ChemistryRegistry.get();

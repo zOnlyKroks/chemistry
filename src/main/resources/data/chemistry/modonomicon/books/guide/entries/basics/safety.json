@@ -1,0 +1,35 @@
+{
+  "type": "modonomicon:content",
+  "id": "chemistry:basics/safety",
+  "category": "chemistry:basics",
+  "name": "Radiation",
+  "icon": {
+    "id": "chemistry:geiger_counter"
+  },
+  "x": 4,
+  "y": 0,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "chemistry:basics/mortar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "title": "Radiation",
+      "text": "Radioactive items in your inventory give you a dose. The shorter the half-life, the more dangerous.\n\nCarry a **Geiger Counter** to keep an eye on it."
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "Shielding",
+      "text": "**Lead plates** in your inventory shield part of the dose. More plates help, up to a limit."
+    }
+  ]
+}

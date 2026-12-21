@@ -30,7 +30,7 @@ public sealed interface Substance permits Element, Compound, Isotope {
 		return boiled && gasFormationEnthalpy().isPresent() ? gasFormationEnthalpy() : formationEnthalpy();
 	}
 
-	// Dulong-Petit style estimate of 3R per atom, in kJ per mol and K.
+	// Dulong-Petit, 3R per atom in kJ/(mol K)
 	default double heatCapacity() {
 		return atoms().values().stream().mapToInt(Integer::intValue).sum() * 0.025;
 	}

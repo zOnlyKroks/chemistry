@@ -31,6 +31,7 @@ import de.zonlykroks.chemistry.block.power.GasTurbineBlockEntity;
 import de.zonlykroks.chemistry.block.power.SolarPanelBlockEntity;
 import de.zonlykroks.chemistry.block.pressure.PressureGeneratorBlockEntity;
 import de.zonlykroks.chemistry.block.pressure.PressureSource;
+import de.zonlykroks.chemistry.block.thermal.CryocoolerBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatShuntBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeaterBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.ThermalStorage;
@@ -42,6 +43,7 @@ import de.zonlykroks.chemistry.menu.machine.BatteryMenu;
 import de.zonlykroks.chemistry.menu.machine.CondenserMenu;
 import de.zonlykroks.chemistry.menu.machine.CrusherMenu;
 import de.zonlykroks.chemistry.menu.machine.GasTurbineMenu;
+import de.zonlykroks.chemistry.menu.machine.CryocoolerMenu;
 import de.zonlykroks.chemistry.menu.machine.HeatShuntMenu;
 import de.zonlykroks.chemistry.menu.machine.HeaterMenu;
 import de.zonlykroks.chemistry.menu.machine.PressMenu;
@@ -85,6 +87,7 @@ public final class MachineRegistry {
 	private Machine<OreSeparatorBlockEntity, ReactorMenu> oreSeparator;
 	private Machine<DistillationColumnBlockEntity, ReactorMenu> distillationColumn;
 	private Machine<HeaterBlockEntity, HeaterMenu> heater;
+	private Machine<CryocoolerBlockEntity, CryocoolerMenu> cryocooler;
 	private Machine<PressureGeneratorBlockEntity, PressureGeneratorMenu> pressureGenerator;
 	private Machine<AirSeparatorBlockEntity, AirSeparatorMenu> airSeparator;
 	private Machine<CrusherBlockEntity, CrusherMenu> crusher;
@@ -161,6 +164,10 @@ public final class MachineRegistry {
 
 	public Machine<HeaterBlockEntity, HeaterMenu> heater() {
 		return heater;
+	}
+
+	public Machine<CryocoolerBlockEntity, CryocoolerMenu> cryocooler() {
+		return cryocooler;
 	}
 
 	public Machine<PressureGeneratorBlockEntity, PressureGeneratorMenu> pressureGenerator() {
@@ -316,6 +323,7 @@ public final class MachineRegistry {
 		oreSeparator = reactorMachine("ore_separator", "Ore Separator", 4.0F, OreSeparatorBlockEntity::new);
 		distillationColumn = reactorMachine("distillation_column", "Distillation Column", 4.0F, DistillationColumnBlockEntity::new);
 		heater = machine("precision_heater", "Precision Heater", 4.0F, HeaterBlockEntity::new, HeaterMenu::new);
+		cryocooler = machine("cryocooler", "Cryocooler", 4.0F, CryocoolerBlockEntity::new, CryocoolerMenu::new);
 		airSeparator = machine("air_separator", "Cryogenic Air Separator", 4.0F, AirSeparatorBlockEntity::new, AirSeparatorMenu::new);
 		crusher = machine("crusher", "Ore Crusher", 4.0F, CrusherBlockEntity::new, CrusherMenu::new);
 		press = machine("press", "Plate Press", 4.0F, PressBlockEntity::new, PressMenu::new);
@@ -373,6 +381,7 @@ public final class MachineRegistry {
 		registerThermal(oreSeparator, ReactorBlockEntity::thermal);
 		registerThermal(distillationColumn, ReactorBlockEntity::thermal);
 		registerThermal(heater, HeaterBlockEntity::thermal);
+		registerThermal(cryocooler, CryocoolerBlockEntity::thermal);
 		registerThermal(heatShunt, HeatShuntBlockEntity::thermal);
 		registerThermal(nuclearReactor, ReactorBlockEntity::thermal);
 		FluidStorage.SIDED.registerForBlockEntity((port, side) -> port.fluidStorage(), reactorPortType);

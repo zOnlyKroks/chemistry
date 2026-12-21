@@ -9014,5 +9014,752 @@
   "temperature": 800,
   "max_temperature": 950,
   "type": "thermal"
+ },
+ {
+  "id": "cinnabar_synthesis",
+  "inputs": {
+   "mercury": 1,
+   "sulfur": 1
+  },
+  "outputs": {
+   "cinnabar": 1
+  },
+  "temperature": 600,
+  "max_temperature": 850,
+  "type": "thermal"
+ },
+ {
+  "id": "galena_synthesis",
+  "inputs": {
+   "lead": 1,
+   "sulfur": 1
+  },
+  "outputs": {
+   "galena": 1
+  },
+  "temperature": 600,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "sphalerite_synthesis",
+  "inputs": {
+   "zinc": 1,
+   "sulfur": 1
+  },
+  "outputs": {
+   "sphalerite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 1100,
+  "type": "thermal"
+ },
+ {
+  "id": "millerite_synthesis",
+  "inputs": {
+   "nickel": 1,
+   "sulfur": 1
+  },
+  "outputs": {
+   "millerite": 1
+  },
+  "temperature": 500,
+  "max_temperature": 650,
+  "type": "thermal"
+ },
+ {
+  "id": "greenockite_synthesis",
+  "inputs": {
+   "cadmium": 1,
+   "sulfur": 1
+  },
+  "outputs": {
+   "greenockite": 1
+  },
+  "temperature": 600,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "molybdenite_synthesis",
+  "inputs": {
+   "molybdenum": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "molybdenite": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "iron_disulfide_synthesis",
+  "inputs": {
+   "iron": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "iron_disulfide": 1
+  },
+  "temperature": 600,
+  "max_temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "chalcopyrite_synthesis",
+  "inputs": {
+   "copper": 1,
+   "iron": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "chalcopyrite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "stibnite_synthesis",
+  "inputs": {
+   "antimony": 2,
+   "sulfur": 3
+  },
+  "outputs": {
+   "stibnite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "linnaeite_synthesis",
+  "inputs": {
+   "cobalt": 3,
+   "sulfur": 4
+  },
+  "outputs": {
+   "linnaeite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 950,
+  "type": "thermal"
+ },
+ {
+  "id": "laurite_synthesis",
+  "inputs": {
+   "ruthenium": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "laurite": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "bowieite_synthesis",
+  "inputs": {
+   "rhodium": 2,
+   "sulfur": 3
+  },
+  "outputs": {
+   "bowieite": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "rheniite_synthesis",
+  "inputs": {
+   "rhenium": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "rheniite": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "patronite_synthesis",
+  "inputs": {
+   "vanadium": 1,
+   "sulfur": 4
+  },
+  "outputs": {
+   "patronite": 1
+  },
+  "temperature": 550,
+  "max_temperature": 700,
+  "type": "thermal"
+ },
+ {
+  "id": "gallite_synthesis",
+  "inputs": {
+   "copper": 1,
+   "gallium": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "gallite": 1
+  },
+  "temperature": 900,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "indite_synthesis",
+  "inputs": {
+   "iron": 1,
+   "indium": 2,
+   "sulfur": 4
+  },
+  "outputs": {
+   "indite": 1
+  },
+  "temperature": 800,
+  "max_temperature": 1100,
+  "type": "thermal"
+ },
+ {
+  "id": "argyrodite_synthesis",
+  "inputs": {
+   "silver": 8,
+   "germanium": 1,
+   "sulfur": 6
+  },
+  "outputs": {
+   "argyrodite": 1
+  },
+  "temperature": 800,
+  "max_temperature": 1200,
+  "type": "thermal"
+ },
+ {
+  "id": "arsenopyrite_synthesis",
+  "inputs": {
+   "iron": 1,
+   "arsenic": 1,
+   "sulfur": 1
+  },
+  "outputs": {
+   "arsenopyrite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "lorandite_synthesis",
+  "inputs": {
+   "thallium": 1,
+   "arsenic": 1,
+   "sulfur": 2
+  },
+  "outputs": {
+   "lorandite": 1
+  },
+  "temperature": 450,
+  "max_temperature": 550,
+  "type": "thermal"
+ },
+ {
+  "id": "naumannite_synthesis",
+  "inputs": {
+   "silver": 2,
+   "selenium": 1
+  },
+  "outputs": {
+   "naumannite": 1
+  },
+  "temperature": 500,
+  "max_temperature": 900,
+  "type": "thermal"
+ },
+ {
+  "id": "calaverite_synthesis",
+  "inputs": {
+   "gold": 1,
+   "tellurium": 2
+  },
+  "outputs": {
+   "calaverite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 950,
+  "type": "thermal"
+ },
+ {
+  "id": "bromargyrite_synthesis",
+  "inputs": {
+   "silver": 1,
+   "bromine": 1
+  },
+  "outputs": {
+   "bromargyrite": 1
+  },
+  "temperature": 298,
+  "max_temperature": 600,
+  "type": "thermal"
+ },
+ {
+  "id": "iodargyrite_synthesis",
+  "inputs": {
+   "silver": 1,
+   "iodine": 1
+  },
+  "outputs": {
+   "iodargyrite": 1
+  },
+  "temperature": 298,
+  "max_temperature": 600,
+  "type": "thermal"
+ },
+ {
+  "id": "cassiterite_synthesis",
+  "inputs": {
+   "tin": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "cassiterite": 1
+  },
+  "temperature": 800,
+  "max_temperature": 1300,
+  "type": "thermal"
+ },
+ {
+  "id": "thorianite_synthesis",
+  "inputs": {
+   "thorium": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "thorianite": 1
+  },
+  "temperature": 700,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "manganese_dioxide_synthesis",
+  "inputs": {
+   "manganese": 1,
+   "oxygen": 2
+  },
+  "outputs": {
+   "manganese_dioxide": 1
+  },
+  "temperature": 600,
+  "max_temperature": 750,
+  "type": "thermal"
+ },
+ {
+  "id": "ilmenite_sintering",
+  "inputs": {
+   "iron_ii_oxide": 1,
+   "titanium_dioxide": 1
+  },
+  "outputs": {
+   "ilmenite": 1
+  },
+  "temperature": 1200,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "chromite_sintering",
+  "inputs": {
+   "iron_ii_oxide": 1,
+   "chromium_iii_oxide": 1
+  },
+  "outputs": {
+   "chromite": 1
+  },
+  "temperature": 1300,
+  "max_temperature": 1700,
+  "type": "thermal"
+ },
+ {
+  "id": "columbite_sintering",
+  "inputs": {
+   "iron_ii_oxide": 1,
+   "niobium_pentoxide": 1
+  },
+  "outputs": {
+   "columbite": 1
+  },
+  "temperature": 1200,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "tantalite_sintering",
+  "inputs": {
+   "iron_ii_oxide": 1,
+   "tantalum_pentoxide": 1
+  },
+  "outputs": {
+   "tantalite": 1
+  },
+  "temperature": 1200,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "scheelite_sintering",
+  "inputs": {
+   "calcium_oxide": 1,
+   "tungsten_trioxide": 1
+  },
+  "outputs": {
+   "scheelite": 1
+  },
+  "temperature": 1000,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "zircon_sintering",
+  "inputs": {
+   "zirconium_dioxide": 1,
+   "silicon_dioxide": 1
+  },
+  "outputs": {
+   "zircon": 1
+  },
+  "temperature": 1500,
+  "max_temperature": 1900,
+  "type": "thermal"
+ },
+ {
+  "id": "hafnon_sintering",
+  "inputs": {
+   "hafnium_dioxide": 1,
+   "silicon_dioxide": 1
+  },
+  "outputs": {
+   "hafnon": 1
+  },
+  "temperature": 1500,
+  "max_temperature": 1900,
+  "type": "thermal"
+ },
+ {
+  "id": "thortveitite_sintering",
+  "inputs": {
+   "scandium_oxide": 1,
+   "silicon_dioxide": 2
+  },
+  "outputs": {
+   "thortveitite": 1
+  },
+  "temperature": 1400,
+  "max_temperature": 1800,
+  "type": "thermal"
+ },
+ {
+  "id": "spodumene_sintering",
+  "inputs": {
+   "lithium_oxide": 1,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 4
+  },
+  "outputs": {
+   "spodumene": 2
+  },
+  "temperature": 1200,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "pollucite_sintering",
+  "inputs": {
+   "caesium_oxide": 1,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 4
+  },
+  "outputs": {
+   "pollucite": 2
+  },
+  "temperature": 1100,
+  "max_temperature": 1500,
+  "type": "thermal"
+ },
+ {
+  "id": "rubicline_sintering",
+  "inputs": {
+   "rubidium_oxide": 1,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 6
+  },
+  "outputs": {
+   "rubicline": 2
+  },
+  "temperature": 1100,
+  "max_temperature": 1400,
+  "type": "thermal"
+ },
+ {
+  "id": "beryl_sintering",
+  "inputs": {
+   "beryllium_oxide": 3,
+   "aluminium_oxide": 1,
+   "silicon_dioxide": 6
+  },
+  "outputs": {
+   "beryl": 1
+  },
+  "temperature": 1300,
+  "max_temperature": 1600,
+  "type": "thermal"
+ },
+ {
+  "id": "steam_iron_oxidation",
+  "inputs": {
+   "iron": 3,
+   "water": 4
+  },
+  "outputs": {
+   "magnetite": 1,
+   "hydrogen": 8
+  },
+  "temperature": 800,
+  "max_temperature": 1100,
+  "type": "thermal"
+ },
+ {
+  "id": "baryte_precipitation",
+  "inputs": {
+   "barium_oxide": 1,
+   "sulfur_trioxide": 1
+  },
+  "outputs": {
+   "baryte": 1
+  },
+  "temperature": 298,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "celestine_precipitation",
+  "inputs": {
+   "strontium_oxide": 1,
+   "sulfur_trioxide": 1
+  },
+  "outputs": {
+   "celestine": 1
+  },
+  "temperature": 298,
+  "max_temperature": 1000,
+  "type": "thermal"
+ },
+ {
+  "id": "magnesite_carbonation",
+  "inputs": {
+   "magnesium_oxide": 1,
+   "carbon_dioxide": 1
+  },
+  "outputs": {
+   "magnesite": 1
+  },
+  "temperature": 298,
+  "max_temperature": 600,
+  "min_pressure": 20,
+  "type": "thermal"
+ },
+ {
+  "id": "fluorite_precipitation",
+  "inputs": {
+   "calcium_carbonate": 1,
+   "hydrogen_fluoride": 2
+  },
+  "outputs": {
+   "fluorite": 1,
+   "carbon_dioxide": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 400,
+  "type": "thermal"
+ },
+ {
+  "id": "apatite_fluoridation",
+  "inputs": {
+   "hydroxyapatite": 1,
+   "hydrogen_fluoride": 1
+  },
+  "outputs": {
+   "apatite": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 370,
+  "type": "thermal"
+ },
+ {
+  "id": "halite_neutralisation",
+  "inputs": {
+   "sodium_hydroxide": 1,
+   "hydrogen_chloride": 1
+  },
+  "outputs": {
+   "sodium_chloride": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 370,
+  "type": "thermal"
+ },
+ {
+  "id": "sylvite_neutralisation",
+  "inputs": {
+   "potassium_hydroxide": 1,
+   "hydrogen_chloride": 1
+  },
+  "outputs": {
+   "potassium_chloride": 1,
+   "water": 1
+  },
+  "temperature": 298,
+  "max_temperature": 370,
+  "type": "thermal"
+ },
+ {
+  "id": "boric_acid_hydration",
+  "inputs": {
+   "boron_trioxide": 1,
+   "water": 3
+  },
+  "outputs": {
+   "sassolite": 2
+  },
+  "temperature": 298,
+  "max_temperature": 370,
+  "type": "thermal"
+ },
+ {
+  "id": "ultramarine_firing",
+  "inputs": {
+   "kaolinite": 3,
+   "sodium_carbonate": 4,
+   "sulfur": 2,
+   "carbon": 1
+  },
+  "outputs": {
+   "ultramarine": 1,
+   "carbon_dioxide": 4,
+   "water": 6,
+   "carbon_monoxide": 1
+  },
+  "temperature": 1000,
+  "max_temperature": 1100,
+  "type": "thermal"
+ },
+ {
+  "id": "hydrothermal_emerald_growth",
+  "inputs": {
+   "beryl": 1
+  },
+  "outputs": {
+   "emerald": 1
+  },
+  "temperature": 700,
+  "max_temperature": 900,
+  "min_pressure": 100,
+  "catalyst": "chromium_iii_oxide",
+  "type": "thermal"
+ },
+ {
+  "id": "formic_acid_dehydration",
+  "inputs": {
+   "formic_acid": 1
+  },
+  "outputs": {
+   "carbon_monoxide": 1,
+   "water": 1
+  },
+  "temperature": 330,
+  "max_temperature": 380,
+  "catalyst": "sulfuric_acid",
+  "type": "thermal"
+ },
+ {
+  "id": "water_freezing",
+  "inputs": {
+   "water": 1
+  },
+  "outputs": {
+   "ice": 1
+  },
+  "temperature": 150,
+  "max_temperature": 272,
+  "type": "thermal"
+ },
+ {
+  "id": "ice_melting",
+  "inputs": {
+   "ice": 1
+  },
+  "outputs": {
+   "water": 1
+  },
+  "temperature": 274,
+  "max_temperature": 372,
+  "type": "thermal"
+ },
+ {
+  "id": "carbon_dioxide_deposition",
+  "inputs": {
+   "carbon_dioxide": 1
+  },
+  "outputs": {
+   "dry_ice": 1
+  },
+  "temperature": 100,
+  "max_temperature": 194,
+  "type": "thermal"
+ },
+ {
+  "id": "dry_ice_sublimation",
+  "inputs": {
+   "dry_ice": 1
+  },
+  "outputs": {
+   "carbon_dioxide": 1
+  },
+  "temperature": 195,
+  "type": "thermal"
+ },
+ {
+  "id": "methane_hydrate_formation",
+  "inputs": {
+   "methane": 1,
+   "water": 6
+  },
+  "outputs": {
+   "methane_hydrate": 1
+  },
+  "temperature": 274,
+  "max_temperature": 285,
+  "min_pressure": 100,
+  "type": "thermal"
+ },
+ {
+  "id": "methane_hydrate_dissociation",
+  "inputs": {
+   "methane_hydrate": 1
+  },
+  "outputs": {
+   "methane": 1,
+   "water": 6
+  },
+  "temperature": 290,
+  "type": "thermal"
  }
 ]

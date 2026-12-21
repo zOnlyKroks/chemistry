@@ -1,0 +1,30 @@
+{
+  "type": "modonomicon:content",
+  "id": "chemistry:basics/welcome",
+  "category": "chemistry:basics",
+  "name": "Welcome",
+  "icon": {
+    "id": "minecraft:book"
+  },
+  "x": 0,
+  "y": 0,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "title": "Welcome",
+      "text": "Everything here is made of real elements and compounds, and every reaction is balanced atom by atom.\n\nHover any item to see what it is made of."
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "Finding recipes",
+      "text": "The **Recipes** chapter lists every product and how to make it. It is built from the loaded reactions, so datapack recipes appear in it too.\n\nIn chat, `/chemistry uses <substance>` shows what something is used for."
+    }
+  ]
+}

@@ -7,7 +7,7 @@ import java.util.Map;
 import java.util.Optional;
 
 public final class Fuels {
-	// Standard enthalpy of combustion per unit of substance in kJ. Hydrogen counts per atom (one unit is half an H2 molecule).
+	// combustion enthalpy in kJ per unit. Hydrogen is per atom, so half of H2.
 	private static final Map<String, Integer> KILOJOULES_PER_UNIT = Map.of(
 		"hydrogen", 143,
 		"methane", 890,

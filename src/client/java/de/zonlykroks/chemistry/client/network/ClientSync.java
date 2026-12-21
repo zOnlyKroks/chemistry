@@ -22,7 +22,7 @@ public final class ClientSync {
 		ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> {
 			ChemistryConfig.setFromServer(null);
 			Reactions.reset();
-			// the server's datapack rules go away with it, ours stay
+			// drop the server's datapack rules, keep our own
 			Compositions.setExtraRules(CompositionLoader.configRules());
 		});
 	}

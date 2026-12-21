@@ -1,0 +1,35 @@
+{
+  "type": "modonomicon:content",
+  "id": "chemistry:logistics/pipes",
+  "category": "chemistry:logistics",
+  "name": "Pipes and Tubes",
+  "icon": {
+    "id": "chemistry:tube"
+  },
+  "x": 2,
+  "y": 2,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "chemistry:logistics/cables"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "title": "What carries what",
+      "text": "**Item Pipe**: items\n\n**Fluid Tube**: liquids and gases\n\n**Heat Pipe**: heat\n\n**Pressure Tube**: pressure"
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "Moving things",
+      "text": "Set the side that takes from a machine to **Extract** and the side that fills one to **Insert**."
+    }
+  ]
+}

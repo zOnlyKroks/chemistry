@@ -34,8 +34,6 @@ import net.minecraft.world.item.ItemStack;
 
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 
-// /chemistry, a read-only look at the loaded data: what a substance is, what a reaction needs, what makes or uses a
-// substance, and the composition of whatever is in your hand. Everyone may run it, it changes nothing.
 public final class ChemistryCommands {
 	private static final String SUBSTANCE = "substance";
 	private static final String REACTION = "reaction";
@@ -139,7 +137,7 @@ public final class ChemistryCommands {
 		return formula.isPresent() ? 1 : 0;
 	}
 
-	// A composition is only a formula, so this finds the substance behind it when there is exactly one.
+	// only if exactly one substance has this formula
 	private static Optional<Substance> substanceOf(String formula) {
 		List<Substance> matches = allSubstances().filter(substance -> substance.formula().equals(formula)).limit(2).toList();
 		return matches.size() == 1 ? Optional.of(matches.getFirst()) : Optional.empty();
@@ -168,7 +166,7 @@ public final class ChemistryCommands {
 		return found;
 	}
 
-	// "2 H2O -> 2 H2 + O2", with the formulas rather than the ids, since that is what a chemist reads
+	// 2 H2O -> 2 H2 + O2
 	private static String equation(Reaction reaction) {
 		return side(reaction.inputs()) + " → " + side(reaction.outputs());
 	}
@@ -217,7 +215,6 @@ public final class ChemistryCommands {
 		return Stream.<Substance>concat(Stream.concat(data.elements().stream(), data.compounds().stream()), data.isotopes().stream());
 	}
 
-	// Resolved on the server when the client asks, so the suggestions always match the data that is actually loaded.
 	private static SuggestionProvider<CommandSourceStack> suggesting(Supplier<Stream<String>> options) {
 		ServerOnlyCustomSuggestion suggestion = (server, context, builder) -> {
 			String typed = builder.getRemaining().toLowerCase(Locale.ROOT);

@@ -1,5 +1,6 @@
 package de.zonlykroks.chemistry;
 
+import de.zonlykroks.chemistry.guide.GuideRecipes;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.CompositionLoader;
 import de.zonlykroks.chemistry.chem.Compositions;
@@ -40,6 +41,7 @@ public class Chemistry implements ModInitializer {
 		ResourceLoader.get(PackType.SERVER_DATA).registerReloadListener(ReactionLoader.ID, new ReactionLoader());
 		ResourceLoader.get(PackType.SERVER_DATA).registerReloadListener(CompositionLoader.ID, new CompositionLoader());
 		ChemistryCommands.register();
+		GuideRecipes.register();
 		ChemistrySync.register();
 		List<String> uncovered = Compositions.uncovered();
 		if (!uncovered.isEmpty()) {

@@ -17,16 +17,18 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
+import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.OptionalDouble;
+import java.util.Set;
 import java.util.TreeMap;
 
 public final class ChemistryData {
 	private static final String BASE_PATH = "/chemistry_data/";
-	// the free neutron, which carries no protons and one nucleon
 	public static final String NEUTRON_SYMBOL = "n";
 
 	private static ChemistryData instance;
@@ -35,7 +37,7 @@ public final class ChemistryData {
 	private final Map<String, Isotope> isotopes;
 	private final Map<String, Compound> compounds;
 	private final Map<String, Reaction> builtinReactions;
-	// element symbol -> standard atomic weight in g/mol, derived from the isotope table
+	// symbol -> g/mol
 	private final Map<String, Double> atomicWeights;
 
 	private ChemistryData(Map<String, Element> elements, Map<String, Isotope> isotopes, Map<String, Compound> compounds, Map<String, Reaction> reactions) {
@@ -70,9 +72,8 @@ public final class ChemistryData {
 		return builtinReactions.values();
 	}
 
-	// Weighted by natural abundance, so chlorine comes out near 35.5. Elements without stable isotopes fall back to
-	// their longest-lived one, the way a periodic table cites those. Mass numbers stand in for isotope masses, which
-	// keeps every value within about 0.1% of the real atomic weight.
+	// Average mass number weighted by abundance, or the longest-lived isotope if nothing is stable.
+	// Not the exact isotope masses, but within ~0.1%.
 	public OptionalDouble atomicWeight(String symbol) {
 		Double weight = atomicWeights.get(symbol);
 		return weight == null ? OptionalDouble.empty() : OptionalDouble.of(weight);
@@ -172,8 +173,51 @@ public final class ChemistryData {
 				throw new IllegalStateException("Duplicate reaction " + reaction.id());
 			}
 		}
+		for (Reaction reaction : isotopeExchanges(elements.values(), isotopes.values(), reactions)) {
+			partial.validate(reaction);
+			reactions.put(reaction.id(), reaction);
+		}
 
 		return new ChemistryData(elements, isotopes, compounds, reactions);
+	}
+
+	// Adds blend/split reactions between isotopes and their element, otherwise most isotopes have no use.
+	// Skipped if reactions.json already has one.
+	private static List<Reaction> isotopeExchanges(Collection<Element> elements, Collection<Isotope> isotopes, Map<String, Reaction> reactions) {
+		Map<String, Element> bySymbol = new HashMap<>();
+		elements.forEach(element -> bySymbol.put(element.symbol(), element));
+		Set<String> separable = new HashSet<>();
+		reactions.values().stream()
+			.filter(reaction -> reaction.type() == ReactionType.ISOTOPE_SEPARATION && reaction.inputs().size() == 1)
+			.forEach(reaction -> separable.addAll(reaction.inputs().keySet()));
+
+		List<Reaction> exchanges = new ArrayList<>();
+		Map<String, Isotope> longestLived = new LinkedHashMap<>();
+		for (Isotope isotope : isotopes) {
+			Element element = bySymbol.get(isotope.symbol());
+			if (element == null) {
+				continue;
+			}
+			longestLived.merge(element.id(), isotope, (a, b) -> halfLife(b) > halfLife(a) ? b : a);
+			if (!separable.contains(isotope.id())) {
+				exchanges.add(exchange("blend_" + isotope.id(), isotope.id(), element.id()));
+			}
+		}
+		longestLived.forEach((element, isotope) -> {
+			if (!separable.contains(element)) {
+				exchanges.add(exchange("enrich_" + isotope.id(), element, isotope.id()));
+			}
+		});
+		exchanges.removeIf(reaction -> reactions.containsKey(reaction.id()));
+		return exchanges;
+	}
+
+	private static double halfLife(Isotope isotope) {
+		return isotope.halfLifeSeconds().orElse(Double.POSITIVE_INFINITY);
+	}
+
+	private static Reaction exchange(String id, String input, String output) {
+		return new Reaction(id, Map.of(input, 1), Map.of(output, 1), 0, Integer.MAX_VALUE, 1, List.of(), ReactionType.ISOTOPE_SEPARATION);
 	}
 
 	public OptionalDouble reactionEnthalpy(Reaction reaction, double kelvin) {

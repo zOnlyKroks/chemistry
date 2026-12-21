@@ -1,6 +1,7 @@
 package de.zonlykroks.chemistry.client;
 
 import de.zonlykroks.chemistry.block.pressure.PressureGeneratorBlockEntity;
+import de.zonlykroks.chemistry.block.thermal.CryocoolerBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatShuntBlockEntity;
 import de.zonlykroks.chemistry.block.thermal.HeatSource;
 import de.zonlykroks.chemistry.block.thermal.HeaterBlockEntity;
@@ -21,6 +22,7 @@ import de.zonlykroks.chemistry.client.screen.SingleTankScreen;
 import de.zonlykroks.chemistry.client.screen.VoidScreen;
 import de.zonlykroks.chemistry.config.ChemistryConfig;
 import de.zonlykroks.chemistry.menu.machine.CrusherMenu;
+import de.zonlykroks.chemistry.menu.machine.CryocoolerMenu;
 import de.zonlykroks.chemistry.menu.machine.HeatShuntMenu;
 import de.zonlykroks.chemistry.menu.machine.HeaterMenu;
 import de.zonlykroks.chemistry.menu.machine.PressMenu;
@@ -74,6 +76,8 @@ public class ChemistryClient implements ClientModInitializer {
 		screen(ChemistryRegistry.get().machines().battery().menu(), BatteryScreen::new);
 		ChemistryClient.<HeaterMenu, SetpointScreen<HeaterMenu>>screen(ChemistryRegistry.get().machines().heater().menu(),
 			(menu, inventory, title) -> new SetpointScreen<>(menu, inventory, title, "K", HeatSource.AMBIENT_KELVIN, HeaterBlockEntity.MAX_TARGET, 0xFFE0401C));
+		ChemistryClient.<CryocoolerMenu, SetpointScreen<CryocoolerMenu>>screen(ChemistryRegistry.get().machines().cryocooler().menu(),
+			(menu, inventory, title) -> new SetpointScreen<>(menu, inventory, title, "K", CryocoolerBlockEntity.MIN_TARGET, CryocoolerBlockEntity.MAX_TARGET, 0xFF4AB8E8));
 		ChemistryClient.<HeatShuntMenu, SetpointScreen<HeatShuntMenu>>screen(ChemistryRegistry.get().machines().heatShunt().menu(),
 			(menu, inventory, title) -> new SetpointScreen<>(menu, inventory, title, "K", HeatSource.AMBIENT_KELVIN, HeatShuntBlockEntity.MAX_THRESHOLD, 0xFFE08A2C));
 		ChemistryClient.<VoidMenu, VoidScreen>screen(ChemistryRegistry.get().machines().gasVent().menu(), VoidScreen::new);
@@ -104,7 +108,7 @@ public class ChemistryClient implements ClientModInitializer {
 		});
 	}
 
-	// The chemical composition of the item, GregTech style: the formula, and the molar mass when it can be worked out.
+	// formula, plus molar mass if we can work it out
 	private static void appendComposition(ItemStack stack, Item.TooltipContext context, TooltipFlag flag, List<Component> lines) {
 		ChemistryConfig.Tooltips settings = ChemistryConfig.local().tooltips;
 		if (!settings.showFormulas || settings.onlyWithAdvancedTooltips && !flag.isAdvanced()) {
@@ -120,7 +124,7 @@ public class ChemistryClient implements ClientModInitializer {
 		});
 	}
 
-	// Only for a formula that names exactly one substance: a mixture written out by hand has no single mass.
+	// mixtures have no single molar mass
 	private static OptionalDouble molarMass(String formula) {
 		ChemistryData data = ChemistryData.get();
 		List<Substance> matches = Stream.<Substance>concat(data.elements().stream(), data.compounds().stream())

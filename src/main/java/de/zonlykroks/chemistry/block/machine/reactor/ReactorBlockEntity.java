@@ -65,7 +65,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 	public static final int STATUS_REACTING = 1;
 	public static final int AMBIENT_PRESSURE_BAR = 1;
 
-	// Bit i set means role slot i is an output; items 0-5 then tanks 0-3. Defaults: second half of each group outputs.
+	// bit set = output. Items 0-5, then tanks 0-3. By default the second half of each is output.
 	private static final int DEFAULT_OUTPUT_ROLES = 0b11_0011_1000;
 	private static final long TANK_CAPACITY = 16 * FluidConstants.BUCKET;
 
@@ -165,7 +165,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 		return new CombinedStorage<>(selected);
 	}
 
-	// Automation may only insert into inputs and extract from outputs.
+	// pipes can only insert into inputs and extract from outputs
 	@Override
 	public @Nullable Storage<FluidVariant> getFluidStorage(@Nullable Direction side) {
 		return new CombinedStorage<FluidVariant, Storage<FluidVariant>>(List.of(

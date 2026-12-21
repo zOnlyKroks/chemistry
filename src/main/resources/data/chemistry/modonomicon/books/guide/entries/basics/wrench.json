@@ -1,0 +1,36 @@
+{
+  "type": "modonomicon:content",
+  "id": "chemistry:basics/wrench",
+  "category": "chemistry:basics",
+  "name": "Wrench",
+  "icon": {
+    "id": "chemistry:wrench"
+  },
+  "x": 2,
+  "y": 2,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "chemistry:basics/mortar"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "page_0",
+      "title1": "Wrench",
+      "recipe_id_1": "chemistry:wrench",
+      "text": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "Using it",
+      "text": "Right-click the face of a pipe, tube or cable to cycle that side through **Disabled**, **Connect**, **Extract** and **Insert**."
+    }
+  ]
+}

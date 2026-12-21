@@ -1,0 +1,7 @@
+{
+  "name": "Nuclear",
+  "icon": {
+    "id": "chemistry:nuclear_reactor"
+  },
+  "sort_number": 3
+}

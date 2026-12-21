@@ -1,0 +1,7 @@
+{
+  "name": "Processing",
+  "icon": {
+    "id": "chemistry:chemical_reactor"
+  },
+  "sort_number": 1
+}

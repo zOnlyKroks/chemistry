@@ -47,7 +47,7 @@ public final class ThermalStorage {
 		kelvin -= conductance * (kelvin - AMBIENT_KELVIN) / capacityKilojoulesPerKelvin;
 	}
 
-	// Vents heat to the environment, but only the part above the threshold, so the body settles at the threshold instead of cooling past it.
+	// only vents what is above the threshold
 	public void ventAbove(double thresholdKelvin, double conductance) {
 		if (kelvin <= thresholdKelvin) {
 			return;
@@ -61,7 +61,7 @@ public final class ThermalStorage {
 		kelvin += Math.signum(sourceKelvin - kelvin) * flow / capacityKilojoulesPerKelvin;
 	}
 
-	// Heat only flows from hot to cold; the transfer is capped at the amount that would equalise both bodies, so it never overshoots.
+	// capped at the equilibrium amount so it can't overshoot
 	public void conductTo(ThermalStorage other, double conductance, boolean allowOut, boolean allowIn) {
 		double difference = kelvin - other.kelvin;
 		if (difference == 0 || (difference > 0 && !allowOut) || (difference < 0 && !allowIn)) {

@@ -1,6 +1,9 @@
 package de.zonlykroks.chemistry.gametest;
 
 import de.zonlykroks.chemistry.block.machine.processing.ItemProcessorBlockEntity;
+import de.zonlykroks.chemistry.block.machine.reactor.ReactorBlockEntity;
+import de.zonlykroks.chemistry.block.power.Fuels;
+import de.zonlykroks.chemistry.block.thermal.CryocoolerBlockEntity;
 import de.zonlykroks.chemistry.chem.ChemistryData;
 import de.zonlykroks.chemistry.chem.Compositions;
 import de.zonlykroks.chemistry.chem.reaction.Reaction;
@@ -9,6 +12,7 @@ import de.zonlykroks.chemistry.chem.reaction.Reactions;
 import de.zonlykroks.chemistry.client.screen.BatteryScreen;
 import de.zonlykroks.chemistry.client.screen.ItemProcessorScreen;
 import de.zonlykroks.chemistry.client.screen.ReactorScreen;
+import de.zonlykroks.chemistry.client.screen.SetpointScreen;
 import de.zonlykroks.chemistry.config.ConfigFile;
 import de.zonlykroks.chemistry.recipe.CrushingRecipes;
 import de.zonlykroks.chemistry.registry.ChemistryRegistry;
@@ -18,17 +22,21 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.stream.Stream;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -83,6 +91,8 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			BlockPos battery = origin.offset(2, 0, 3);
 			BlockPos creativeBattery = origin.offset(0, 1, 3);
 			BlockPos fluid = origin.offset(0, 0, 6);
+			BlockPos cryocooler = origin.offset(-2, 1, 3);
+			BlockPos coolerPower = origin.offset(-3, 1, 3);
 			world.getServer().runOnServer(server -> {
 				ServerLevel level = server.overworld();
 				BlockPos.betweenClosed(origin.offset(-4, -1, 1), origin.offset(4, -1, 8))
@@ -93,10 +103,13 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 				place(level, crusher, registry.machines().crusher().block());
 				place(level, battery, registry.machines().battery().block());
 				place(level, creativeBattery, registry.machines().creativeBattery());
+				place(level, cryocooler, registry.machines().cryocooler().block());
+				place(level, coolerPower, registry.machines().creativeBattery());
 				place(level, fluid, registry.materials().fluids().get("chlorine").block());
 			});
 
 			runCrusher(context, world, crusher);
+			coolReactor(world, reactor);
 
 			context.waitTicks(20);
 			context.takeScreenshot("chemistry_world");
@@ -104,6 +117,7 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			openScreen(context, world, reactor, ReactorScreen.class, "chemistry_reactor_screen");
 			openScreen(context, world, crusher, ItemProcessorScreen.class, "chemistry_crusher_screen");
 			openScreen(context, world, battery, BatteryScreen.class, "chemistry_battery_screen");
+			openScreen(context, world, cryocooler, SetpointScreen.class, "chemistry_cryocooler_screen");
 		}
 	}
 
@@ -153,10 +167,11 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			check(ChemistryData.get().molarMass(ChemistryData.get().require("water")).getAsDouble() > 17.9, "water has a molar mass");
 			check(ChemistryData.get().atomicWeight("Cl").getAsDouble() > 35.0, "chlorine weighs about 35.5");
 			checkEstradiolRoute();
+			checkSyntheses();
+			checkNoDeadEnds(server);
 		});
 	}
 
-	// The whole sterol route, run through the real reaction engine one step at a time.
 	private static void checkEstradiolRoute() {
 		String[] chain = {
 			"sterol_side_chain_cleavage",
@@ -171,7 +186,44 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 		check(runWithDusts(Reactions.byId("glass_melting").orElseThrow()), "glass melting runs and makes vanilla glass");
 	}
 
-	// Fills an input container with every reactant the reaction asks for, then runs it once.
+	private static void checkSyntheses() {
+		check(runWithDusts(Reactions.byId("water_freezing").orElseThrow()), "water freezes into vanilla ice");
+		check(runWithDusts(Reactions.byId("methane_hydrate_formation").orElseThrow()), "methane hydrate forms");
+		check(ChemistryData.get().reactionEnthalpy(Reactions.byId("dry_ice_sublimation").orElseThrow(), 298).orElseThrow() > 0,
+			"dry ice takes heat in as it sublimes, so it cools a reactor");
+		check(CryocoolerBlockEntity.workPerKilojoule(20) > 40 * CryocoolerBlockEntity.workPerKilojoule(270), "cooling gets dearer the colder it runs");
+		check(CrushingRecipes.all().stream().anyMatch(entry -> entry.input() == Items.ICE && entry.output() == Items.SNOWBALL), "ice crushes into snowballs");
+		for (String id : List.of("cinnabar_synthesis", "galena_synthesis", "steam_iron_oxidation", "zircon_sintering", "beryl_sintering",
+			"apatite_fluoridation", "ultramarine_firing", "hydrothermal_emerald_growth", "formic_acid_dehydration")) {
+			check(runWithDusts(Reactions.byId(id).orElseThrow()), "the " + id + " reaction runs");
+		}
+		check(ChemistryRegistry.get().materials().itemFor("ultramarine").orElseThrow() == Items.LAPIS_LAZULI, "ultramarine is lapis lazuli");
+		check(ChemistryRegistry.get().materials().itemFor("emerald").orElseThrow() == Items.EMERALD, "the grown emerald is a vanilla emerald");
+		check(Reactions.byId("blend_iron_56").isPresent(), "an enriched isotope blends back into its element");
+		check(Reactions.byId("blend_technetium").isPresent() && Reactions.byId("blend_technetium_97").isEmpty(), "an explicit blend is not doubled");
+	}
+
+	// estradiol is the end of its chain, so nothing uses it
+	private static void checkNoDeadEnds(MinecraftServer server) {
+		ChemistryRegistry registry = ChemistryRegistry.get();
+		Set<String> used = new HashSet<>(Set.of("estradiol"));
+		Reactions.all().forEach(reaction -> {
+			used.addAll(reaction.inputs().keySet());
+			used.addAll(reaction.catalysts());
+		});
+		server.getRecipeManager().getRecipes().stream()
+			.flatMap(holder -> holder.value().placementInfo().ingredients().stream())
+			.flatMap(Ingredient::items)
+			.forEach(item -> registry.materials().substanceOfItem(item.value()).ifPresent(used::add));
+		ChemistryData data = ChemistryData.get();
+		List<String> dead = Stream.of(data.elements(), data.isotopes(), data.compounds())
+			.flatMap(substances -> substances.stream().map(substance -> substance.id()))
+			.filter(id -> !used.contains(id) && Fuels.energyPerUnit(id).isEmpty())
+			.filter(id -> data.compounds().stream().noneMatch(compound -> compound.id().equals(id) && compound.item().isPresent()))
+			.toList();
+		check(dead.isEmpty(), "every substance can be used for something, dead ends: " + dead);
+	}
+
 	private static boolean runWithDusts(Reaction reaction) {
 		SimpleContainer inputs = new SimpleContainer(reaction.inputs().size() + reaction.catalysts().size());
 		SimpleContainer outputs = new SimpleContainer(reaction.outputs().size());
@@ -185,7 +237,7 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			new ReactionEngine.Ports(ContainerStorage.of(outputs, null), new CombinedStorage<>(outputFluids)));
 	}
 
-	// Dusts and vanilla items go in the container, fluids get a tank big enough for the whole reaction.
+	// fluids go into tanks, everything else into the container
 	private static void fill(String id, int units, SimpleContainer items, List<SingleFluidStorage> tanks) {
 		ChemistryRegistry registry = ChemistryRegistry.get();
 		if (registry.materials().fluids().containsKey(id)) {
@@ -222,6 +274,13 @@ public class ChemistryClientGameTest implements FabricClientGameTest {
 			Storage<ItemVariant> output = crusherEntity(server.overworld(), crusher).getItemStorage(Direction.NORTH);
 			check(StorageUtil.findStoredResource(output) != null, "the crusher output can be extracted");
 		});
+	}
+
+	private static void coolReactor(TestSingleplayerContext world, BlockPos reactor) {
+		world.getServer().waitFor(server -> server.overworld().getBlockEntity(reactor) instanceof ReactorBlockEntity entity
+			&& entity.thermal().kelvin() < 280, 20 * 60);
+		world.getServer().runOnServer(server -> check(server.overworld().getBlockEntity(reactor) instanceof ReactorBlockEntity entity
+			&& entity.thermal().kelvin() < 280, "a cryocooler cools the reactor below 280 K"));
 	}
 
 	private static ItemProcessorBlockEntity crusherEntity(ServerLevel level, BlockPos pos) {

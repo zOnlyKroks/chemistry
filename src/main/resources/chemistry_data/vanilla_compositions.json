@@ -41,7 +41,7 @@
   {"match":"wet_sponge","formula":"(C2H3NO)n + H2O"},
   {"match":"diamond|diamond_block|diamond_ore","formula":"diamond"},
   {"match":"emerald|emerald_block|emerald_ore","formula":"beryl"},
-  {"match":"lapis_lazuli|lapis_block|lapis_ore","formula":"Na3CaAl3Si3O12S"},
+  {"match":"lapis_lazuli|lapis_block|lapis_ore","formula":"ultramarine"},
   {"match":"redstone|redstone_block|redstone_ore|cinnabar","formula":"cinnabar"},
   {"match":"coal|coal_block|coal_ore|charcoal","formula":"coal"},
   {"match":"deepslate_(coal|copper|diamond|emerald|gold|iron|lapis|redstone)_ore","alias":"$1_ore"},

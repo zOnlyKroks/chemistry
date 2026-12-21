@@ -25,7 +25,7 @@ public class PressureTubeBlockEntity extends ConduitBlockEntity {
 		super(ChemistryRegistry.get().machines().pressureTube().type(), pos, state);
 	}
 
-	// A face reports this tube's pressure to an adjacent consumer unless it is set to extract-only.
+	// only CONNECT and INSERT sides give pressure
 	public @Nullable PressureSource sourceFor(@Nullable Direction side) {
 		if (side == null) {
 			return null;

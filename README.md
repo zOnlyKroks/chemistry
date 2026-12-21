@@ -1,89 +1,63 @@
 # Chemistry
 
-Chemistry in your favourite block game, for Minecraft 26.4 on Fabric. Every element, hundreds of isotopes and
-compounds, and over 700 reactions that are balanced atom by atom. Mine ores, separate, react and electrolyse them,
-run a particle accelerator or a nuclear reactor, and keep an eye on your radiation dose.
+Fabric mod for Minecraft 26.4 that adds the periodic table, isotopes, a lot of compounds and the machines to work with
+them. All reactions are balanced, and the ones that aren't get rejected when loading.
 
-## What is in it
+Machines include reactors, an electrolyzer, distillation column, ore/isotope/air separators, crusher, press, heater,
+cryocooler, gas turbine and solar panels. There are two multiblocks, a fission reactor (which can melt down) and a
+particle accelerator. Radioactive items give you a dose while you carry them, lead plates help against that.
 
-- **The periodic table.** All 118 elements, their isotopes with natural abundances and half-lives, and the compounds
-  built from them. Molar masses are worked out from the isotope table rather than typed in.
-- **Reactions that balance.** Every reaction conserves atoms, and nuclear ones conserve protons and nucleons too. A
-  reaction that does not balance is refused at load with the reason, so a broken datapack cannot slip through.
-- **Heat that follows from the data.** Formation enthalpies decide whether a reaction warms or cools its vessel, and
-  a substance that boils switches to its gas-phase enthalpy.
-- **Machines.** Reactors, an electrolyzer, distillation column, ore and isotope separators, a crusher and press, an
-  air separator, condenser, tanks, pipes and cables, a gas turbine and solar panels.
-- **Multiblocks.** A nuclear reactor with fuel rods, control rods and a real meltdown, and a particle accelerator
-  ring for transmutation.
-- **Radiation.** Radioactive items in your inventory give you a dose, and lead plates shield it.
+## Dependencies
 
-## Chemical compositions on tooltips
+- Fabric API
+- [Modonomicon](https://modrinth.com/mod/modonomicon) for the guide book (craft it from a book and a flint)
+- Reliable Recipe Viewer (optional)
 
-Every item in the game carries its chemical composition, GregTech style: sand reads `SiO₂`, redstone reads `HgS`,
-and a music disc reads `C₂H₃Cl`. Our own dusts, cells, ingots and ores show the substance they are made of, and all
-1686 vanilla items are covered by the rules in `chemistry_data/vanilla_compositions.json`. Items that are not matter,
-like air and command blocks, deliberately show nothing.
+## Tooltips
 
-Where real chemistry exists the real formula is used, including the weathering stages of copper and the actual
-pigments behind the dyes. Rocks, wood and food are reasonable approximations, built from cellulose, protein and
-chitin. A handful of items that do not exist outside the game, such as netherrack, have invented formulas.
+Items show their chemical formula, similar to GregTech. Sand is `SiO₂`, redstone is `HgS` and so on. Wood, food and
+rocks are approximations, and stuff like netherrack is made up.
 
-Three settings in `config/chemistry/config.json` control the line:
+Settings in `config/chemistry/config.json`:
 
-| Setting | Default | What it does |
+| Setting | Default | |
 | --- | --- | --- |
-| `tooltips.showFormulas` | `true` | Show the composition at all |
-| `tooltips.showMolarMass` | `true` | Add the molar mass in g/mol |
-| `tooltips.onlyWithAdvancedTooltips` | `false` | Only show it while F3+H is on |
+| `tooltips.showFormulas` | `true` | show the formula |
+| `tooltips.showMolarMass` | `true` | show the molar mass in g/mol |
+| `tooltips.onlyWithAdvancedTooltips` | `false` | only show it with F3+H |
 
-When a Minecraft update adds items that no rule covers, the game says so in the log at startup instead of leaving
-them blank.
-
-## The `/chemistry` command
-
-Read-only, available to everyone, and it reflects whatever is actually loaded:
+## Commands
 
 ```
-/chemistry substance estradiol    formula, state, molar mass, enthalpy, boiling point, abundance, half-life
-/chemistry reaction glass_melting the balanced equation, machine, temperature window, pressure, catalysts, heat
-/chemistry uses estrone           every reaction that makes or consumes it
-/chemistry held                   the composition of the item in your hand
+/chemistry substance estradiol
+/chemistry reaction glass_melting
+/chemistry uses estrone
+/chemistry held
 ```
 
-## Making vanilla blocks
+These only print info, so everyone can use them.
 
-Reactions can produce ordinary Minecraft items, so the chemistry feeds back into the world:
+## Vanilla items
 
-| Product | How |
-| --- | --- |
-| Glass | Soda ash, limestone and silica melted at 1700 K |
-| Diamond | Carbon at 250 bar over an iron-nickel catalyst, as in real HPHT synthesis |
-| Quartz, amethyst | Silica grown hydrothermally under pressure, amethyst with an iron oxide trace |
-| Calcite, dripstone | Slaked lime carbonating in air |
-| Concrete | Cement hydration from tricalcium silicate |
-| Gunpowder | Saltpetre, charcoal and sulfur |
-| Bone meal | Apatite converted to hydroxyapatite |
-| Clay, terracotta | Kaolinite synthesised, then fired |
-| Obsidian | Silica, magnesia and iron oxide fused at 1500 K |
-| Slime | A borate crosslinked polymer, the way borax slime works |
-| Oxidized copper | Copper, water and carbon dioxide weathering to patina |
-| Coal | Methane pyrolysis, which also yields hydrogen |
+Some reactions output vanilla items: glass, diamond, emerald, quartz, amethyst, lapis, calcite, dripstone, concrete,
+gunpowder, bone meal, clay, terracotta, obsidian, slime, oxidized copper, coal and ice. Redstone, glowstone, dyes and a
+few others can be crafted from the mod's materials. The recipes are in the guide book or your recipe viewer.
 
-There is also a full route to estradiol, from plant sterol through androstenedione and estrone, following the
-industrial sterol pathway.
+## Cooling
 
-## Making it your own
+The cryocooler cools whatever it touches, down to 20 K. It gets a lot more expensive the colder you go: around 270 K is
+cheap, at 20 K you pay about 50 times the heat you remove. You need it for ice, dry ice and methane hydrate. Ice and
+dry ice absorb heat when they melt or sublimate, so they also work as coolant.
 
-Nothing above is hardcoded. Drop JSON into a datapack or into the config folder and it is picked up on `/reload`:
+## Custom reactions and formulas
 
-- **Reactions**: `data/<namespace>/chemistry/reactions/*.json` or `config/chemistry/reactions/`. Reusing an id
-  replaces that reaction, and `{"id": "...", "remove": true}` deletes one. `reactions.disabled` in the config
-  switches reactions off by id.
-- **Compositions**: `data/<namespace>/chemistry/compositions/*.json` or `config/chemistry/compositions/`. These win
-  over the bundled rules, which is how another mod's items get a formula.
+You can add or change reactions and formulas with a datapack or the config folder, `/reload` picks them up.
 
-A composition rule matches an item path with a regex and gives either a formula or an alias to another item:
+Reactions go in `data/<namespace>/chemistry/reactions/` or `config/chemistry/reactions/`. Using an existing id replaces
+that reaction, `{"id": "...", "remove": true}` removes it. You can also list ids under `reactions.disabled` in the
+config.
+
+Formulas go in `data/<namespace>/chemistry/compositions/` or `config/chemistry/compositions/`:
 
 ```json
 {"rules": [
@@ -92,20 +66,19 @@ A composition rule matches an item path with a regex and gives either a formula 
 ]}
 ```
 
-The first rule that matches wins, a formula that names a substance id is replaced by that substance's formula, and
-an empty formula means the item shows no line.
+`match` is a regex for the item path and the first match wins. `formula` can also be a substance id, and an empty one
+hides the line. `alias` uses the formula of another item.
 
 ## Building
 
 ```
-./gradlew build              # the mod jar, in build/libs
-./gradlew runDatagen         # regenerate models, recipes, tags and lang
-./gradlew runClientGameTest  # start a real client and run the tests
+./gradlew build
+./gradlew runDatagen
+./gradlew runClientGameTest
 ```
 
-The game tests check reaction loading and overrides, that every vanilla item has a composition, and that reactions
-really do run in the engine and produce what they claim.
+`runClientGameTest` starts a real client. It also fails if a vanilla item has no formula or a substance has no use.
 
-## Licence
+## License
 
-AGPL-3.0. See [LICENSE](LICENSE).
+AGPL-3.0, see [LICENSE](LICENSE).
