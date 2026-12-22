@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_uranium_233",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11746740
+      }
+    ]
+  }
+}

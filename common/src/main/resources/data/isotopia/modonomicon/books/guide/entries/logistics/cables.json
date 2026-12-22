@@ -1,0 +1,36 @@
+{
+  "type": "modonomicon:content",
+  "id": "isotopia:logistics/cables",
+  "category": "isotopia:logistics",
+  "name": "Cables",
+  "icon": {
+    "id": "isotopia:cable"
+  },
+  "x": 2,
+  "y": 0,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "isotopia:logistics/power"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "page_0",
+      "title1": "Cable",
+      "recipe_id_1": "isotopia:cable",
+      "text": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "Wiring",
+      "text": "Cables carry energy between generators, batteries and machines. Set the sides with a wrench."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "isotopia:ingot_stainless_steel",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "II",
+    " S",
+    " S"
+  ],
+  "result": {
+    "id": "isotopia:stainless_steel_hoe"
+  }
+}

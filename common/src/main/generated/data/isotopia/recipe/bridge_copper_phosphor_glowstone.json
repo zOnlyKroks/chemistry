@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:dust_sphalerite",
+    "isotopia:dust_sphalerite",
+    "isotopia:dust_sphalerite",
+    "isotopia:dust_sphalerite",
+    "isotopia:dust_copper"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:glowstone_dust"
+  }
+}

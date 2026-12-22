@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_potassium_sulfate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -592138
+      }
+    ]
+  }
+}

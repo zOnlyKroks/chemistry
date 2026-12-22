@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_polonium_206",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5850960
+      }
+    ]
+  }
+}

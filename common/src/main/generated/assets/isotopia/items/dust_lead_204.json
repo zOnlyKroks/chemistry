@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_lead_204",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -10790024
+      }
+    ]
+  }
+}

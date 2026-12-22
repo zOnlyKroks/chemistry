@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_hydrogen_fluoride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2297664
+      }
+    ]
+  }
+}

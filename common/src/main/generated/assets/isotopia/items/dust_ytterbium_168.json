@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_ytterbium_168",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4675190
+      }
+    ]
+  }
+}

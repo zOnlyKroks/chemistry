@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "isotopia:ore_iron_disulfide"
+  ],
+  "result": {
+    "count": 2,
+    "id": "isotopia:dust_iron_disulfide"
+  }
+}

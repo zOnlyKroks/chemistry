@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_fermium_252",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8406913
+      }
+    ]
+  }
+}

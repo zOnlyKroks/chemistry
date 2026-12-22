@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_millerite",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3622816
+      }
+    ]
+  }
+}

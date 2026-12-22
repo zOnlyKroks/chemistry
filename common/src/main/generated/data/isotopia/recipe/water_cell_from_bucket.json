@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "isotopia:cell_water"
+  }
+}

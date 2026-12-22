@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_magnesium_chloride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1775388
+      }
+    ]
+  }
+}

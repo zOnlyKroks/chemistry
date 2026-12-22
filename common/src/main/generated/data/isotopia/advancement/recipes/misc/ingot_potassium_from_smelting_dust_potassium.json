@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_potassium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:dust_potassium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:ingot_potassium_from_smelting_dust_potassium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_potassium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:ingot_potassium_from_smelting_dust_potassium"
+    ]
+  }
+}

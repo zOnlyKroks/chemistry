@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_magnetite",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -14013902
+      }
+    ]
+  }
+}

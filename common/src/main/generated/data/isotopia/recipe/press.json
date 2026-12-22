@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_block",
+    "I": "isotopia:ingot_iron",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "ITI",
+    "IBI",
+    "III"
+  ],
+  "result": {
+    "id": "isotopia:press"
+  }
+}

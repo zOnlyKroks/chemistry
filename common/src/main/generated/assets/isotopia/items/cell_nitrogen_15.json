@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_nitrogen_15",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5195560
+      }
+    ]
+  }
+}

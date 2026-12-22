@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "isotopia:plate_nickel"
+  ],
+  "result": {
+    "id": "isotopia:dust_nickel"
+  }
+}

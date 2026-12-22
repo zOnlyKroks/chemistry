@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:blast_furnace",
+    "C": "isotopia:plate_copper",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "CBC",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:gas_turbine"
+  }
+}

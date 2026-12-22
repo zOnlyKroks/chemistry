@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/ingot_meitnerium",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5655360
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "minecraft:quartz"
+  ],
+  "result": {
+    "count": 2,
+    "id": "isotopia:dust_silicon_dioxide"
+  }
+}

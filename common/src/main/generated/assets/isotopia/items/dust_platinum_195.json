@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_platinum_195",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2039568
+      }
+    ]
+  }
+}

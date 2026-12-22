@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_gallium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:dust_gallium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:ingot_gallium_from_smelting_dust_gallium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_gallium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:ingot_gallium_from_smelting_dust_gallium"
+    ]
+  }
+}

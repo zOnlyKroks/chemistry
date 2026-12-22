@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_rhenium_185",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5655360
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/ingot_dysprosium",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4675190
+      }
+    ]
+  }
+}

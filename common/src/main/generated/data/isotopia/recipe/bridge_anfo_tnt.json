@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:dust_ammonium_nitrate",
+    "isotopia:dust_ammonium_nitrate",
+    "isotopia:dust_ammonium_nitrate",
+    "isotopia:dust_ammonium_nitrate",
+    "isotopia:dust_ammonium_nitrate",
+    "isotopia:dust_carbon"
+  ],
+  "result": {
+    "id": "minecraft:tnt"
+  }
+}

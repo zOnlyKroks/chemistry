@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_krypton_86",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4944666
+      }
+    ]
+  }
+}

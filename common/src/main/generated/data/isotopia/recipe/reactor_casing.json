@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_block",
+    "L": "isotopia:plate_lead",
+    "S": "isotopia:plate_steel"
+  },
+  "pattern": [
+    "SLS",
+    "LBL",
+    "SLS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "isotopia:reactor_casing"
+  }
+}

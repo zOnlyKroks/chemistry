@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_chlorine_35",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4661172
+      }
+    ]
+  }
+}

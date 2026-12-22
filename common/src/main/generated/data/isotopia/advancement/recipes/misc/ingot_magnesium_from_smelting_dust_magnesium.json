@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_magnesium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:dust_magnesium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:ingot_magnesium_from_smelting_dust_magnesium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_magnesium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:ingot_magnesium_from_smelting_dust_magnesium"
+    ]
+  }
+}

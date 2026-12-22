@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/ingot_lead",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -10790024
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "C": "minecraft:cauldron",
+    "G": "minecraft:glass",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "PGP",
+    "BCB",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:condenser"
+  }
+}

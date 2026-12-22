@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_copper_iron_sulfide_ore",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4677568
+      }
+    ]
+  }
+}

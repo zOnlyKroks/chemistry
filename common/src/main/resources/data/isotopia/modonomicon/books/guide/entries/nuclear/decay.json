@@ -1,0 +1,29 @@
+{
+  "type": "modonomicon:content",
+  "id": "isotopia:nuclear/decay",
+  "category": "isotopia:nuclear",
+  "name": "Decay Chamber",
+  "icon": {
+    "id": "isotopia:decay_chamber"
+  },
+  "x": 2,
+  "y": 2,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "isotopia:nuclear/running"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "title": "Decay",
+      "text": "Unstable isotopes placed in a **Decay Chamber** turn into their decay products over time."
+    }
+  ]
+}

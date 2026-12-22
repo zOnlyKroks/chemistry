@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "isotopia:dust_polyethylene",
+    "H": "minecraft:hopper",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "DPD",
+    "PHP",
+    "DPD"
+  ],
+  "result": {
+    "count": 4,
+    "id": "isotopia:item_pipe"
+  }
+}

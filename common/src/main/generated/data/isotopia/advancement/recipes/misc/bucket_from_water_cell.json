@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:bucket_from_water_cell"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_water_cell": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:cell_water"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_water_cell"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:bucket_from_water_cell"
+    ]
+  }
+}

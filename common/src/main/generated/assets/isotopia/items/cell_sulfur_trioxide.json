@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_sulfur_trioxide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2041736
+      }
+    ]
+  }
+}

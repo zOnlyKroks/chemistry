@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/ingot_mendelevium",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8406913
+      }
+    ]
+  }
+}

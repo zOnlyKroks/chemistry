@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_palladium_105",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5655360
+      }
+    ]
+  }
+}

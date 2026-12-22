@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_iron_disulfide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3624886
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "F": "isotopia:fuel_rod",
+    "L": "isotopia:plate_lead",
+    "R": "isotopia:chemical_reactor",
+    "S": "isotopia:plate_steel"
+  },
+  "pattern": [
+    "SLS",
+    "FRF",
+    "SDS"
+  ],
+  "result": {
+    "id": "isotopia:nuclear_reactor"
+  }
+}

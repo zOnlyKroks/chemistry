@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_calcium_44",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1644846
+      }
+    ]
+  }
+}

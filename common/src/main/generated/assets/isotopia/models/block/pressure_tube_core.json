@@ -1,0 +1,6 @@
+{
+  "parent": "isotopia:block/template_tube_core",
+  "textures": {
+    "texture": "isotopia:block/pressure_tube"
+  }
+}

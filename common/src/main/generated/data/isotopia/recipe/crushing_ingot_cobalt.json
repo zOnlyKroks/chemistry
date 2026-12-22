@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "isotopia:ingot_cobalt"
+  ],
+  "result": {
+    "id": "isotopia:dust_cobalt"
+  }
+}

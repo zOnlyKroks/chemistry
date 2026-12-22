@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_sodium_nitrate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -986892
+      }
+    ]
+  }
+}

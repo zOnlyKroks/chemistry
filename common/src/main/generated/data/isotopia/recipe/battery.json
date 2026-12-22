@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "isotopia:cell_sulfuric_acid",
+    "L": "isotopia:plate_lead"
+  },
+  "pattern": [
+    "LLL",
+    "LAL",
+    "LLL"
+  ],
+  "result": {
+    "id": "isotopia:battery"
+  }
+}

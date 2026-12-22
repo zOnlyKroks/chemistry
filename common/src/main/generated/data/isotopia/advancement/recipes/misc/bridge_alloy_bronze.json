@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_alloy_bronze": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:ingot_copper"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:bridge_alloy_bronze"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_alloy_bronze"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:bridge_alloy_bronze"
+    ]
+  }
+}

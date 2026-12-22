@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:dust_sucrose"
+  ],
+  "result": {
+    "id": "minecraft:sugar"
+  }
+}

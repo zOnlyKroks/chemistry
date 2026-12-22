@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_vinyl_chloride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2037536
+      }
+    ]
+  }
+}

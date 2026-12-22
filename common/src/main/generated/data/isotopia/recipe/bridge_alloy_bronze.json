@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:ingot_copper",
+    "isotopia:ingot_copper",
+    "isotopia:ingot_copper",
+    "isotopia:ingot_copper",
+    "isotopia:ingot_copper",
+    "isotopia:ingot_copper",
+    "isotopia:ingot_copper",
+    "isotopia:ingot_tin"
+  ],
+  "result": {
+    "count": 8,
+    "id": "isotopia:ingot_bronze"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "isotopia:ingot_vanadium"
+  ],
+  "result": {
+    "id": "isotopia:dust_vanadium"
+  }
+}

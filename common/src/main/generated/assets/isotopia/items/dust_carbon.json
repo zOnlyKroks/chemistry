@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_carbon",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13948117
+      }
+    ]
+  }
+}

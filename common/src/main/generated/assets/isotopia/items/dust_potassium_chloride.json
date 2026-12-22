@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_potassium_chloride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -988944
+      }
+    ]
+  }
+}

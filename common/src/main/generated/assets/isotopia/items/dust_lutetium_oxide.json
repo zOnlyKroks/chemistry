@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_lutetium_oxide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8416840
+      }
+    ]
+  }
+}

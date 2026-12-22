@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_estrone",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -724758
+      }
+    ]
+  }
+}

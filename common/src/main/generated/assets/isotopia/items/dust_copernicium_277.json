@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_copernicium_277",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5655360
+      }
+    ]
+  }
+}

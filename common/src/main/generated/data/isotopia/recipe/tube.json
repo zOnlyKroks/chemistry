@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "isotopia:plate_iron",
+    "V": "isotopia:dust_polyvinyl_chloride"
+  },
+  "pattern": [
+    "PPP",
+    "V V",
+    "PPP"
+  ],
+  "result": {
+    "count": 8,
+    "id": "isotopia:tube"
+  }
+}

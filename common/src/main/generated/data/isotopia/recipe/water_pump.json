@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bucket",
+    "H": "minecraft:hopper",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "BHB",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:water_pump"
+  }
+}

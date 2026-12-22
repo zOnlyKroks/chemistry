@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:dust_carbon"
+  ],
+  "result": {
+    "count": 8,
+    "id": "isotopia:ingot_steel"
+  }
+}

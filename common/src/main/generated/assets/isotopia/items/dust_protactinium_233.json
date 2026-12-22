@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_protactinium_233",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8406913
+      }
+    ]
+  }
+}

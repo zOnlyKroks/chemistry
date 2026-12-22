@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": "minecraft:furnace",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron",
+    "T": "minecraft:piston"
+  },
+  "pattern": [
+    "PTP",
+    "IFI",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:crusher"
+  }
+}

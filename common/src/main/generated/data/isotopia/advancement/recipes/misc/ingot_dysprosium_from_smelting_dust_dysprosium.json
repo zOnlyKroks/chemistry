@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_dysprosium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:dust_dysprosium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:ingot_dysprosium_from_smelting_dust_dysprosium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_dysprosium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:ingot_dysprosium_from_smelting_dust_dysprosium"
+    ]
+  }
+}

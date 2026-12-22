@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:ingot_copper"
+  ],
+  "result": {
+    "id": "minecraft:copper_ingot"
+  }
+}

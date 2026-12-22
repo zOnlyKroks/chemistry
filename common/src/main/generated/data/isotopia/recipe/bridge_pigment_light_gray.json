@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:dust_carbon",
+    "isotopia:dust_titanium_dioxide",
+    "isotopia:dust_titanium_dioxide",
+    "isotopia:dust_titanium_dioxide"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:light_gray_dye"
+  }
+}

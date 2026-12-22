@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_sulfur_33",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1648582
+      }
+    ]
+  }
+}

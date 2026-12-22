@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/ingot_bismuth",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5850960
+      }
+    ]
+  }
+}

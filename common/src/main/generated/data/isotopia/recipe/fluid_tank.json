@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bucket",
+    "G": "minecraft:glass",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "PGP",
+    "GBG",
+    "PGP"
+  ],
+  "result": {
+    "id": "isotopia:fluid_tank"
+  }
+}

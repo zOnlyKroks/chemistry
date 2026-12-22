@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "isotopia:plate_copper",
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone_block",
+    "S": "isotopia:plate_steel"
+  },
+  "pattern": [
+    "SGS",
+    "CRC",
+    "SGS"
+  ],
+  "result": {
+    "count": 2,
+    "id": "isotopia:accelerator_tube"
+  }
+}

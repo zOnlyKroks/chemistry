@@ -1,0 +1,89 @@
+package de.zonlykroks.isotopia.block.machine.tank;
+
+import de.zonlykroks.isotopia.config.IsotopiaConfig;
+import de.zonlykroks.isotopia.fluid.ProducerTank;
+import de.zonlykroks.isotopia.menu.machine.SingleTankMenu;
+import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
+import de.zonlykroks.isotopia.transfer.BlockLookup;
+import de.zonlykroks.isotopia.transfer.FluidConstants;
+import de.zonlykroks.isotopia.transfer.FluidVariant;
+import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
+import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.isotopia.transfer.StorageUtil;
+import de.zonlykroks.isotopia.transfer.Transaction;
+
+import java.util.List;
+
+import org.jspecify.annotations.NonNull;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.Fluids;
+
+public class WaterPumpBlockEntity extends SingleTankBlockEntity {
+	private static final long TANK_CAPACITY = 16 * FluidConstants.BUCKET;
+	private static final int TICKS_PER_CYCLE = 20;
+
+	private final ProducerTank tank = new ProducerTank(TANK_CAPACITY, this::setChanged);
+
+	public WaterPumpBlockEntity(BlockPos pos, BlockState state) {
+		super(IsotopiaRegistry.get().machines().waterPump().type(), pos, state, DATA_FIRST_FREE);
+		energy(20_000, 1_000, 0);
+	}
+
+	@Override
+	protected SingleFluidStorage tank() {
+		return tank;
+	}
+
+	@Override
+	public void serverTick(Level level, BlockPos pos, BlockState state) {
+		if (level.getGameTime() % TICKS_PER_CYCLE != 0) {
+			return;
+		}
+		if (tank.getAmount() < TANK_CAPACITY && hasSource(level, pos)) {
+			long buckets = Math.min(IsotopiaConfig.get().machines.waterPumpBucketsPerSecond, (TANK_CAPACITY - tank.getAmount()) / FluidConstants.BUCKET);
+			if (buckets > 0 && drawEnergy(IsotopiaConfig.get().machines.waterPumpEnergyPerBucket * buckets)) {
+				tank.produce(IsotopiaRegistry.get().materials().variant("water"), buckets * FluidConstants.BUCKET);
+			}
+		}
+		pushToNeighbours(level, pos);
+	}
+
+	private static boolean hasSource(Level level, BlockPos pos) {
+		for (Direction direction : Direction.values()) {
+			var fluid = level.getFluidState(pos.relative(direction));
+			if (fluid.getType() == Fluids.WATER && fluid.isSource()) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	private void pushToNeighbours(Level level, BlockPos pos) {
+		if (tank.getAmount() <= 0) {
+			return;
+		}
+		for (Direction direction : Direction.values()) {
+			Storage<FluidVariant> target = BlockLookup.FLUID.find(level, pos.relative(direction), direction.getOpposite());
+			if (target == null) {
+				continue;
+			}
+			try (Transaction transaction = Transaction.openOuter()) {
+				if (StorageUtil.move(tank, target, tank.getAmount(), transaction) > 0) {
+					transaction.commit();
+				}
+			}
+		}
+	}
+
+	@Override
+	public AbstractContainerMenu createMenu(int containerId, @NonNull Inventory inventory, @NonNull Player player) {
+		return new SingleTankMenu(IsotopiaRegistry.get().machines().waterPump().menu(), containerId, inventory, data(), List.of(tank));
+	}
+}

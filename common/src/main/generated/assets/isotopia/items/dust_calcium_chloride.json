@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_calcium_chloride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -723728
+      }
+    ]
+  }
+}

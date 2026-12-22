@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_zinc_70",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4668212
+      }
+    ]
+  }
+}

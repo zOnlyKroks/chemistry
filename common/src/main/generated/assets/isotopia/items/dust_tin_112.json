@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_tin_112",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2565920
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_basic_lead_chromate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1544164
+      }
+    ]
+  }
+}

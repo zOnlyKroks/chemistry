@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:dust_sodium_carbonate",
+    "isotopia:dust_calcium_carbonate",
+    "isotopia:dust_silicon_dioxide",
+    "isotopia:dust_silicon_dioxide",
+    "isotopia:dust_silicon_dioxide",
+    "isotopia:dust_silicon_dioxide"
+  ],
+  "result": {
+    "count": 6,
+    "id": "minecraft:glass"
+  }
+}

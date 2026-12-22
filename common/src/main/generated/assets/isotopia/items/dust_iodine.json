@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_iodine",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11851157
+      }
+    ]
+  }
+}

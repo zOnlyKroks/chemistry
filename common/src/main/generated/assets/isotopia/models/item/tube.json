@@ -1,0 +1,6 @@
+{
+  "parent": "isotopia:block/template_tube_straight",
+  "textures": {
+    "texture": "isotopia:block/tube"
+  }
+}

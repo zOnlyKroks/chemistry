@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "F": "minecraft:furnace",
+    "G": "minecraft:glass",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "PGP",
+    "GFG",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:chemical_reactor"
+  }
+}

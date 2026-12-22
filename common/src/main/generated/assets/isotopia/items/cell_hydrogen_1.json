@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_hydrogen_1",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1511169
+      }
+    ]
+  }
+}

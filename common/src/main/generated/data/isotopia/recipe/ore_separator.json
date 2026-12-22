@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "C": "minecraft:cauldron",
+    "H": "minecraft:hopper",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "PHP",
+    "BCB",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:ore_separator"
+  }
+}

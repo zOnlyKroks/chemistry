@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_nitrous_oxide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3614488
+      }
+    ]
+  }
+}

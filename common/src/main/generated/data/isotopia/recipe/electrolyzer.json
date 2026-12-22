@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bucket",
+    "C": "isotopia:plate_copper",
+    "G": "minecraft:glass",
+    "I": "isotopia:ingot_iron",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "PCP",
+    "GBG",
+    "PIP"
+  ],
+  "result": {
+    "id": "isotopia:electrolyzer"
+  }
+}

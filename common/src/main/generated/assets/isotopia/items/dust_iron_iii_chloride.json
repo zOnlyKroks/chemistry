@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_iron_iii_chloride",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8758736
+      }
+    ]
+  }
+}

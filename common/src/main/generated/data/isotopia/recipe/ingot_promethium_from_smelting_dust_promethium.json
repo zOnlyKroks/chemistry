@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "group": "isotopia_ingot",
+  "ingredient": "isotopia:dust_promethium",
+  "result": {
+    "id": "isotopia:ingot_promethium"
+  }
+}

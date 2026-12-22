@@ -1,0 +1,36 @@
+{
+  "type": "modonomicon:content",
+  "id": "isotopia:processing/reactor",
+  "category": "isotopia:processing",
+  "name": "Chemical Reactor",
+  "icon": {
+    "id": "isotopia:chemical_reactor"
+  },
+  "x": 2,
+  "y": 2,
+  "background": {
+    "sprite": "modonomicon:modonomicon/themes/default/node/entry_backgrounds/square_gold",
+    "width": 26,
+    "height": 26
+  },
+  "parents": [
+    {
+      "entry": "isotopia:processing/heat"
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "page_0",
+      "title1": "Chemical Reactor",
+      "recipe_id_1": "isotopia:chemical_reactor",
+      "text": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "Running it",
+      "text": "Put in the reactants and bring it into the right temperature window. Catalysts must be present.\n\nThe **I / O** buttons set whether each slot and tank is an input or an output."
+    }
+  ]
+}

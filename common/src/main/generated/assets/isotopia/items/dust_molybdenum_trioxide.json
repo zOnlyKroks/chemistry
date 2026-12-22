@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_molybdenum_trioxide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3616544
+      }
+    ]
+  }
+}

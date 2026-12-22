@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_water",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13935640
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_dichloroethane",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2299684
+      }
+    ]
+  }
+}

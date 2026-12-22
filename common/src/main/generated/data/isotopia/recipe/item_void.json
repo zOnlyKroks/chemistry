@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "H": "minecraft:hopper",
+    "L": "minecraft:lava_bucket",
+    "P": "isotopia:plate_iron"
+  },
+  "pattern": [
+    "PPP",
+    "PHP",
+    "PLP"
+  ],
+  "result": {
+    "id": "isotopia:item_void"
+  }
+}

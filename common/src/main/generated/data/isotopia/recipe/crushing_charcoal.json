@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "count": 2,
+    "id": "isotopia:dust_carbon"
+  }
+}

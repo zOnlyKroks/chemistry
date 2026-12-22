@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "isotopia:block/reactor_port"
+    }
+  }
+}

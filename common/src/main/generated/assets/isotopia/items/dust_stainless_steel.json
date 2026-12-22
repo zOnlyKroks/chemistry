@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_stainless_steel",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3090210
+      }
+    ]
+  }
+}

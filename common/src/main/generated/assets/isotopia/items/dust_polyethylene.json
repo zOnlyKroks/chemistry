@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_polyethylene",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1513252
+      }
+    ]
+  }
+}

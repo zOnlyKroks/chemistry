@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "minecraft:raw_copper"
+  ],
+  "result": {
+    "id": "isotopia:dust_chalcopyrite"
+  }
+}

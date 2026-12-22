@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:mortar",
+    "minecraft:ice"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:snowball"
+  }
+}

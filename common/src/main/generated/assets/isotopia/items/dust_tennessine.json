@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_tennessine",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4859798
+      }
+    ]
+  }
+}

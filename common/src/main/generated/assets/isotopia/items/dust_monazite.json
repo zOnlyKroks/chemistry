@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_monazite",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5598831
+      }
+    ]
+  }
+}

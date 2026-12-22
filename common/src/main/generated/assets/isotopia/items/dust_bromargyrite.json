@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_bromargyrite",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7304326
+      }
+    ]
+  }
+}

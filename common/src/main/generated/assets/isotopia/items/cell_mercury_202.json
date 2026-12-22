@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_mercury_202",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3158056
+      }
+    ]
+  }
+}

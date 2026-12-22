@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:ingot_gold"
+  ],
+  "result": {
+    "id": "minecraft:gold_ingot"
+  }
+}

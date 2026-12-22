@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_yttrium_phosphate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5534096
+      }
+    ]
+  }
+}

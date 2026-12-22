@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:dust_potassium_nitrate",
+    "isotopia:dust_potassium_nitrate",
+    "isotopia:dust_potassium_nitrate",
+    "isotopia:dust_sulfur",
+    "isotopia:dust_carbon",
+    "isotopia:dust_carbon"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:gunpowder"
+  }
+}

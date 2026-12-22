@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "M": "isotopia:accelerator_magnet",
+    "P": "isotopia:plate_iron",
+    "R": "isotopia:chemical_reactor"
+  },
+  "pattern": [
+    "PDP",
+    "MRM",
+    "PDP"
+  ],
+  "result": {
+    "id": "isotopia:particle_accelerator"
+  }
+}

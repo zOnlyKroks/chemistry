@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_radium_223",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2633050
+      }
+    ]
+  }
+}

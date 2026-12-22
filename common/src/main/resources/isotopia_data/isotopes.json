@@ -1,0 +1,1982 @@
+[
+ {
+  "element": "hydrogen",
+  "mass": 1,
+  "abundance": 99.9855
+ },
+ {
+  "element": "hydrogen",
+  "mass": 2,
+  "abundance": 0.0145
+ },
+ {
+  "element": "hydrogen",
+  "mass": 3,
+  "half_life": 388789632.0
+ },
+ {
+  "element": "helium",
+  "mass": 3,
+  "abundance": 0.0002
+ },
+ {
+  "element": "helium",
+  "mass": 4,
+  "abundance": 99.9998
+ },
+ {
+  "element": "lithium",
+  "mass": 6,
+  "abundance": 4.85
+ },
+ {
+  "element": "lithium",
+  "mass": 7,
+  "abundance": 95.15
+ },
+ {
+  "element": "beryllium",
+  "mass": 9,
+  "abundance": 100.0
+ },
+ {
+  "element": "boron",
+  "mass": 10,
+  "abundance": 19.65
+ },
+ {
+  "element": "boron",
+  "mass": 11,
+  "abundance": 80.35
+ },
+ {
+  "element": "carbon",
+  "mass": 12,
+  "abundance": 98.94
+ },
+ {
+  "element": "carbon",
+  "mass": 13,
+  "abundance": 1.06
+ },
+ {
+  "element": "carbon",
+  "mass": 14,
+  "half_life": 179878320000.0
+ },
+ {
+  "element": "nitrogen",
+  "mass": 14,
+  "abundance": 99.6205
+ },
+ {
+  "element": "nitrogen",
+  "mass": 15,
+  "abundance": 0.3795
+ },
+ {
+  "element": "oxygen",
+  "mass": 16,
+  "abundance": 99.757
+ },
+ {
+  "element": "oxygen",
+  "mass": 17,
+  "abundance": 0.03835
+ },
+ {
+  "element": "oxygen",
+  "mass": 18,
+  "abundance": 0.2045
+ },
+ {
+  "element": "fluorine",
+  "mass": 19,
+  "abundance": 100.0
+ },
+ {
+  "element": "neon",
+  "mass": 20,
+  "abundance": 90.48
+ },
+ {
+  "element": "neon",
+  "mass": 21,
+  "abundance": 0.27
+ },
+ {
+  "element": "neon",
+  "mass": 22,
+  "abundance": 9.25
+ },
+ {
+  "element": "sodium",
+  "mass": 23,
+  "abundance": 100.0
+ },
+ {
+  "element": "magnesium",
+  "mass": 24,
+  "abundance": 78.965
+ },
+ {
+  "element": "magnesium",
+  "mass": 25,
+  "abundance": 10.011
+ },
+ {
+  "element": "magnesium",
+  "mass": 26,
+  "abundance": 11.025
+ },
+ {
+  "element": "aluminium",
+  "mass": 27,
+  "abundance": 100.0
+ },
+ {
+  "element": "silicon",
+  "mass": 28,
+  "abundance": 92.2545
+ },
+ {
+  "element": "silicon",
+  "mass": 29,
+  "abundance": 4.672
+ },
+ {
+  "element": "silicon",
+  "mass": 30,
+  "abundance": 3.0735
+ },
+ {
+  "element": "phosphorus",
+  "mass": 31,
+  "abundance": 100.0
+ },
+ {
+  "element": "sulfur",
+  "mass": 32,
+  "abundance": 94.85
+ },
+ {
+  "element": "sulfur",
+  "mass": 33,
+  "abundance": 0.763
+ },
+ {
+  "element": "sulfur",
+  "mass": 34,
+  "abundance": 4.365
+ },
+ {
+  "element": "sulfur",
+  "mass": 36,
+  "abundance": 0.0158
+ },
+ {
+  "element": "chlorine",
+  "mass": 35,
+  "abundance": 75.8
+ },
+ {
+  "element": "chlorine",
+  "mass": 37,
+  "abundance": 24.2
+ },
+ {
+  "element": "argon",
+  "mass": 36,
+  "abundance": 0.3336
+ },
+ {
+  "element": "argon",
+  "mass": 38,
+  "abundance": 0.0629
+ },
+ {
+  "element": "argon",
+  "mass": 40,
+  "abundance": 99.6035
+ },
+ {
+  "element": "potassium",
+  "mass": 39,
+  "abundance": 93.2581
+ },
+ {
+  "element": "potassium",
+  "mass": 40,
+  "abundance": 0.0117,
+  "half_life": 3.93838848e+16
+ },
+ {
+  "element": "potassium",
+  "mass": 41,
+  "abundance": 6.7302
+ },
+ {
+  "element": "calcium",
+  "mass": 40,
+  "abundance": 96.941
+ },
+ {
+  "element": "calcium",
+  "mass": 42,
+  "abundance": 0.647
+ },
+ {
+  "element": "calcium",
+  "mass": 43,
+  "abundance": 0.135
+ },
+ {
+  "element": "calcium",
+  "mass": 44,
+  "abundance": 2.086
+ },
+ {
+  "element": "calcium",
+  "mass": 46,
+  "abundance": 0.004
+ },
+ {
+  "element": "calcium",
+  "mass": 48,
+  "abundance": 0.187,
+  "half_life": 1.7672255999999998e+27
+ },
+ {
+  "element": "scandium",
+  "mass": 45,
+  "abundance": 100.0
+ },
+ {
+  "element": "titanium",
+  "mass": 46,
+  "abundance": 8.25
+ },
+ {
+  "element": "titanium",
+  "mass": 47,
+  "abundance": 7.44
+ },
+ {
+  "element": "titanium",
+  "mass": 48,
+  "abundance": 73.72
+ },
+ {
+  "element": "titanium",
+  "mass": 49,
+  "abundance": 5.41
+ },
+ {
+  "element": "titanium",
+  "mass": 50,
+  "abundance": 5.18
+ },
+ {
+  "element": "vanadium",
+  "mass": 50,
+  "abundance": 0.25,
+  "half_life": 8.5521096e+24
+ },
+ {
+  "element": "vanadium",
+  "mass": 51,
+  "abundance": 99.75
+ },
+ {
+  "element": "chromium",
+  "mass": 50,
+  "abundance": 4.345
+ },
+ {
+  "element": "chromium",
+  "mass": 52,
+  "abundance": 83.789
+ },
+ {
+  "element": "chromium",
+  "mass": 53,
+  "abundance": 9.501
+ },
+ {
+  "element": "chromium",
+  "mass": 54,
+  "abundance": 2.365
+ },
+ {
+  "element": "manganese",
+  "mass": 55,
+  "abundance": 100.0
+ },
+ {
+  "element": "iron",
+  "mass": 54,
+  "abundance": 5.845
+ },
+ {
+  "element": "iron",
+  "mass": 56,
+  "abundance": 91.754
+ },
+ {
+  "element": "iron",
+  "mass": 57,
+  "abundance": 2.119
+ },
+ {
+  "element": "iron",
+  "mass": 58,
+  "abundance": 0.282
+ },
+ {
+  "element": "cobalt",
+  "mass": 59,
+  "abundance": 100.0
+ },
+ {
+  "element": "cobalt",
+  "mass": 60,
+  "half_life": 166352732.64
+ },
+ {
+  "element": "nickel",
+  "mass": 58,
+  "abundance": 68.0769
+ },
+ {
+  "element": "nickel",
+  "mass": 60,
+  "abundance": 26.2231
+ },
+ {
+  "element": "nickel",
+  "mass": 61,
+  "abundance": 1.1399
+ },
+ {
+  "element": "nickel",
+  "mass": 62,
+  "abundance": 3.6345
+ },
+ {
+  "element": "nickel",
+  "mass": 64,
+  "abundance": 0.9256
+ },
+ {
+  "element": "copper",
+  "mass": 63,
+  "abundance": 69.15
+ },
+ {
+  "element": "copper",
+  "mass": 65,
+  "abundance": 30.85
+ },
+ {
+  "element": "zinc",
+  "mass": 64,
+  "abundance": 49.17
+ },
+ {
+  "element": "zinc",
+  "mass": 66,
+  "abundance": 27.73
+ },
+ {
+  "element": "zinc",
+  "mass": 67,
+  "abundance": 4.04
+ },
+ {
+  "element": "zinc",
+  "mass": 68,
+  "abundance": 18.45
+ },
+ {
+  "element": "zinc",
+  "mass": 70,
+  "abundance": 0.61
+ },
+ {
+  "element": "gallium",
+  "mass": 69,
+  "abundance": 60.108
+ },
+ {
+  "element": "gallium",
+  "mass": 71,
+  "abundance": 39.892
+ },
+ {
+  "element": "germanium",
+  "mass": 70,
+  "abundance": 20.52
+ },
+ {
+  "element": "germanium",
+  "mass": 72,
+  "abundance": 27.45
+ },
+ {
+  "element": "germanium",
+  "mass": 73,
+  "abundance": 7.76
+ },
+ {
+  "element": "germanium",
+  "mass": 74,
+  "abundance": 36.52
+ },
+ {
+  "element": "germanium",
+  "mass": 76,
+  "abundance": 7.75,
+  "half_life": 5.932828799999999e+28
+ },
+ {
+  "element": "arsenic",
+  "mass": 75,
+  "abundance": 100.0
+ },
+ {
+  "element": "selenium",
+  "mass": 74,
+  "abundance": 0.86
+ },
+ {
+  "element": "selenium",
+  "mass": 76,
+  "abundance": 9.23
+ },
+ {
+  "element": "selenium",
+  "mass": 77,
+  "abundance": 7.6
+ },
+ {
+  "element": "selenium",
+  "mass": 78,
+  "abundance": 23.69
+ },
+ {
+  "element": "selenium",
+  "mass": 80,
+  "abundance": 49.8
+ },
+ {
+  "element": "selenium",
+  "mass": 82,
+  "abundance": 8.82,
+  "half_life": 2.7644457599999995e+27
+ },
+ {
+  "element": "bromine",
+  "mass": 79,
+  "abundance": 50.65
+ },
+ {
+  "element": "bromine",
+  "mass": 81,
+  "abundance": 49.35
+ },
+ {
+  "element": "krypton",
+  "mass": 78,
+  "abundance": 0.355
+ },
+ {
+  "element": "krypton",
+  "mass": 80,
+  "abundance": 2.286
+ },
+ {
+  "element": "krypton",
+  "mass": 82,
+  "abundance": 11.593
+ },
+ {
+  "element": "krypton",
+  "mass": 83,
+  "abundance": 11.5
+ },
+ {
+  "element": "krypton",
+  "mass": 84,
+  "abundance": 56.987
+ },
+ {
+  "element": "krypton",
+  "mass": 86,
+  "abundance": 17.279
+ },
+ {
+  "element": "rubidium",
+  "mass": 85,
+  "abundance": 72.17
+ },
+ {
+  "element": "rubidium",
+  "mass": 87,
+  "abundance": 27.83,
+  "half_life": 1.56841272e+18
+ },
+ {
+  "element": "rubidium",
+  "mass": 96,
+  "half_life": 0.2015
+ },
+ {
+  "element": "strontium",
+  "mass": 84,
+  "abundance": 0.56
+ },
+ {
+  "element": "strontium",
+  "mass": 86,
+  "abundance": 9.86
+ },
+ {
+  "element": "strontium",
+  "mass": 87,
+  "abundance": 7.0
+ },
+ {
+  "element": "strontium",
+  "mass": 88,
+  "abundance": 82.58
+ },
+ {
+  "element": "yttrium",
+  "mass": 89,
+  "abundance": 100.0
+ },
+ {
+  "element": "yttrium",
+  "mass": 100,
+  "half_life": 0.9400000000000001
+ },
+ {
+  "element": "zirconium",
+  "mass": 90,
+  "abundance": 51.45
+ },
+ {
+  "element": "zirconium",
+  "mass": 91,
+  "abundance": 11.22
+ },
+ {
+  "element": "zirconium",
+  "mass": 92,
+  "abundance": 17.15
+ },
+ {
+  "element": "zirconium",
+  "mass": 94,
+  "abundance": 17.38
+ },
+ {
+  "element": "zirconium",
+  "mass": 96,
+  "abundance": 2.8,
+  "half_life": 7.3844784e+26
+ },
+ {
+  "element": "niobium",
+  "mass": 93,
+  "abundance": 100.0
+ },
+ {
+  "element": "molybdenum",
+  "mass": 92,
+  "abundance": 14.649
+ },
+ {
+  "element": "molybdenum",
+  "mass": 94,
+  "abundance": 9.187
+ },
+ {
+  "element": "molybdenum",
+  "mass": 95,
+  "abundance": 15.873
+ },
+ {
+  "element": "molybdenum",
+  "mass": 96,
+  "abundance": 16.673
+ },
+ {
+  "element": "molybdenum",
+  "mass": 97,
+  "abundance": 9.582
+ },
+ {
+  "element": "molybdenum",
+  "mass": 98,
+  "abundance": 24.292
+ },
+ {
+  "element": "molybdenum",
+  "mass": 100,
+  "abundance": 9.744,
+  "half_life": 2.23112232e+26
+ },
+ {
+  "element": "technetium",
+  "mass": 97,
+  "half_life": 132857496000000.0
+ },
+ {
+  "element": "ruthenium",
+  "mass": 96,
+  "abundance": 5.54
+ },
+ {
+  "element": "ruthenium",
+  "mass": 98,
+  "abundance": 1.87
+ },
+ {
+  "element": "ruthenium",
+  "mass": 99,
+  "abundance": 12.76
+ },
+ {
+  "element": "ruthenium",
+  "mass": 100,
+  "abundance": 12.6
+ },
+ {
+  "element": "ruthenium",
+  "mass": 101,
+  "abundance": 17.06
+ },
+ {
+  "element": "ruthenium",
+  "mass": 102,
+  "abundance": 31.55
+ },
+ {
+  "element": "ruthenium",
+  "mass": 104,
+  "abundance": 18.62
+ },
+ {
+  "element": "rhodium",
+  "mass": 103,
+  "abundance": 100.0
+ },
+ {
+  "element": "palladium",
+  "mass": 102,
+  "abundance": 1.02
+ },
+ {
+  "element": "palladium",
+  "mass": 104,
+  "abundance": 11.14
+ },
+ {
+  "element": "palladium",
+  "mass": 105,
+  "abundance": 22.33
+ },
+ {
+  "element": "palladium",
+  "mass": 106,
+  "abundance": 27.33
+ },
+ {
+  "element": "palladium",
+  "mass": 108,
+  "abundance": 26.46
+ },
+ {
+  "element": "palladium",
+  "mass": 110,
+  "abundance": 11.72
+ },
+ {
+  "element": "silver",
+  "mass": 107,
+  "abundance": 51.839
+ },
+ {
+  "element": "silver",
+  "mass": 109,
+  "abundance": 48.161
+ },
+ {
+  "element": "cadmium",
+  "mass": 106,
+  "abundance": 1.245
+ },
+ {
+  "element": "cadmium",
+  "mass": 108,
+  "abundance": 0.888
+ },
+ {
+  "element": "cadmium",
+  "mass": 110,
+  "abundance": 12.47
+ },
+ {
+  "element": "cadmium",
+  "mass": 111,
+  "abundance": 12.795
+ },
+ {
+  "element": "cadmium",
+  "mass": 112,
+  "abundance": 24.109
+ },
+ {
+  "element": "cadmium",
+  "mass": 113,
+  "abundance": 12.227,
+  "half_life": 2.53723104e+23
+ },
+ {
+  "element": "cadmium",
+  "mass": 114,
+  "abundance": 28.754
+ },
+ {
+  "element": "cadmium",
+  "mass": 116,
+  "abundance": 7.512,
+  "half_life": 8.4889944e+26
+ },
+ {
+  "element": "indium",
+  "mass": 113,
+  "abundance": 4.281
+ },
+ {
+  "element": "indium",
+  "mass": 115,
+  "abundance": 95.719,
+  "half_life": 1.39169016e+22
+ },
+ {
+  "element": "tin",
+  "mass": 112,
+  "abundance": 0.97
+ },
+ {
+  "element": "tin",
+  "mass": 114,
+  "abundance": 0.66
+ },
+ {
+  "element": "tin",
+  "mass": 115,
+  "abundance": 0.34
+ },
+ {
+  "element": "tin",
+  "mass": 116,
+  "abundance": 14.54
+ },
+ {
+  "element": "tin",
+  "mass": 117,
+  "abundance": 7.68
+ },
+ {
+  "element": "tin",
+  "mass": 118,
+  "abundance": 24.22
+ },
+ {
+  "element": "tin",
+  "mass": 119,
+  "abundance": 8.59
+ },
+ {
+  "element": "tin",
+  "mass": 120,
+  "abundance": 32.58
+ },
+ {
+  "element": "tin",
+  "mass": 122,
+  "abundance": 4.63
+ },
+ {
+  "element": "tin",
+  "mass": 124,
+  "abundance": 5.79
+ },
+ {
+  "element": "antimony",
+  "mass": 121,
+  "abundance": 57.21
+ },
+ {
+  "element": "antimony",
+  "mass": 123,
+  "abundance": 42.79
+ },
+ {
+  "element": "tellurium",
+  "mass": 120,
+  "abundance": 0.09
+ },
+ {
+  "element": "tellurium",
+  "mass": 122,
+  "abundance": 2.55
+ },
+ {
+  "element": "tellurium",
+  "mass": 123,
+  "abundance": 0.89
+ },
+ {
+  "element": "tellurium",
+  "mass": 124,
+  "abundance": 4.74
+ },
+ {
+  "element": "tellurium",
+  "mass": 125,
+  "abundance": 7.07
+ },
+ {
+  "element": "tellurium",
+  "mass": 126,
+  "abundance": 18.84
+ },
+ {
+  "element": "tellurium",
+  "mass": 128,
+  "abundance": 31.74,
+  "half_life": 7.10046e+31
+ },
+ {
+  "element": "tellurium",
+  "mass": 130,
+  "abundance": 34.08,
+  "half_life": 2.49620616e+28
+ },
+ {
+  "element": "iodine",
+  "mass": 127,
+  "abundance": 100.0
+ },
+ {
+  "element": "xenon",
+  "mass": 124,
+  "abundance": 0.095
+ },
+ {
+  "element": "xenon",
+  "mass": 126,
+  "abundance": 0.089
+ },
+ {
+  "element": "xenon",
+  "mass": 128,
+  "abundance": 1.91
+ },
+ {
+  "element": "xenon",
+  "mass": 129,
+  "abundance": 26.401
+ },
+ {
+  "element": "xenon",
+  "mass": 130,
+  "abundance": 4.071
+ },
+ {
+  "element": "xenon",
+  "mass": 131,
+  "abundance": 21.232
+ },
+ {
+  "element": "xenon",
+  "mass": 132,
+  "abundance": 26.909
+ },
+ {
+  "element": "xenon",
+  "mass": 134,
+  "abundance": 10.436
+ },
+ {
+  "element": "xenon",
+  "mass": 136,
+  "abundance": 8.857,
+  "half_life": 6.8795568e+28
+ },
+ {
+  "element": "caesium",
+  "mass": 133,
+  "abundance": 100.0
+ },
+ {
+  "element": "caesium",
+  "mass": 137,
+  "half_life": 947990304.0
+ },
+ {
+  "element": "barium",
+  "mass": 130,
+  "abundance": 0.11
+ },
+ {
+  "element": "barium",
+  "mass": 132,
+  "abundance": 0.1
+ },
+ {
+  "element": "barium",
+  "mass": 134,
+  "abundance": 2.42
+ },
+ {
+  "element": "barium",
+  "mass": 135,
+  "abundance": 6.59
+ },
+ {
+  "element": "barium",
+  "mass": 136,
+  "abundance": 7.85
+ },
+ {
+  "element": "barium",
+  "mass": 137,
+  "abundance": 11.23
+ },
+ {
+  "element": "barium",
+  "mass": 138,
+  "abundance": 71.7
+ },
+ {
+  "element": "lanthanum",
+  "mass": 138,
+  "abundance": 0.08881,
+  "half_life": 3.2504328e+18
+ },
+ {
+  "element": "lanthanum",
+  "mass": 139,
+  "abundance": 99.91119
+ },
+ {
+  "element": "cerium",
+  "mass": 136,
+  "abundance": 0.186
+ },
+ {
+  "element": "cerium",
+  "mass": 138,
+  "abundance": 0.251
+ },
+ {
+  "element": "cerium",
+  "mass": 140,
+  "abundance": 88.449
+ },
+ {
+  "element": "cerium",
+  "mass": 142,
+  "abundance": 11.114
+ },
+ {
+  "element": "praseodymium",
+  "mass": 141,
+  "abundance": 100.0
+ },
+ {
+  "element": "neodymium",
+  "mass": 142,
+  "abundance": 27.153
+ },
+ {
+  "element": "neodymium",
+  "mass": 143,
+  "abundance": 12.173
+ },
+ {
+  "element": "neodymium",
+  "mass": 144,
+  "abundance": 23.798,
+  "half_life": 7.2266904e+22
+ },
+ {
+  "element": "neodymium",
+  "mass": 145,
+  "abundance": 8.293
+ },
+ {
+  "element": "neodymium",
+  "mass": 146,
+  "abundance": 17.189
+ },
+ {
+  "element": "neodymium",
+  "mass": 148,
+  "abundance": 5.756
+ },
+ {
+  "element": "neodymium",
+  "mass": 150,
+  "abundance": 5.638,
+  "half_life": 2.9348568e+26
+ },
+ {
+  "element": "promethium",
+  "mass": 147,
+  "half_life": 82788207.84
+ },
+ {
+  "element": "samarium",
+  "mass": 144,
+  "abundance": 3.08
+ },
+ {
+  "element": "samarium",
+  "mass": 147,
+  "abundance": 15.0,
+  "half_life": 3.36404016e+18
+ },
+ {
+  "element": "samarium",
+  "mass": 148,
+  "abundance": 11.25,
+  "half_life": 1.9881288e+23
+ },
+ {
+  "element": "samarium",
+  "mass": 149,
+  "abundance": 13.82
+ },
+ {
+  "element": "samarium",
+  "mass": 150,
+  "abundance": 7.37
+ },
+ {
+  "element": "samarium",
+  "mass": 152,
+  "abundance": 26.74
+ },
+ {
+  "element": "samarium",
+  "mass": 154,
+  "abundance": 22.74
+ },
+ {
+  "element": "europium",
+  "mass": 151,
+  "abundance": 47.81,
+  "half_life": 1.4516495999999999e+26
+ },
+ {
+  "element": "europium",
+  "mass": 153,
+  "abundance": 52.19
+ },
+ {
+  "element": "gadolinium",
+  "mass": 152,
+  "abundance": 0.2,
+  "half_life": 3.4082208e+21
+ },
+ {
+  "element": "gadolinium",
+  "mass": 154,
+  "abundance": 2.18
+ },
+ {
+  "element": "gadolinium",
+  "mass": 155,
+  "abundance": 14.8
+ },
+ {
+  "element": "gadolinium",
+  "mass": 156,
+  "abundance": 20.47
+ },
+ {
+  "element": "gadolinium",
+  "mass": 157,
+  "abundance": 15.65
+ },
+ {
+  "element": "gadolinium",
+  "mass": 158,
+  "abundance": 24.84
+ },
+ {
+  "element": "gadolinium",
+  "mass": 160,
+  "abundance": 21.86
+ },
+ {
+  "element": "terbium",
+  "mass": 159,
+  "abundance": 100.0
+ },
+ {
+  "element": "dysprosium",
+  "mass": 156,
+  "abundance": 0.056
+ },
+ {
+  "element": "dysprosium",
+  "mass": 158,
+  "abundance": 0.095
+ },
+ {
+  "element": "dysprosium",
+  "mass": 160,
+  "abundance": 2.329
+ },
+ {
+  "element": "dysprosium",
+  "mass": 161,
+  "abundance": 18.889
+ },
+ {
+  "element": "dysprosium",
+  "mass": 162,
+  "abundance": 25.475
+ },
+ {
+  "element": "dysprosium",
+  "mass": 163,
+  "abundance": 24.896
+ },
+ {
+  "element": "dysprosium",
+  "mass": 164,
+  "abundance": 28.26
+ },
+ {
+  "element": "holmium",
+  "mass": 165,
+  "abundance": 100.0
+ },
+ {
+  "element": "erbium",
+  "mass": 162,
+  "abundance": 0.139
+ },
+ {
+  "element": "erbium",
+  "mass": 164,
+  "abundance": 1.601
+ },
+ {
+  "element": "erbium",
+  "mass": 166,
+  "abundance": 33.503
+ },
+ {
+  "element": "erbium",
+  "mass": 167,
+  "abundance": 22.869
+ },
+ {
+  "element": "erbium",
+  "mass": 168,
+  "abundance": 26.978
+ },
+ {
+  "element": "erbium",
+  "mass": 170,
+  "abundance": 14.91
+ },
+ {
+  "element": "thulium",
+  "mass": 169,
+  "abundance": 100.0
+ },
+ {
+  "element": "ytterbium",
+  "mass": 168,
+  "abundance": 0.123
+ },
+ {
+  "element": "ytterbium",
+  "mass": 170,
+  "abundance": 2.982
+ },
+ {
+  "element": "ytterbium",
+  "mass": 171,
+  "abundance": 14.086
+ },
+ {
+  "element": "ytterbium",
+  "mass": 172,
+  "abundance": 21.686
+ },
+ {
+  "element": "ytterbium",
+  "mass": 173,
+  "abundance": 16.103
+ },
+ {
+  "element": "ytterbium",
+  "mass": 174,
+  "abundance": 32.025
+ },
+ {
+  "element": "ytterbium",
+  "mass": 176,
+  "abundance": 12.995
+ },
+ {
+  "element": "lutetium",
+  "mass": 175,
+  "abundance": 97.401
+ },
+ {
+  "element": "lutetium",
+  "mass": 176,
+  "abundance": 2.599,
+  "half_life": 1.167946776e+18
+ },
+ {
+  "element": "hafnium",
+  "mass": 174,
+  "abundance": 0.16,
+  "half_life": 6.31152e+22
+ },
+ {
+  "element": "hafnium",
+  "mass": 176,
+  "abundance": 5.26
+ },
+ {
+  "element": "hafnium",
+  "mass": 177,
+  "abundance": 18.6
+ },
+ {
+  "element": "hafnium",
+  "mass": 178,
+  "abundance": 27.28
+ },
+ {
+  "element": "hafnium",
+  "mass": 179,
+  "abundance": 13.62
+ },
+ {
+  "element": "hafnium",
+  "mass": 180,
+  "abundance": 35.08
+ },
+ {
+  "element": "tantalum",
+  "mass": 181,
+  "abundance": 99.98799
+ },
+ {
+  "element": "tungsten",
+  "mass": 180,
+  "abundance": 0.12,
+  "half_life": 5.0176584e+25
+ },
+ {
+  "element": "tungsten",
+  "mass": 182,
+  "abundance": 26.5
+ },
+ {
+  "element": "tungsten",
+  "mass": 183,
+  "abundance": 14.31
+ },
+ {
+  "element": "tungsten",
+  "mass": 184,
+  "abundance": 30.64
+ },
+ {
+  "element": "tungsten",
+  "mass": 186,
+  "abundance": 28.43
+ },
+ {
+  "element": "rhenium",
+  "mass": 185,
+  "abundance": 37.4
+ },
+ {
+  "element": "rhenium",
+  "mass": 187,
+  "abundance": 62.6,
+  "half_life": 1.31279616e+18
+ },
+ {
+  "element": "osmium",
+  "mass": 184,
+  "abundance": 0.02,
+  "half_life": 3.5344512e+20
+ },
+ {
+  "element": "osmium",
+  "mass": 186,
+  "abundance": 1.59,
+  "half_life": 6.31152e+22
+ },
+ {
+  "element": "osmium",
+  "mass": 187,
+  "abundance": 1.96
+ },
+ {
+  "element": "osmium",
+  "mass": 188,
+  "abundance": 13.24
+ },
+ {
+  "element": "osmium",
+  "mass": 189,
+  "abundance": 16.15
+ },
+ {
+  "element": "osmium",
+  "mass": 190,
+  "abundance": 26.26
+ },
+ {
+  "element": "osmium",
+  "mass": 192,
+  "abundance": 40.78
+ },
+ {
+  "element": "iridium",
+  "mass": 191,
+  "abundance": 37.3
+ },
+ {
+  "element": "iridium",
+  "mass": 193,
+  "abundance": 62.7
+ },
+ {
+  "element": "platinum",
+  "mass": 190,
+  "abundance": 0.012,
+  "half_life": 1.52423208e+19
+ },
+ {
+  "element": "platinum",
+  "mass": 192,
+  "abundance": 0.782
+ },
+ {
+  "element": "platinum",
+  "mass": 194,
+  "abundance": 32.864
+ },
+ {
+  "element": "platinum",
+  "mass": 195,
+  "abundance": 33.775
+ },
+ {
+  "element": "platinum",
+  "mass": 196,
+  "abundance": 25.211
+ },
+ {
+  "element": "platinum",
+  "mass": 198,
+  "abundance": 7.356
+ },
+ {
+  "element": "gold",
+  "mass": 197,
+  "abundance": 100.0
+ },
+ {
+  "element": "mercury",
+  "mass": 196,
+  "abundance": 0.15
+ },
+ {
+  "element": "mercury",
+  "mass": 198,
+  "abundance": 10.04
+ },
+ {
+  "element": "mercury",
+  "mass": 199,
+  "abundance": 16.94
+ },
+ {
+  "element": "mercury",
+  "mass": 200,
+  "abundance": 23.14
+ },
+ {
+  "element": "mercury",
+  "mass": 201,
+  "abundance": 13.17
+ },
+ {
+  "element": "mercury",
+  "mass": 202,
+  "abundance": 29.74
+ },
+ {
+  "element": "mercury",
+  "mass": 204,
+  "abundance": 6.82
+ },
+ {
+  "element": "thallium",
+  "mass": 203,
+  "abundance": 29.515
+ },
+ {
+  "element": "thallium",
+  "mass": 205,
+  "abundance": 70.485
+ },
+ {
+  "element": "lead",
+  "mass": 204,
+  "abundance": 1.4
+ },
+ {
+  "element": "lead",
+  "mass": 206,
+  "abundance": 24.1
+ },
+ {
+  "element": "lead",
+  "mass": 207,
+  "abundance": 22.1
+ },
+ {
+  "element": "lead",
+  "mass": 208,
+  "abundance": 52.4
+ },
+ {
+  "element": "bismuth",
+  "mass": 209,
+  "abundance": 100.0,
+  "half_life": 6.3430776e+26
+ },
+ {
+  "element": "polonium",
+  "mass": 210,
+  "half_life": 11955686.4
+ },
+ {
+  "element": "astatine",
+  "mass": 211,
+  "half_life": 25970.4
+ },
+ {
+  "element": "radon",
+  "mass": 212,
+  "half_life": 1434.0
+ },
+ {
+  "element": "francium",
+  "mass": 210,
+  "half_life": 190.8
+ },
+ {
+  "element": "radium",
+  "mass": 226,
+  "half_life": 50492160000.0
+ },
+ {
+  "element": "actinium",
+  "mass": 225,
+  "half_life": 857001.6000000001
+ },
+ {
+  "element": "thorium",
+  "mass": 230,
+  "abundance": 0.02,
+  "half_life": 2379443040000.0
+ },
+ {
+  "element": "thorium",
+  "mass": 232,
+  "abundance": 99.98,
+  "half_life": 4.418064e+17
+ },
+ {
+  "element": "protactinium",
+  "mass": 231,
+  "abundance": 100.0,
+  "half_life": 1030355640000.0
+ },
+ {
+  "element": "protactinium",
+  "mass": 233,
+  "half_life": 2330640.0
+ },
+ {
+  "element": "uranium",
+  "mass": 234,
+  "abundance": 0.0054,
+  "half_life": 7747390800000.0
+ },
+ {
+  "element": "uranium",
+  "mass": 235,
+  "abundance": 0.7204,
+  "half_life": 2.22165504e+16
+ },
+ {
+  "element": "uranium",
+  "mass": 238,
+  "abundance": 99.2742,
+  "half_life": 1.408415688e+17
+ },
+ {
+  "element": "neptunium",
+  "mass": 237,
+  "half_life": 67659494400000.01
+ },
+ {
+  "element": "plutonium",
+  "mass": 238,
+  "half_life": 2767601520.0
+ },
+ {
+  "element": "plutonium",
+  "mass": 239,
+  "half_life": 760853736000.0
+ },
+ {
+  "element": "plutonium",
+  "mass": 242,
+  "half_life": 11834100000000.0
+ },
+ {
+  "element": "plutonium",
+  "mass": 244,
+  "half_life": 2565632880000000.0
+ },
+ {
+  "element": "americium",
+  "mass": 241,
+  "half_life": 13651817760.0
+ },
+ {
+  "element": "americium",
+  "mass": 243,
+  "half_life": 231948360000.0
+ },
+ {
+  "element": "curium",
+  "mass": 242,
+  "half_life": 14065920.000000002
+ },
+ {
+  "element": "curium",
+  "mass": 246,
+  "half_life": 148510065600.0
+ },
+ {
+  "element": "curium",
+  "mass": 248,
+  "half_life": 10982044800000.0
+ },
+ {
+  "element": "berkelium",
+  "mass": 247,
+  "half_life": 43549488000.0
+ },
+ {
+  "element": "berkelium",
+  "mass": 249,
+  "half_life": 28270080.0
+ },
+ {
+  "element": "californium",
+  "mass": 245,
+  "half_life": 2700.0
+ },
+ {
+  "element": "californium",
+  "mass": 249,
+  "half_life": 11076717600.0
+ },
+ {
+  "element": "einsteinium",
+  "mass": 253,
+  "half_life": 1768608.0
+ },
+ {
+  "element": "fermium",
+  "mass": 250,
+  "half_life": 1860.0
+ },
+ {
+  "element": "mendelevium",
+  "mass": 256,
+  "half_life": 4662.0
+ },
+ {
+  "element": "nobelium",
+  "mass": 254,
+  "half_life": 51.2
+ },
+ {
+  "element": "lawrencium",
+  "mass": 258,
+  "half_life": 3.92
+ },
+ {
+  "element": "rutherfordium",
+  "mass": 257,
+  "half_life": 5.0
+ },
+ {
+  "element": "dubnium",
+  "mass": 260,
+  "half_life": 1.52
+ },
+ {
+  "element": "seaborgium",
+  "mass": 263,
+  "half_life": 0.9400000000000001
+ },
+ {
+  "element": "bohrium",
+  "mass": 262,
+  "half_life": 0.084
+ },
+ {
+  "element": "hassium",
+  "mass": 265,
+  "half_life": 0.00196
+ },
+ {
+  "element": "meitnerium",
+  "mass": 266,
+  "half_life": 0.002
+ },
+ {
+  "element": "darmstadtium",
+  "mass": 271,
+  "half_life": 0.14400000000000002
+ },
+ {
+  "element": "roentgenium",
+  "mass": 272,
+  "half_life": 0.004200000000000001
+ },
+ {
+  "element": "copernicium",
+  "mass": 277,
+  "half_life": 0.00079
+ },
+ {
+  "element": "nihonium",
+  "mass": 278,
+  "half_life": 0.0023
+ },
+ {
+  "element": "flerovium",
+  "mass": 289,
+  "half_life": 2.1
+ },
+ {
+  "element": "moscovium",
+  "mass": 288,
+  "half_life": 0.177
+ },
+ {
+  "element": "livermorium",
+  "mass": 293,
+  "half_life": 0.07
+ },
+ {
+  "element": "tennessine",
+  "mass": 293,
+  "half_life": 0.025
+ },
+ {
+  "element": "oganesson",
+  "mass": 294,
+  "half_life": 0.0007
+ },
+ {
+  "element": "darmstadtium",
+  "mass": 278
+ },
+ {
+  "element": "hassium",
+  "mass": 274
+ },
+ {
+  "element": "seaborgium",
+  "mass": 270
+ },
+ {
+  "element": "rutherfordium",
+  "mass": 266
+ },
+ {
+  "element": "nobelium",
+  "mass": 262
+ },
+ {
+  "element": "californium",
+  "mass": 254,
+  "half_life": 5227200.0
+ },
+ {
+  "element": "curium",
+  "mass": 250
+ },
+ {
+  "element": "plutonium",
+  "mass": 246,
+  "half_life": 936576.0
+ },
+ {
+  "element": "bohrium",
+  "mass": 273
+ },
+ {
+  "element": "dubnium",
+  "mass": 269
+ },
+ {
+  "element": "lawrencium",
+  "mass": 265
+ },
+ {
+  "element": "mendelevium",
+  "mass": 261
+ },
+ {
+  "element": "einsteinium",
+  "mass": 257,
+  "half_life": 665280.0
+ },
+ {
+  "element": "fermium",
+  "mass": 257,
+  "half_life": 8683200.0
+ },
+ {
+  "element": "californium",
+  "mass": 253,
+  "half_life": 1538784.0
+ },
+ {
+  "element": "dubnium",
+  "mass": 268,
+  "half_life": 104400.0
+ },
+ {
+  "element": "rutherfordium",
+  "mass": 268
+ },
+ {
+  "element": "nobelium",
+  "mass": 264
+ },
+ {
+  "element": "fermium",
+  "mass": 260
+ },
+ {
+  "element": "seaborgium",
+  "mass": 273
+ },
+ {
+  "element": "fermium",
+  "mass": 253,
+  "half_life": 259200.0
+ },
+ {
+  "element": "californium",
+  "mass": 251,
+  "half_life": 28338724800.0
+ },
+ {
+  "element": "curium",
+  "mass": 247,
+  "half_life": 492298560000000.0
+ },
+ {
+  "element": "fermium",
+  "mass": 252,
+  "half_life": 91404.0
+ },
+ {
+  "element": "californium",
+  "mass": 248,
+  "half_life": 28814400.0
+ },
+ {
+  "element": "curium",
+  "mass": 244,
+  "half_life": 571508136.0
+ },
+ {
+  "element": "plutonium",
+  "mass": 240,
+  "half_life": 207049413600.0
+ },
+ {
+  "element": "uranium",
+  "mass": 236,
+  "half_life": 739078992000000.0
+ },
+ {
+  "element": "californium",
+  "mass": 250,
+  "half_life": 412773408.0
+ },
+ {
+  "element": "californium",
+  "mass": 252,
+  "half_life": 83469852.0
+ },
+ {
+  "element": "californium",
+  "mass": 246,
+  "half_life": 128520.00000000001
+ },
+ {
+  "element": "curium",
+  "mass": 245,
+  "half_life": 260350200000.0
+ },
+ {
+  "element": "plutonium",
+  "mass": 241,
+  "half_life": 452188850.40000004
+ },
+ {
+  "element": "berkelium",
+  "mass": 245,
+  "half_life": 427680.0
+ },
+ {
+  "element": "neptunium",
+  "mass": 239,
+  "half_life": 203558.4
+ },
+ {
+  "element": "thorium",
+  "mass": 234,
+  "half_life": 2082844.8
+ },
+ {
+  "element": "thorium",
+  "mass": 231,
+  "half_life": 91872.0
+ },
+ {
+  "element": "uranium",
+  "mass": 233,
+  "half_life": 5023654344000.0
+ },
+ {
+  "element": "thorium",
+  "mass": 229,
+  "half_life": 249809961600.0
+ },
+ {
+  "element": "radium",
+  "mass": 225,
+  "half_life": 1280448.0
+ },
+ {
+  "element": "actinium",
+  "mass": 227,
+  "half_life": 687072067.1999999
+ },
+ {
+  "element": "thorium",
+  "mass": 227,
+  "half_life": 1615075.2000000002
+ },
+ {
+  "element": "radium",
+  "mass": 223,
+  "half_life": 988001.28
+ },
+ {
+  "element": "radium",
+  "mass": 228,
+  "half_life": 181456200.0
+ },
+ {
+  "element": "thorium",
+  "mass": 228,
+  "half_life": 60353910.0
+ },
+ {
+  "element": "radium",
+  "mass": 224,
+  "half_life": 313770.24
+ },
+ {
+  "element": "radon",
+  "mass": 222,
+  "half_life": 330177.6
+ },
+ {
+  "element": "lead",
+  "mass": 210,
+  "half_life": 700578720.0
+ },
+ {
+  "element": "bismuth",
+  "mass": 210,
+  "half_life": 433036.8
+ },
+ {
+  "element": "polonium",
+  "mass": 206,
+  "half_life": 760320.0000000001
+ },
+ {
+  "element": "bismuth",
+  "mass": 206,
+  "half_life": 539395.2000000001
+ },
+ {
+  "element": "polonium",
+  "mass": 208,
+  "half_life": 91453924.8
+ },
+ {
+  "element": "scandium",
+  "mass": 48,
+  "half_life": 157212.0
+ },
+ {
+  "id": "neutron",
+  "name": "Neutron",
+  "symbol": "n",
+  "z": 0,
+  "mass": 1,
+  "state": "gas",
+  "color": "F0F0F0"
+ }
+]

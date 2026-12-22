@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/cell_fluorine_19",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2297716
+      }
+    ]
+  }
+}

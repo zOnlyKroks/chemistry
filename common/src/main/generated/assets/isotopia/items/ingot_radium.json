@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/ingot_radium",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2633050
+      }
+    ]
+  }
+}

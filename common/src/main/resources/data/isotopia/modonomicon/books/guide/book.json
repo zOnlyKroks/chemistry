@@ -1,0 +1,8 @@
+{
+  "name": "Isotopia Handbook",
+  "tooltip": "Everything from mortar to meltdown",
+  "model": "modonomicon:modonomicon_blue",
+  "display_mode": "node",
+  "creative_tab": "modonomicon:modonomicon",
+  "generate_book_item": true
+}

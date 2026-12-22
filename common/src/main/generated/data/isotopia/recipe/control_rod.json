@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "isotopia:ingot_cadmium",
+    "S": "isotopia:plate_steel"
+  },
+  "pattern": [
+    "C",
+    "S",
+    "C"
+  ],
+  "result": {
+    "count": 2,
+    "id": "isotopia:control_rod"
+  }
+}

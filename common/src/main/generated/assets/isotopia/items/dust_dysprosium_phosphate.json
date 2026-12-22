@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_dysprosium_phosphate",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9273474
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_boron_10",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8758726
+      }
+    ]
+  }
+}

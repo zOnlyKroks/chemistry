@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_gold_quartz_ore",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2568024
+      }
+    ]
+  }
+}

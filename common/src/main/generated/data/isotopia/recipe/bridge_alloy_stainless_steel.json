@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_iron",
+    "isotopia:ingot_chromium",
+    "isotopia:ingot_chromium",
+    "isotopia:ingot_nickel"
+  ],
+  "result": {
+    "count": 9,
+    "id": "isotopia:ingot_stainless_steel"
+  }
+}

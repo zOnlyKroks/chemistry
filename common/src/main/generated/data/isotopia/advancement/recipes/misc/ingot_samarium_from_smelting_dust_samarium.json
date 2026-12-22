@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dust_samarium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:dust_samarium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:ingot_samarium_from_smelting_dust_samarium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dust_samarium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:ingot_samarium_from_smelting_dust_samarium"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "isotopia:plate_copper",
+    "G": "minecraft:glass",
+    "P": "isotopia:plate_iron",
+    "S": "isotopia:dust_silicon"
+  },
+  "pattern": [
+    "GGG",
+    "SSS",
+    "CPC"
+  ],
+  "result": {
+    "id": "isotopia:solar_panel"
+  }
+}

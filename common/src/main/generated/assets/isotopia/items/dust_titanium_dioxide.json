@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_titanium_dioxide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -328966
+      }
+    ]
+  }
+}

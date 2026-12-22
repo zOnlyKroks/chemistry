@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "isotopia_ingot",
+  "ingredient": "isotopia:ore_palladium",
+  "result": {
+    "id": "isotopia:ingot_palladium"
+  }
+}

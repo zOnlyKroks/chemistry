@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "isotopia:item/dust_niobium_pentoxide",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8419705
+      }
+    ]
+  }
+}

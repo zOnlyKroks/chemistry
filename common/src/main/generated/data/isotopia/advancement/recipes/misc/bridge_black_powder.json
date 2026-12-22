@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_black_powder": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isotopia:dust_potassium_nitrate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "isotopia:bridge_black_powder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_black_powder"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "isotopia:bridge_black_powder"
+    ]
+  }
+}
