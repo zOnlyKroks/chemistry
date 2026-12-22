@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "cookingtime": 200,
-  "group": "chemistry_ingot",
-  "ingredient": "chemistry:dust_rubidium",
-  "result": {
-    "id": "chemistry:ingot_rubidium"
-  }
-}

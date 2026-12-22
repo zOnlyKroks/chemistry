@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "chemistry",
+	"id": "isotopia",
 	"version": "${version}",
-	"name": "Chemistry",
+	"name": "Isotopia",
 	"description": "Chemistry in your favourite block game. every element, hundreds of isotopes and compounds, and over 700 reactions. Mine ores, separate, react and electrolyse them, run a particle accelerator or a nuclear reactor, and keep an eye on your radiation dose",
 	"authors": [
 		"zOnlyKroks"
@@ -13,20 +13,20 @@
 		"issues": "https://github.com/zOnlyKroks/chemistry/issues"
 	},
 	"license": "AGPL-3.0",
-	"icon": "assets/chemistry/icon.png",
+	"icon": "assets/isotopia/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"de.zonlykroks.chemistry.fabric.ChemistryFabric"
+			"de.zonlykroks.isotopia.fabric.IsotopiaFabric"
 		],
 		"client": [
-			"de.zonlykroks.chemistry.fabric.client.ChemistryFabricClient"
+			"de.zonlykroks.isotopia.fabric.client.IsotopiaFabricClient"
 		],
 		"rrv_client": [
-			"de.zonlykroks.chemistry.client.rrv.ChemistryRrvPlugin"
+			"de.zonlykroks.isotopia.client.rrv.IsotopiaRrvPlugin"
 		],
 		"fabric-datagen": [
-			"de.zonlykroks.chemistry.client.datagen.ChemistryDataGenerator"
+			"de.zonlykroks.isotopia.client.datagen.IsotopiaDataGenerator"
 		]
 	},
 

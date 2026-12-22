@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    "chemistry:ingot_copper"
-  ],
-  "result": {
-    "id": "minecraft:copper_ingot"
-  }
-}

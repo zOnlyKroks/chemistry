@@ -1,9 +1,0 @@
-package de.zonlykroks.chemistry.block;
-
-import net.minecraft.core.BlockPos;
-import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.state.BlockState;
-
-public interface ServerTicking {
-	void serverTick(Level level, BlockPos pos, BlockState state);
-}

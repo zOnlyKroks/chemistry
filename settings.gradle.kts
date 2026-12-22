@@ -14,7 +14,7 @@ pluginManagement {
 	}
 }
 
-rootProject.name = "chemistry"
+rootProject.name = "isotopia"
 
 includeBuild("build-logic")
 include("common")

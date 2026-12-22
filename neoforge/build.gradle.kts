@@ -39,7 +39,7 @@ neoForge {
 			gameDirectory = file("run/gametest")
 			sourceSet = gametest
 			// modonomicon's own tests need structures we don't have
-			programArguments.addAll("--tests", "chemistry:*")
+			programArguments.addAll("--tests", "isotopia:*")
 		}
 		register("server") {
 			server()
@@ -49,7 +49,7 @@ neoForge {
 	}
 
 	mods {
-		register("chemistry") {
+		register("isotopia") {
 			sourceSet(sourceSets.main.get())
 			sourceSet(gametest)
 		}

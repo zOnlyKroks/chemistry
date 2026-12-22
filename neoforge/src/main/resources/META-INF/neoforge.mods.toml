@@ -2,37 +2,37 @@ license = "AGPL-3.0"
 issueTrackerURL = "https://github.com/zOnlyKroks/chemistry/issues"
 
 [[mods]]
-modId = "chemistry"
+modId = "isotopia"
 version = "${version}"
-displayName = "Chemistry"
+displayName = "Isotopia"
 displayURL = "https://github.com/zOnlyKroks/chemistry"
-iconFile = "assets/chemistry/icon.png"
+iconFile = "assets/isotopia/icon.png"
 authors = "zOnlyKroks"
 description = "Chemistry in your favourite block game. every element, hundreds of isotopes and compounds, and over 700 reactions. Mine ores, separate, react and electrolyse them, run a particle accelerator or a nuclear reactor, and keep an eye on your radiation dose"
-rrv_client = "de.zonlykroks.chemistry.client.rrv.ChemistryRrvPlugin"
+rrv_client = "de.zonlykroks.isotopia.client.rrv.IsotopiaRrvPlugin"
 
-[[dependencies.chemistry]]
+[[dependencies.isotopia]]
 modId = "neoforge"
 type = "required"
 versionRange = "[${neoforge_version},)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.chemistry]]
+[[dependencies.isotopia]]
 modId = "minecraft"
 type = "required"
 versionRange = "[26.4,26.5)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.chemistry]]
+[[dependencies.isotopia]]
 modId = "modonomicon"
 type = "required"
 versionRange = "[${modonomicon_version},)"
 ordering = "NONE"
 side = "BOTH"
 
-[[dependencies.chemistry]]
+[[dependencies.isotopia]]
 modId = "rrv"
 type = "optional"
 versionRange = "*"

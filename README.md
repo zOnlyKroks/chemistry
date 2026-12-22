@@ -1,4 +1,4 @@
-# Chemistry
+# Isotopia
 
 Fabric and NeoForge mod for Minecraft 26.4 that adds the periodic table, isotopes, a lot of compounds and the machines to
 work with them. All reactions are balanced, and the ones that aren't get rejected when loading.
@@ -18,7 +18,7 @@ particle accelerator. Radioactive items give you a dose while you carry them, le
 Items show their chemical formula, similar to GregTech. Sand is `SiO₂`, redstone is `HgS` and so on. Wood, food and
 rocks are approximations, and stuff like netherrack is made up.
 
-Settings in `config/chemistry/config.json`:
+Settings in `config/isotopia/config.json`:
 
 | Setting | Default | |
 | --- | --- | --- |
@@ -29,10 +29,10 @@ Settings in `config/chemistry/config.json`:
 ## Commands
 
 ```
-/chemistry substance estradiol
-/chemistry reaction glass_melting
-/chemistry uses estrone
-/chemistry held
+/isotopia substance estradiol
+/isotopia reaction glass_melting
+/isotopia uses estrone
+/isotopia held
 ```
 
 These only print info, so everyone can use them.
@@ -53,11 +53,11 @@ dry ice absorb heat when they melt or sublimate, so they also work as coolant.
 
 You can add or change reactions and formulas with a datapack or the config folder, `/reload` picks them up.
 
-Reactions go in `data/<namespace>/chemistry/reactions/` or `config/chemistry/reactions/`. Using an existing id replaces
+Reactions go in `data/<namespace>/isotopia/reactions/` or `config/isotopia/reactions/`. Using an existing id replaces
 that reaction, `{"id": "...", "remove": true}` removes it. You can also list ids under `reactions.disabled` in the
 config.
 
-Formulas go in `data/<namespace>/chemistry/compositions/` or `config/chemistry/compositions/`:
+Formulas go in `data/<namespace>/isotopia/compositions/` or `config/isotopia/compositions/`:
 
 ```json
 {"rules": [

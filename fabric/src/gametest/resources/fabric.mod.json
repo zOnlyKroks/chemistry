@@ -1,16 +1,16 @@
 {
 	"schemaVersion": 1,
-	"id": "chemistry-gametest",
+	"id": "isotopia-gametest",
 	"version": "1.0.0",
-	"name": "Chemistry Game Tests",
+	"name": "Isotopia Game Tests",
 	"environment": "*",
 	"entrypoints": {
 		"fabric-client-gametest": [
-			"de.zonlykroks.chemistry.gametest.ChemistryClientGameTest"
+			"de.zonlykroks.isotopia.gametest.IsotopiaClientGameTest"
 		]
 	},
 	"depends": {
-		"chemistry": "*",
+		"isotopia": "*",
 		"fabric-client-gametest-api-v1": "*"
 	}
 }

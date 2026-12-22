@@ -17,7 +17,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		register("chemistry") {
+		register("isotopia") {
 			sourceSet(sourceSets.main.get())
 			sourceSet(sourceSets.getByName("client"))
 		}
@@ -34,13 +34,13 @@ fabricApi {
 		outputDirectory = rootProject.file("common/src/main/generated")
 		addToResources = false
 		client = true
-		modId = "chemistry"
+		modId = "isotopia"
 	}
 
 	// ./gradlew runClientGameTest
 	configureTests {
 		createSourceSet = true
-		modId = "chemistry-gametest"
+		modId = "isotopia-gametest"
 		enableGameTests = false
 		enableClientGameTests = true
 		eula = true

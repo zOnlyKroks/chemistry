@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "cookingtime": 200,
-  "group": "chemistry_ingot",
-  "ingredient": "chemistry:dust_aluminium",
-  "result": {
-    "id": "chemistry:ingot_aluminium"
-  }
-}
