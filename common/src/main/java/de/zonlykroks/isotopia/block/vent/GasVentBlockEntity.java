@@ -4,11 +4,11 @@ import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.chem.MatterState;
 import de.zonlykroks.isotopia.menu.machine.VoidMenu;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.InsertionOnlyStorage;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
-import de.zonlykroks.isotopia.transfer.Storage;
-import de.zonlykroks.isotopia.transfer.TransactionContext;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.InsertionOnlyStorage;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.TransactionContext;
 
 import java.util.Optional;
 import java.util.function.Predicate;

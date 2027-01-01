@@ -3,7 +3,6 @@ package de.zonlykroks.isotopia.chem.reaction;
 import de.zonlykroks.isotopia.Isotopia;
 import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
-import de.zonlykroks.isotopia.config.ConfigFile;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
@@ -108,7 +107,7 @@ public final class ReactionLoader extends SimplePreparableReloadListener<List<Re
 	}
 
 	private static List<Source> readConfigFolder() {
-		Path folder = ConfigFile.directory().resolve("reactions");
+		Path folder = IsotopiaConfig.directory().resolve("reactions");
 		try {
 			Files.createDirectories(folder);
 		} catch (IOException e) {

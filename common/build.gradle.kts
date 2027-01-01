@@ -24,6 +24,8 @@ neoForge {
 }
 
 dependencies {
+	compileOnly("de.zonlykroks.kroklib:kroklib-common:${providers.gradleProperty("kroklib_version").get()}")
+	add("clientCompileOnly", "de.zonlykroks.kroklib:kroklib-common:${providers.gradleProperty("kroklib_version").get()}")
 	compileOnly("maven.modrinth:modonomicon:${providers.gradleProperty("modonomicon_neoforge").get()}")
 	add("clientCompileOnly", "maven.modrinth:rrv:${providers.gradleProperty("rrv_version").get()}-neoforge")
 }

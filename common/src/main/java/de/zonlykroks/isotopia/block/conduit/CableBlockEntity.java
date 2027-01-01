@@ -1,10 +1,10 @@
 package de.zonlykroks.isotopia.block.conduit;
 
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.BlockLookup;
-import de.zonlykroks.isotopia.transfer.EnergyStorage;
-import de.zonlykroks.isotopia.transfer.SimpleEnergyStorage;
-import de.zonlykroks.isotopia.transfer.Transaction;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.EnergyStorage;
+import de.zonlykroks.kroklib.transfer.SimpleEnergyStorage;
+import de.zonlykroks.kroklib.transfer.Transaction;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;

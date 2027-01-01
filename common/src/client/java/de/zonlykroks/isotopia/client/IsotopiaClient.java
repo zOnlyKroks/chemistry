@@ -1,5 +1,6 @@
 package de.zonlykroks.isotopia.client;
 
+import de.zonlykroks.isotopia.Isotopia;
 import de.zonlykroks.isotopia.block.pressure.PressureGeneratorBlockEntity;
 import de.zonlykroks.isotopia.block.thermal.CryocoolerBlockEntity;
 import de.zonlykroks.isotopia.block.thermal.HeatShuntBlockEntity;
@@ -29,6 +30,8 @@ import de.zonlykroks.isotopia.menu.machine.PressureGeneratorMenu;
 import de.zonlykroks.isotopia.menu.machine.SingleTankMenu;
 import de.zonlykroks.isotopia.menu.machine.VoidMenu;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
+import de.zonlykroks.kroklib.client.ConfigScreen;
+import de.zonlykroks.kroklib.client.ConfigScreens;
 
 import java.util.List;
 import java.util.Locale;
@@ -56,10 +59,17 @@ import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.material.Fluid;
 
 public final class IsotopiaClient {
+	private static final Component CONFIG_NOTE = Component.literal("Applies when you join a world or run /reload. Servers use their own settings, except for tooltips.");
+
 	private static final Material WATER_STILL = new Material(Identifier.withDefaultNamespace("block/water_still"));
 	private static final Material WATER_FLOW = new Material(Identifier.withDefaultNamespace("block/water_flow"));
 
 	private IsotopiaClient() {
+	}
+
+	public static void registerConfigScreen() {
+		ConfigScreens.register(Isotopia.MOD_ID, parent -> new ConfigScreen<>(parent, Isotopia.MOD_ID, Component.literal("Isotopia Settings"), CONFIG_NOTE,
+			IsotopiaConfig.file(), IsotopiaConfig.local(), IsotopiaConfig::saveLocal));
 	}
 
 	public static void registerScreens() {

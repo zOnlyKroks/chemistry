@@ -1,7 +1,7 @@
 package de.zonlykroks.isotopia.block.conduit;
 
-import de.zonlykroks.isotopia.block.ServerTicking;
-import de.zonlykroks.isotopia.platform.Platform;
+import de.zonlykroks.kroklib.block.ServerTicking;
+import de.zonlykroks.kroklib.transfer.TransferPlatform;
 
 import java.util.EnumMap;
 import java.util.Map;
@@ -60,7 +60,7 @@ public abstract class ConduitBlockEntity extends BlockEntity implements ServerTi
 		modes.put(direction, next);
 		setChanged();
 		refreshConnections();
-		Platform.get().storagesChanged(level, worldPosition);
+		TransferPlatform.get().storagesChanged(level, worldPosition);
 		return next;
 	}
 

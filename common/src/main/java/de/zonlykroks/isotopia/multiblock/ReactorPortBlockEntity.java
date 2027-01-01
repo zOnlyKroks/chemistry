@@ -1,13 +1,13 @@
 package de.zonlykroks.isotopia.multiblock;
 
-import de.zonlykroks.isotopia.block.ServerTicking;
 import de.zonlykroks.isotopia.block.thermal.ThermalStorage;
-import de.zonlykroks.isotopia.platform.Platform;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.EnergyStorage;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.ItemVariant;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.block.ServerTicking;
+import de.zonlykroks.kroklib.transfer.EnergyStorage;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.ItemVariant;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.TransferPlatform;
 
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
@@ -72,7 +72,7 @@ public class ReactorPortBlockEntity extends BlockEntity implements ServerTicking
 		if (reactor != lastReactor || roles != lastRoles) {
 			lastReactor = reactor;
 			lastRoles = roles;
-			Platform.get().storagesChanged(tickLevel, pos);
+			TransferPlatform.get().storagesChanged(tickLevel, pos);
 		}
 	}
 

@@ -1,10 +1,11 @@
 package de.zonlykroks.isotopia.menu;
 
 import de.zonlykroks.isotopia.block.MachineBlockEntity;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.SingleSlotStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
-import de.zonlykroks.isotopia.transfer.Transaction;
+import de.zonlykroks.kroklib.menu.FluidCursor;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.SingleSlotStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.Transaction;
 
 import java.util.List;
 

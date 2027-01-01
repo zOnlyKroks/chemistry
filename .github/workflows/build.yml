@@ -9,9 +9,20 @@ on: [pull_request, push]
 jobs:
   build:
     runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: chemistry
     steps:
       - name: checkout repository
         uses: actions/checkout@v6
+        with:
+          path: chemistry
+      # settings.gradle.kts includes ../kroklib
+      - name: checkout kroklib
+        uses: actions/checkout@v6
+        with:
+          repository: zOnlyKroks/kroklib
+          path: kroklib
       - name: validate gradle wrapper
         uses: gradle/actions/wrapper-validation@v6
       - name: setup jdk
@@ -28,5 +39,5 @@ jobs:
         with:
           name: Artifacts
           path: |
-            fabric/build/libs/
-            neoforge/build/libs/
+            chemistry/fabric/build/libs/
+            chemistry/neoforge/build/libs/

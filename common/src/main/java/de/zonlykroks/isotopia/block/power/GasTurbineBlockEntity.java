@@ -3,14 +3,15 @@ package de.zonlykroks.isotopia.block.power;
 import de.zonlykroks.isotopia.block.MachineBlockEntity;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
 import de.zonlykroks.isotopia.menu.machine.GasTurbineMenu;
-import de.zonlykroks.isotopia.platform.Platform;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
-import de.zonlykroks.isotopia.transfer.SimpleEnergyStorage;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.EnergyPush;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.transfer.SimpleEnergyStorage;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.TransferPlatform;
 
 import java.util.Optional;
 
@@ -84,7 +85,7 @@ public class GasTurbineBlockEntity extends MachineBlockEntity implements SidedSt
 
 	@Override
 	public boolean interact(ItemStack stack, Player player, InteractionHand hand) {
-		return Platform.get().interactWithFluidStorage(tank, player, hand);
+		return TransferPlatform.get().interactWithFluidStorage(tank, player, hand);
 	}
 
 	@Override

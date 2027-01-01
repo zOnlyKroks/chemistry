@@ -3,6 +3,7 @@ package de.zonlykroks.isotopia.client.screen;
 import de.zonlykroks.isotopia.block.machine.tank.CondenserBlockEntity;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
 import de.zonlykroks.isotopia.menu.machine.CondenserMenu;
+import de.zonlykroks.kroklib.client.ContainerPainter;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
@@ -18,7 +19,7 @@ public class CondenserScreen extends TankMachineScreen<CondenserMenu> {
 	@Override
 	protected void extractPanelBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		int fill = menu.progress() * (BAR_WIDTH - 2) / IsotopiaConfig.get().machines.condenserTicks;
-		ScreenPainter.bar(graphics, leftPos + 72, topPos + 44, BAR_WIDTH, 8, fill, 0xFF8AB4E0);
+		ContainerPainter.bar(graphics, leftPos + 72, topPos + 44, BAR_WIDTH, 8, fill, 0xFF8AB4E0);
 	}
 
 	@Override

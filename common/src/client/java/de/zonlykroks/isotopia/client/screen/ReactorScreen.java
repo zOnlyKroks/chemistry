@@ -13,6 +13,9 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.Slot;
 
 public class ReactorScreen extends TankMachineScreen<ReactorMenu> {
+	private static final int INPUT_COLOR = 0xFF7FA8E0;
+	private static final int OUTPUT_COLOR = 0xFFE0A070;
+
 	private static final int TANK_X = 8;
 	private static final int TANK_Y = 18;
 	private static final int TANK_STRIDE = 22;
@@ -59,12 +62,12 @@ public class ReactorScreen extends TankMachineScreen<ReactorMenu> {
 		if (index < 0 || index >= ReactorBlockEntity.ITEM_SLOTS) {
 			return super.slotColor(slot);
 		}
-		return menu.isOutputRole(index) ? ScreenPainter.OUTPUT_COLOR : ScreenPainter.INPUT_COLOR;
+		return menu.isOutputRole(index) ? OUTPUT_COLOR : INPUT_COLOR;
 	}
 
 	@Override
 	protected int tankFrameColor(int tank) {
-		return menu.isOutputRole(ReactorBlockEntity.ITEM_SLOTS + tank) ? ScreenPainter.OUTPUT_COLOR : ScreenPainter.INPUT_COLOR;
+		return menu.isOutputRole(ReactorBlockEntity.ITEM_SLOTS + tank) ? OUTPUT_COLOR : INPUT_COLOR;
 	}
 
 	@Override

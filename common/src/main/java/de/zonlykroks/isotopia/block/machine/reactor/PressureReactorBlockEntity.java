@@ -3,7 +3,7 @@ package de.zonlykroks.isotopia.block.machine.reactor;
 import de.zonlykroks.isotopia.block.pressure.PressureConsumer;
 import de.zonlykroks.isotopia.block.pressure.PressureSource;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -21,7 +21,7 @@ public class PressureReactorBlockEntity extends ReactorBlockEntity implements Pr
 	protected void tickPressure(Level level, BlockPos pos) {
 		int supplied = AMBIENT_PRESSURE_BAR;
 		for (Direction direction : Direction.values()) {
-			PressureSource source = BlockLookup.PRESSURE.find(level, pos.relative(direction), direction.getOpposite());
+			PressureSource source = PressureSource.LOOKUP.find(level, pos.relative(direction), direction.getOpposite());
 			if (source != null) {
 				supplied = Math.max(supplied, source.pressureBar());
 			}

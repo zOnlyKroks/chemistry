@@ -3,7 +3,7 @@ package de.zonlykroks.isotopia.block.conduit;
 import de.zonlykroks.isotopia.block.pressure.PressureConsumer;
 import de.zonlykroks.isotopia.block.pressure.PressureSource;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
 
 import org.jspecify.annotations.Nullable;
 
@@ -36,7 +36,7 @@ public class PressureTubeBlockEntity extends ConduitBlockEntity {
 	}
 
 	private @Nullable PressureSource sourceAt(Direction direction) {
-		return BlockLookup.PRESSURE.find(level, worldPosition.relative(direction), direction.getOpposite());
+		return PressureSource.LOOKUP.find(level, worldPosition.relative(direction), direction.getOpposite());
 	}
 
 	@Override

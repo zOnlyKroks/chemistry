@@ -1,16 +1,16 @@
 package de.zonlykroks.isotopia.block.machine;
 
 import de.zonlykroks.isotopia.block.MachineBlockEntity;
-import de.zonlykroks.isotopia.fluid.ProducerTank;
-import de.zonlykroks.isotopia.fluid.Tanks;
 import de.zonlykroks.isotopia.menu.machine.AirSeparatorMenu;
-import de.zonlykroks.isotopia.platform.Platform;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.CombinedStorage;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.CombinedStorage;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.ProducerTank;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.Tanks;
+import de.zonlykroks.kroklib.transfer.TransferPlatform;
 
 import java.util.List;
 import java.util.Map;
@@ -74,7 +74,7 @@ public class AirSeparatorBlockEntity extends MachineBlockEntity implements Sided
 
 	@Override
 	public boolean interact(ItemStack stack, Player player, InteractionHand hand) {
-		return Platform.get().interactWithFluidStorage(fluidStorage, player, hand);
+		return TransferPlatform.get().interactWithFluidStorage(fluidStorage, player, hand);
 	}
 
 	@Override

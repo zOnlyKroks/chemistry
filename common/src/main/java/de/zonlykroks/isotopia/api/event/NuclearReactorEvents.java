@@ -1,5 +1,7 @@
 package de.zonlykroks.isotopia.api.event;
 
+import de.zonlykroks.kroklib.event.Event;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 

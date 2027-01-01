@@ -4,8 +4,8 @@ import de.zonlykroks.isotopia.block.power.GasTurbineBlockEntity;
 import de.zonlykroks.isotopia.menu.MachineMenu;
 import de.zonlykroks.isotopia.menu.TankSource;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.Storage;
 
 import java.util.List;
 

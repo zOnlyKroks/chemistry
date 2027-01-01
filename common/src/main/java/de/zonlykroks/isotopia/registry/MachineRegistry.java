@@ -3,7 +3,6 @@ package de.zonlykroks.isotopia.registry;
 import de.zonlykroks.isotopia.Isotopia;
 import de.zonlykroks.isotopia.block.MachineBlock;
 import de.zonlykroks.isotopia.block.MachineBlockEntity;
-import de.zonlykroks.isotopia.block.TickingEntityBlock;
 import de.zonlykroks.isotopia.block.conduit.CableBlockEntity;
 import de.zonlykroks.isotopia.block.conduit.ConduitBlock;
 import de.zonlykroks.isotopia.block.conduit.ConduitBlockEntity;
@@ -54,8 +53,9 @@ import de.zonlykroks.isotopia.menu.machine.VoidMenu;
 import de.zonlykroks.isotopia.multiblock.NuclearReactorBlockEntity;
 import de.zonlykroks.isotopia.multiblock.ParticleAcceleratorBlockEntity;
 import de.zonlykroks.isotopia.multiblock.ReactorPortBlockEntity;
-import de.zonlykroks.isotopia.transfer.BlockLookup;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.block.TickingEntityBlock;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -384,10 +384,10 @@ public final class MachineRegistry {
 		BlockLookup.FLUID.register(reactorPortType, (port, side) -> port.fluidStorage());
 		BlockLookup.ITEM.register(reactorPortType, (port, side) -> port.itemStorage());
 		BlockLookup.ENERGY.register(reactorPortType, (port, side) -> port.energyStorage());
-		BlockLookup.THERMAL.register(reactorPortType, (port, side) -> port.thermal());
+		ThermalStorage.LOOKUP.register(reactorPortType, (port, side) -> port.thermal());
 
-		BlockLookup.PRESSURE.register(pressureGenerator.type(), (entity, side) -> entity);
-		BlockLookup.PRESSURE.register(pressureTube.type(), PressureTubeBlockEntity::sourceFor);
+		PressureSource.LOOKUP.register(pressureGenerator.type(), (entity, side) -> entity);
+		PressureSource.LOOKUP.register(pressureTube.type(), PressureTubeBlockEntity::sourceFor);
 	}
 
 	private <E extends MachineBlockEntity> void registerStorages(Machine<E, ?> machine) {
@@ -397,7 +397,7 @@ public final class MachineRegistry {
 	}
 
 	private <E extends MachineBlockEntity> void registerThermal(Machine<E, ?> machine, Function<E, ThermalStorage> thermal) {
-		BlockLookup.THERMAL.register(machine.type(), (entity, side) -> thermal.apply(entity));
+		ThermalStorage.LOOKUP.register(machine.type(), (entity, side) -> thermal.apply(entity));
 	}
 
 	private <E extends ReactorBlockEntity> Machine<E, ReactorMenu> reactorMachine(
@@ -426,7 +426,7 @@ public final class MachineRegistry {
 		String id, String displayName, float strength, BlockEntityType.BlockEntitySupplier<E> blockEntityFactory, MenuType.MenuSupplier<M> menuFactory
 	) {
 		Machine<E, M> machine = new Machine<>(displayName);
-		Block block = Registrar.block(id, properties -> new MachineBlock(properties, machine::type, blockEntityFactory), BlockBehaviour.Properties.of()
+		Block block = IsotopiaRegistry.REGISTRAR.block(id, properties -> new MachineBlock(properties, machine::type, blockEntityFactory), BlockBehaviour.Properties.of()
 			.strength(strength)
 			.requiresCorrectToolForDrops()
 			.sound(BlockSoundSets.METAL));
@@ -442,7 +442,7 @@ public final class MachineRegistry {
 
 	private <E extends ConduitBlockEntity> Conduit<E> conduit(String id, String displayName, BlockEntityType.BlockEntitySupplier<E> factory) {
 		Conduit<E> conduit = new Conduit<>(id, displayName);
-		Block block = Registrar.block(id, properties -> new ConduitBlock(properties, conduit::type, factory), BlockBehaviour.Properties.of()
+		Block block = IsotopiaRegistry.REGISTRAR.block(id, properties -> new ConduitBlock(properties, conduit::type, factory), BlockBehaviour.Properties.of()
 			.strength(2.0F)
 			.requiresCorrectToolForDrops()
 			.sound(BlockSoundSets.METAL)
@@ -454,7 +454,7 @@ public final class MachineRegistry {
 	}
 
 	private Block metalBlock(String id, Function<BlockBehaviour.Properties, Block> factory) {
-		Block block = Registrar.block(id, factory, BlockBehaviour.Properties.of()
+		Block block = IsotopiaRegistry.REGISTRAR.block(id, factory, BlockBehaviour.Properties.of()
 			.strength(2.5F)
 			.requiresCorrectToolForDrops()
 			.sound(BlockSoundSets.METAL));

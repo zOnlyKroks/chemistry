@@ -2,7 +2,7 @@ package de.zonlykroks.isotopia.block.conduit;
 
 import de.zonlykroks.isotopia.block.thermal.ThermalStorage;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -23,7 +23,7 @@ public class HeatPipeBlockEntity extends ConduitBlockEntity {
 	}
 
 	private ThermalStorage bodyAt(Direction direction) {
-		return BlockLookup.THERMAL.find(level, worldPosition.relative(direction), direction.getOpposite());
+		return ThermalStorage.LOOKUP.find(level, worldPosition.relative(direction), direction.getOpposite());
 	}
 
 	@Override

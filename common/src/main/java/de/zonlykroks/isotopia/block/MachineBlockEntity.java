@@ -1,8 +1,9 @@
 package de.zonlykroks.isotopia.block;
 
-import de.zonlykroks.isotopia.menu.ReadOnlyData;
-import de.zonlykroks.isotopia.transfer.EnergyStorage;
-import de.zonlykroks.isotopia.transfer.SimpleEnergyStorage;
+import de.zonlykroks.kroklib.block.ServerTicking;
+import de.zonlykroks.kroklib.menu.ReadOnlyData;
+import de.zonlykroks.kroklib.transfer.EnergyStorage;
+import de.zonlykroks.kroklib.transfer.SimpleEnergyStorage;
 
 import java.util.ArrayList;
 import java.util.List;

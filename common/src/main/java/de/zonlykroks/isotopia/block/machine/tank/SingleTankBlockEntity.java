@@ -1,12 +1,12 @@
 package de.zonlykroks.isotopia.block.machine.tank;
 
 import de.zonlykroks.isotopia.block.MachineBlockEntity;
-import de.zonlykroks.isotopia.fluid.Tanks;
-import de.zonlykroks.isotopia.platform.Platform;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.Tanks;
+import de.zonlykroks.kroklib.transfer.TransferPlatform;
 
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
@@ -54,7 +54,7 @@ public abstract class SingleTankBlockEntity extends MachineBlockEntity implement
 
 	@Override
 	public boolean interact(ItemStack stack, Player player, InteractionHand hand) {
-		return Platform.get().interactWithFluidStorage(tank(), player, hand);
+		return TransferPlatform.get().interactWithFluidStorage(tank(), player, hand);
 	}
 
 	@Override

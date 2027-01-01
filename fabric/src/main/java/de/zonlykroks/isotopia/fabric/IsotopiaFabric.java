@@ -36,7 +36,6 @@ public class IsotopiaFabric implements ModInitializer {
 	public void onInitialize() {
 		Isotopia.loadData();
 		IsotopiaRegistry.get().registerAll();
-		FabricTransfer.exposeStorages();
 		IsotopiaWorldgen.enabledOres().forEach(ore -> BiomeModifications.addFeature(
 			BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, ore));
 		ServerTickEvents.END_SERVER_TICK.register(RadiationEffects::tick);

@@ -1,5 +1,8 @@
 package de.zonlykroks.isotopia.registry;
 
+import de.zonlykroks.isotopia.Isotopia;
+import de.zonlykroks.kroklib.registry.Registrar;
+
 import java.util.List;
 import java.util.stream.Stream;
 
@@ -12,6 +15,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 
 public final class IsotopiaRegistry {
+	static final Registrar REGISTRAR = new Registrar(Isotopia.MOD_ID);
+
 	private static final IsotopiaRegistry INSTANCE = new IsotopiaRegistry();
 
 	private final MaterialRegistry materials = new MaterialRegistry();
@@ -76,6 +81,6 @@ public final class IsotopiaRegistry {
 				output.accept(machines.creativeBattery());
 			})
 			.build();
-		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, Registrar.key(Registries.CREATIVE_MODE_TAB, "main"), tab);
+		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, REGISTRAR.key(Registries.CREATIVE_MODE_TAB, "main"), tab);
 	}
 }

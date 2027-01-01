@@ -1,7 +1,7 @@
 package de.zonlykroks.isotopia.chem;
 
 import de.zonlykroks.isotopia.Isotopia;
-import de.zonlykroks.isotopia.config.ConfigFile;
+import de.zonlykroks.isotopia.config.IsotopiaConfig;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
@@ -79,7 +79,7 @@ public final class CompositionLoader extends SimplePreparableReloadListener<List
 	}
 
 	private static List<Source> readConfigFolder() {
-		Path folder = ConfigFile.directory().resolve("compositions");
+		Path folder = IsotopiaConfig.directory().resolve("compositions");
 		try {
 			Files.createDirectories(folder);
 		} catch (IOException e) {

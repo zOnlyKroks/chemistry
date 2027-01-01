@@ -2,6 +2,7 @@ package de.zonlykroks.isotopia.client.screen;
 
 import de.zonlykroks.isotopia.menu.MachineMenu;
 import de.zonlykroks.isotopia.menu.TankSource;
+import de.zonlykroks.kroklib.client.ContainerPainter;
 
 import org.jspecify.annotations.NonNull;
 
@@ -47,7 +48,7 @@ public abstract class TankMachineScreen<M extends MachineMenu & TankSource> exte
 	}
 
 	protected int tankFrameColor(int tank) {
-		return ScreenPainter.SLOT_DARK_FRAME;
+		return ContainerPainter.SLOT_DARK;
 	}
 
 	protected abstract void extractPanelBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY);

@@ -1,5 +1,7 @@
 package de.zonlykroks.isotopia.api.event;
 
+import de.zonlykroks.kroklib.event.Event;
+
 import org.jspecify.annotations.Nullable;
 
 public final class FuelEvents {

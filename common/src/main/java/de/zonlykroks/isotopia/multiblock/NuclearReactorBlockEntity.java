@@ -1,17 +1,17 @@
 package de.zonlykroks.isotopia.multiblock;
 
 import de.zonlykroks.isotopia.api.event.NuclearReactorEvents;
-import de.zonlykroks.isotopia.block.power.EnergyPush;
 import de.zonlykroks.isotopia.block.power.Fuels;
 import de.zonlykroks.isotopia.block.thermal.HeatSource;
 import de.zonlykroks.isotopia.chem.reaction.Reaction;
 import de.zonlykroks.isotopia.chem.reaction.ReactionType;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
-import de.zonlykroks.isotopia.fluid.Tanks;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
 import de.zonlykroks.isotopia.registry.MaterialRegistry;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.EnergyPush;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.Tanks;
 
 import java.util.Optional;
 

@@ -1,10 +1,18 @@
 package de.zonlykroks.isotopia.config;
 
+import de.zonlykroks.isotopia.Isotopia;
+import de.zonlykroks.kroklib.config.ConfigEntry;
+import de.zonlykroks.kroklib.config.ConfigFile;
+import de.zonlykroks.kroklib.platform.Loader;
+
+import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
 // Server values win while connected, see IsotopiaSync
 public final class IsotopiaConfig {
+	private static final ConfigFile<IsotopiaConfig> FILE = new ConfigFile<>(IsotopiaConfig.class, IsotopiaConfig::new, Isotopia.MOD_ID + "/config.json");
+
 	private static IsotopiaConfig local = new IsotopiaConfig();
 	private static IsotopiaConfig fromServer;
 
@@ -38,7 +46,28 @@ public final class IsotopiaConfig {
 	}
 
 	public static void loadLocal() {
-		local = ConfigFile.load();
+		local = FILE.load();
+	}
+
+	public static void saveLocal(IsotopiaConfig config) {
+		FILE.save(config);
+		local = config;
+	}
+
+	public static ConfigFile<IsotopiaConfig> file() {
+		return FILE;
+	}
+
+	public static Path directory() {
+		return Loader.get().configDirectory().resolve(Isotopia.MOD_ID);
+	}
+
+	public static IsotopiaConfig fromJson(String json) {
+		return FILE.fromJson(json);
+	}
+
+	public String toJson() {
+		return FILE.toJson(this);
 	}
 
 	public static void setFromServer(IsotopiaConfig config) {

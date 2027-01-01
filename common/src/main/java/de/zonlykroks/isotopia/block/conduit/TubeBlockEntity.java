@@ -1,13 +1,13 @@
 package de.zonlykroks.isotopia.block.conduit;
 
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.BlockLookup;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
-import de.zonlykroks.isotopia.transfer.StorageUtil;
-import de.zonlykroks.isotopia.transfer.Transaction;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.StorageUtil;
+import de.zonlykroks.kroklib.transfer.Transaction;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;

@@ -20,6 +20,8 @@ import net.minecraft.client.core.registries.BuiltInClientRegistries;
 @Mod(value = Isotopia.MOD_ID, dist = Dist.CLIENT)
 public class IsotopiaNeoForgeClient {
 	public IsotopiaNeoForgeClient(IEventBus modBus) {
+		IsotopiaClient.registerConfigScreen();
+
 		modBus.addListener(IsotopiaNeoForgeClient::registerScreens);
 		modBus.addListener((RegisterFluidModelsEvent event) -> IsotopiaClient.registerFluidModels(event::register));
 		modBus.addListener((RegisterClientPayloadHandlersEvent event) ->

@@ -61,6 +61,9 @@ neoForge {
 dependencies {
 	compileOnly(project(":common", "commonClientClasses"))
 
+	implementation("de.zonlykroks.kroklib:kroklib-neoforge:${providers.gradleProperty("kroklib_version").get()}")
+	jarJar("de.zonlykroks.kroklib:kroklib-neoforge:[${providers.gradleProperty("kroklib_version").get()},2.0)")
+
 	implementation("maven.modrinth:modonomicon:${providers.gradleProperty("modonomicon_neoforge").get()}")
 
 	// optional at runtime
@@ -77,6 +80,7 @@ tasks.processResources {
 		"version" to version,
 		"neoforge_version" to providers.gradleProperty("neoforge_version").get(),
 		"modonomicon_version" to providers.gradleProperty("modonomicon_version").get(),
+		"kroklib_version" to providers.gradleProperty("kroklib_version").get(),
 	)
 	inputs.properties(properties)
 

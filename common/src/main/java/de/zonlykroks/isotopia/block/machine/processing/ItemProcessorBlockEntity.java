@@ -2,12 +2,12 @@ package de.zonlykroks.isotopia.block.machine.processing;
 
 import de.zonlykroks.isotopia.block.MachineBlockEntity;
 import de.zonlykroks.isotopia.recipe.ProcessingRecipe;
-import de.zonlykroks.isotopia.transfer.CombinedStorage;
-import de.zonlykroks.isotopia.transfer.ContainerStorage;
-import de.zonlykroks.isotopia.transfer.ItemVariant;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
-import de.zonlykroks.isotopia.transfer.SingleSlotStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.CombinedStorage;
+import de.zonlykroks.kroklib.transfer.ContainerStorage;
+import de.zonlykroks.kroklib.transfer.ItemVariant;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.transfer.SingleSlotStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
 
 import java.util.List;
 import java.util.Optional;

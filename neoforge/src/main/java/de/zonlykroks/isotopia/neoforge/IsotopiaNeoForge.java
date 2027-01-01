@@ -39,7 +39,6 @@ public class IsotopiaNeoForge {
 		Isotopia.loadData();
 
 		modBus.addListener(IsotopiaNeoForge::register);
-		modBus.addListener(NeoForgeTransfer::exposeStorages);
 		modBus.addListener(IsotopiaNeoForge::registerPayloads);
 		modBus.addListener(IsotopiaNeoForge::registerConfigurationTasks);
 		modBus.addListener((FMLCommonSetupEvent event) -> event.enqueueWork(Isotopia::warnAboutMissingFormulas));

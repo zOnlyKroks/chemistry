@@ -4,8 +4,8 @@ import de.zonlykroks.isotopia.block.machine.processing.ItemProcessorBlockEntity;
 import de.zonlykroks.isotopia.block.machine.reactor.ReactorBlockEntity;
 import de.zonlykroks.isotopia.block.power.Fuels;
 import de.zonlykroks.isotopia.block.thermal.CryocoolerBlockEntity;
-import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.chem.Compositions;
+import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.chem.reaction.Reaction;
 import de.zonlykroks.isotopia.chem.reaction.ReactionEngine;
 import de.zonlykroks.isotopia.chem.reaction.Reactions;
@@ -13,18 +13,18 @@ import de.zonlykroks.isotopia.client.screen.BatteryScreen;
 import de.zonlykroks.isotopia.client.screen.ItemProcessorScreen;
 import de.zonlykroks.isotopia.client.screen.ReactorScreen;
 import de.zonlykroks.isotopia.client.screen.SetpointScreen;
-import de.zonlykroks.isotopia.config.ConfigFile;
+import de.zonlykroks.isotopia.config.IsotopiaConfig;
 import de.zonlykroks.isotopia.recipe.CrushingRecipes;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.CombinedStorage;
-import de.zonlykroks.isotopia.transfer.ContainerStorage;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.ItemVariant;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
-import de.zonlykroks.isotopia.transfer.StorageUtil;
-import de.zonlykroks.isotopia.transfer.Transaction;
+import de.zonlykroks.kroklib.transfer.CombinedStorage;
+import de.zonlykroks.kroklib.transfer.ContainerStorage;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.ItemVariant;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.StorageUtil;
+import de.zonlykroks.kroklib.transfer.Transaction;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -122,7 +122,7 @@ public class IsotopiaClientGameTest implements FabricClientGameTest {
 	}
 
 	private static void writeCustomReactions() {
-		Path folder = ConfigFile.directory().resolve("reactions");
+		Path folder = IsotopiaConfig.directory().resolve("reactions");
 		try {
 			Files.createDirectories(folder);
 			Files.writeString(folder.resolve("gametest.json"), CUSTOM_REACTIONS, StandardCharsets.UTF_8);

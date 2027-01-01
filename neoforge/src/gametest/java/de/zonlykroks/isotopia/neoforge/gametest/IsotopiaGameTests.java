@@ -5,9 +5,9 @@ import de.zonlykroks.isotopia.block.machine.reactor.ReactorBlockEntity;
 import de.zonlykroks.isotopia.chem.reaction.Reactions;
 import de.zonlykroks.isotopia.recipe.CrushingRecipes;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.SingleSlotStorage;
 import de.zonlykroks.isotopia.world.IsotopiaWorldgen;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.SingleSlotStorage;
 
 import java.util.function.Consumer;
 

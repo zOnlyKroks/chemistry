@@ -45,9 +45,9 @@ public final class ToolRegistry {
 	}
 
 	void register() {
-		mortar = Registrar.item("mortar", MortarItem::new, new Item.Properties().durability(64));
-		wrench = Registrar.item("wrench", WrenchItem::new, new Item.Properties().stacksTo(1));
-		geiger = Registrar.item("geiger_counter", Item::new, new Item.Properties().stacksTo(1));
+		mortar = IsotopiaRegistry.REGISTRAR.item("mortar", MortarItem::new, new Item.Properties().durability(64));
+		wrench = IsotopiaRegistry.REGISTRAR.item("wrench", WrenchItem::new, new Item.Properties().stacksTo(1));
+		geiger = IsotopiaRegistry.REGISTRAR.item("geiger_counter", Item::new, new Item.Properties().stacksTo(1));
 
 		Map<String, ToolMaterial> materials = new LinkedHashMap<>();
 		materials.put("bronze", material("bronze", 320, 6.5F, 2.0F, 12));
@@ -56,7 +56,7 @@ public final class ToolRegistry {
 		materials.forEach((alloy, material) -> {
 			Map<ToolKind, Item> kinds = new EnumMap<>(ToolKind.class);
 			for (ToolKind kind : ToolKind.values()) {
-				kinds.put(kind, Registrar.item(alloy + "_" + kind.path(), Item::new, kind.apply(new Item.Properties(), material)));
+				kinds.put(kind, IsotopiaRegistry.REGISTRAR.item(alloy + "_" + kind.path(), Item::new, kind.apply(new Item.Properties(), material)));
 			}
 			tools.put(alloy, kinds);
 		});

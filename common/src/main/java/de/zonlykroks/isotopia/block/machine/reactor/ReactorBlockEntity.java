@@ -11,18 +11,18 @@ import de.zonlykroks.isotopia.chem.reaction.ReactionType;
 import de.zonlykroks.isotopia.chem.reaction.Reactions;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
 import de.zonlykroks.isotopia.menu.machine.ReactorMenu;
-import de.zonlykroks.isotopia.platform.Platform;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.CombinedStorage;
-import de.zonlykroks.isotopia.transfer.ContainerStorage;
-import de.zonlykroks.isotopia.transfer.FilteringStorage;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.ItemVariant;
-import de.zonlykroks.isotopia.transfer.SidedStorageBlockEntity;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
-import de.zonlykroks.isotopia.transfer.SingleSlotStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.CombinedStorage;
+import de.zonlykroks.kroklib.transfer.ContainerStorage;
+import de.zonlykroks.kroklib.transfer.FilteringStorage;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.ItemVariant;
+import de.zonlykroks.kroklib.transfer.SidedStorageBlockEntity;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.SingleSlotStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.TransferPlatform;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -137,7 +137,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 		if (index >= 0 && index < ROLE_COUNT) {
 			outputRoles ^= 1 << index;
 			setChanged();
-			Platform.get().storagesChanged(level, worldPosition);
+			TransferPlatform.get().storagesChanged(level, worldPosition);
 		}
 	}
 
@@ -184,7 +184,7 @@ public class ReactorBlockEntity extends MachineBlockEntity implements SidedStora
 
 	@Override
 	public boolean interact(ItemStack stack, Player player, InteractionHand hand) {
-		return Platform.get().interactWithFluidStorage(getFluidStorage(null), player, hand);
+		return TransferPlatform.get().interactWithFluidStorage(getFluidStorage(null), player, hand);
 	}
 
 	protected ReactionType reactionType() {

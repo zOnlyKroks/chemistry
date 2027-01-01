@@ -2,6 +2,7 @@ package de.zonlykroks.isotopia.multiblock;
 
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
 import de.zonlykroks.isotopia.registry.MachineRegistry;
+import de.zonlykroks.kroklib.world.StructureScan;
 
 import java.util.HashSet;
 import java.util.Optional;

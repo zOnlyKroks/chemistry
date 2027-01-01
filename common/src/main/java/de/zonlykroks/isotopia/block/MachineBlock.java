@@ -1,5 +1,7 @@
 package de.zonlykroks.isotopia.block;
 
+import de.zonlykroks.kroklib.block.TickingEntityBlock;
+
 import java.util.function.Supplier;
 
 import org.jspecify.annotations.NonNull;

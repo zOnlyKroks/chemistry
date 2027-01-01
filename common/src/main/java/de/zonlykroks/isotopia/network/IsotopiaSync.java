@@ -5,7 +5,6 @@ import de.zonlykroks.isotopia.chem.reaction.Reaction;
 import de.zonlykroks.isotopia.chem.reaction.ReactionType;
 import de.zonlykroks.isotopia.chem.reaction.Reactions;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
-import de.zonlykroks.isotopia.config.ConfigFile;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -29,7 +28,7 @@ public final class IsotopiaSync {
 		public static final StreamCodec<FriendlyByteBuf, Payload> CODEC = StreamCodec.of(Payload::write, Payload::read);
 
 		public static Payload current() {
-			return new Payload(List.copyOf(Reactions.all()), ConfigFile.toJson(IsotopiaConfig.local()));
+			return new Payload(List.copyOf(Reactions.all()), IsotopiaConfig.local().toJson());
 		}
 
 		@Override

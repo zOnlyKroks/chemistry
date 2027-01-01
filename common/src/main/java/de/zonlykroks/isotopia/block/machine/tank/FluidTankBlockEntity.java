@@ -2,8 +2,8 @@ package de.zonlykroks.isotopia.block.machine.tank;
 
 import de.zonlykroks.isotopia.menu.machine.SingleTankMenu;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
 
 import java.util.List;
 

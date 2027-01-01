@@ -4,6 +4,7 @@ import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.chem.Substance;
 import de.zonlykroks.isotopia.menu.TankSource;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
+import de.zonlykroks.kroklib.client.ContainerPainter;
 
 import java.util.Optional;
 import java.util.function.IntUnaryOperator;
@@ -36,7 +37,7 @@ final class TankPanel {
 			int milliBuckets = source.tankMilliBuckets(tank);
 			int filled = milliBuckets > 0 ? Math.max(1, milliBuckets * height / CAPACITY_MB) : 0;
 			int color = substance(source, tank).map(Substance::argb).orElse(0xFF888888);
-			ScreenPainter.tank(graphics, left + x + tank * stride, top + y, width, height, filled, color, frameColor.applyAsInt(tank));
+			ContainerPainter.tank(graphics, left + x + tank * stride, top + y, width, height, filled, color, frameColor.applyAsInt(tank));
 		}
 	}
 

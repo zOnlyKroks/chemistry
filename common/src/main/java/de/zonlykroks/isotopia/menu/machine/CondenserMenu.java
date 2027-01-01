@@ -2,8 +2,8 @@ package de.zonlykroks.isotopia.menu.machine;
 
 import de.zonlykroks.isotopia.block.machine.tank.CondenserBlockEntity;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.Storage;
 
 import java.util.List;
 

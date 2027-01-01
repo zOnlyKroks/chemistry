@@ -2,12 +2,12 @@ package de.zonlykroks.isotopia.chem.reaction;
 
 import de.zonlykroks.isotopia.fluid.FluidSet;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.ItemVariant;
-import de.zonlykroks.isotopia.transfer.Storage;
-import de.zonlykroks.isotopia.transfer.Transaction;
-import de.zonlykroks.isotopia.transfer.TransactionContext;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.ItemVariant;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.Transaction;
+import de.zonlykroks.kroklib.transfer.TransactionContext;
 
 public final class ReactionEngine {
 	public record Ports(Storage<ItemVariant> items, Storage<FluidVariant> fluids) {

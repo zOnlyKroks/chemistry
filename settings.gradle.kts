@@ -17,6 +17,8 @@ pluginManagement {
 rootProject.name = "isotopia"
 
 includeBuild("build-logic")
+// expects a kroklib checkout next to this one
+includeBuild("../kroklib")
 include("common")
 include("fabric")
 include("neoforge")

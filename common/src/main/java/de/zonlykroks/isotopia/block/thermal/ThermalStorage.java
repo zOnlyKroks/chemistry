@@ -1,9 +1,13 @@
 package de.zonlykroks.isotopia.block.thermal;
 
+import de.zonlykroks.kroklib.transfer.BlockLookup;
+
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 
 public final class ThermalStorage {
+	public static final BlockLookup<ThermalStorage> LOOKUP = new BlockLookup<>();
+
 	public static final double AMBIENT_KELVIN = 298.0;
 
 	private double capacityKilojoulesPerKelvin;

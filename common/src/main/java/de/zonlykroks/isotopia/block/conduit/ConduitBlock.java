@@ -1,6 +1,6 @@
 package de.zonlykroks.isotopia.block.conduit;
 
-import de.zonlykroks.isotopia.block.TickingEntityBlock;
+import de.zonlykroks.kroklib.block.TickingEntityBlock;
 
 import java.util.EnumMap;
 import java.util.Map;

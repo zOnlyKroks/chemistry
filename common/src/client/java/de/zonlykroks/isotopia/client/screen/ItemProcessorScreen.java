@@ -1,6 +1,7 @@
 package de.zonlykroks.isotopia.client.screen;
 
 import de.zonlykroks.isotopia.menu.ItemProcessorMenu;
+import de.zonlykroks.kroklib.client.ContainerPainter;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
@@ -25,7 +26,7 @@ public class ItemProcessorScreen<M extends ItemProcessorMenu> extends MachineScr
 	@Override
 	protected void extractMachineBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		int progressFill = menu.progress() * (BAR_WIDTH - 2) / processTicks;
-		ScreenPainter.bar(graphics, leftPos + 62, topPos + 44, BAR_WIDTH, 8, progressFill, barColor);
+		ContainerPainter.bar(graphics, leftPos + 62, topPos + 44, BAR_WIDTH, 8, progressFill, barColor);
 	}
 
 	@Override

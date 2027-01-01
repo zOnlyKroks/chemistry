@@ -52,6 +52,9 @@ dependencies {
 	implementation("net.fabricmc:fabric-loader:${providers.gradleProperty("loader_version").get()}")
 	implementation("net.fabricmc.fabric-api:fabric-api:${providers.gradleProperty("fabric_api_version").get()}")
 
+	implementation("de.zonlykroks.kroklib:kroklib-fabric:${providers.gradleProperty("kroklib_version").get()}")
+	include("de.zonlykroks.kroklib:kroklib-fabric:${providers.gradleProperty("kroklib_version").get()}")
+
 	implementation("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 	include("teamreborn:energy:${providers.gradleProperty("energy_version").get()}")
 

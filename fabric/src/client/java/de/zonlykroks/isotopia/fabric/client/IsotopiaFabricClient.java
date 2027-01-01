@@ -19,6 +19,7 @@ public class IsotopiaFabricClient implements ClientModInitializer {
 		ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> ClientSync.reset());
 		ItemTooltipCallback.EVENT.register((stack, context, flag, lines) -> IsotopiaClient.appendComposition(stack, flag, lines));
 		IsotopiaClient.registerScreens();
+		IsotopiaClient.registerConfigScreen();
 		IsotopiaClient.registerFluidModels(FluidRenderingRegistry::register);
 	}
 }

@@ -1,6 +1,7 @@
 package de.zonlykroks.isotopia.client.screen;
 
 import de.zonlykroks.isotopia.menu.MachineMenu;
+import de.zonlykroks.kroklib.client.ContainerPainter;
 
 import org.jspecify.annotations.NonNull;
 
@@ -22,12 +23,12 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 	@Override
 	public void extractBackground(@NonNull GuiGraphicsExtractor graphics) {
 		super.extractBackground(graphics);
-		ScreenPainter.panel(graphics, leftPos, topPos, imageWidth, imageHeight);
+		ContainerPainter.panel(graphics, leftPos, topPos, imageWidth, imageHeight);
 		for (Slot slot : menu.slots) {
-			ScreenPainter.slot(graphics, leftPos + slot.x, topPos + slot.y, slotColor(slot));
+			ContainerPainter.slot(graphics, leftPos + slot.x, topPos + slot.y, slotColor(slot));
 		}
 		if (menu.hasEnergy()) {
-			ScreenPainter.bar(graphics, leftPos + ENERGY_X, topPos + energyY(), ENERGY_WIDTH, 4, menu.energyPermille() * (ENERGY_WIDTH - 2) / 1000, 0xFF3BD16F);
+			ContainerPainter.bar(graphics, leftPos + ENERGY_X, topPos + energyY(), ENERGY_WIDTH, 4, menu.energyPermille() * (ENERGY_WIDTH - 2) / 1000, 0xFF3BD16F);
 		}
 		extractMachineBackground(graphics, graphics.mouseX(), graphics.mouseY());
 	}
@@ -59,7 +60,7 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 	}
 
 	protected int slotColor(Slot slot) {
-		return ScreenPainter.SLOT_FILL;
+		return ContainerPainter.SLOT_FILL;
 	}
 
 	protected abstract void extractMachineBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY);
@@ -67,6 +68,6 @@ public abstract class MachineScreen<M extends MachineMenu> extends AbstractConta
 	protected abstract void extractMachineLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY);
 
 	protected void label(GuiGraphicsExtractor graphics, String text, int x, int y) {
-		graphics.text(font, text, x, y, ScreenPainter.TEXT, false);
+		graphics.text(font, text, x, y, ContainerPainter.TEXT, false);
 	}
 }

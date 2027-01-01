@@ -1,6 +1,7 @@
 package de.zonlykroks.isotopia.api.event;
 
 import de.zonlykroks.isotopia.Isotopia;
+import de.zonlykroks.kroklib.event.Event;
 
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Player;

@@ -1,9 +1,10 @@
 package de.zonlykroks.isotopia.block.power;
 
-import de.zonlykroks.isotopia.block.ServerTicking;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
-import de.zonlykroks.isotopia.transfer.EnergyStorage;
-import de.zonlykroks.isotopia.transfer.TransactionContext;
+import de.zonlykroks.kroklib.block.ServerTicking;
+import de.zonlykroks.kroklib.transfer.EnergyPush;
+import de.zonlykroks.kroklib.transfer.EnergyStorage;
+import de.zonlykroks.kroklib.transfer.TransactionContext;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;

@@ -3,8 +3,8 @@ package de.zonlykroks.isotopia.menu.machine;
 import de.zonlykroks.isotopia.block.machine.tank.SingleTankBlockEntity;
 import de.zonlykroks.isotopia.menu.MachineMenu;
 import de.zonlykroks.isotopia.menu.TankSource;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.Storage;
 
 import java.util.List;
 

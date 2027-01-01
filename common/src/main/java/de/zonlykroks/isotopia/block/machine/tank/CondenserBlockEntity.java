@@ -1,21 +1,21 @@
 package de.zonlykroks.isotopia.block.machine.tank;
 
-import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.chem.Element;
 import de.zonlykroks.isotopia.chem.Isotope;
+import de.zonlykroks.isotopia.chem.IsotopiaData;
 import de.zonlykroks.isotopia.chem.MatterState;
 import de.zonlykroks.isotopia.config.IsotopiaConfig;
-import de.zonlykroks.isotopia.fluid.Tanks;
 import de.zonlykroks.isotopia.menu.machine.CondenserMenu;
 import de.zonlykroks.isotopia.registry.IsotopiaRegistry;
 import de.zonlykroks.isotopia.registry.MaterialForm;
 import de.zonlykroks.isotopia.registry.MaterialRegistry;
-import de.zonlykroks.isotopia.transfer.ContainerStorage;
-import de.zonlykroks.isotopia.transfer.FluidConstants;
-import de.zonlykroks.isotopia.transfer.FluidVariant;
-import de.zonlykroks.isotopia.transfer.ItemVariant;
-import de.zonlykroks.isotopia.transfer.SingleFluidStorage;
-import de.zonlykroks.isotopia.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.ContainerStorage;
+import de.zonlykroks.kroklib.transfer.FluidConstants;
+import de.zonlykroks.kroklib.transfer.FluidVariant;
+import de.zonlykroks.kroklib.transfer.ItemVariant;
+import de.zonlykroks.kroklib.transfer.SingleFluidStorage;
+import de.zonlykroks.kroklib.transfer.Storage;
+import de.zonlykroks.kroklib.transfer.Tanks;
 
 import java.util.HashMap;
 import java.util.List;

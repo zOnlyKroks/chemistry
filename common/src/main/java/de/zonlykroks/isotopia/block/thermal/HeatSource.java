@@ -1,6 +1,6 @@
 package de.zonlykroks.isotopia.block.thermal;
 
-import de.zonlykroks.isotopia.transfer.BlockLookup;
+import de.zonlykroks.kroklib.transfer.BlockLookup;
 
 import java.util.OptionalInt;
 
@@ -24,7 +24,7 @@ public final class HeatSource {
 
 	public static void exchange(Level level, BlockPos pos, ThermalStorage body) {
 		for (Direction direction : Direction.values()) {
-			ThermalStorage neighbour = BlockLookup.THERMAL.find(level, pos.relative(direction), direction.getOpposite());
+			ThermalStorage neighbour = ThermalStorage.LOOKUP.find(level, pos.relative(direction), direction.getOpposite());
 			if (neighbour != null) {
 				body.conductTo(neighbour, CONTACT_CONDUCTANCE, true, true);
 			}

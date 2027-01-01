@@ -1,6 +1,7 @@
 package de.zonlykroks.isotopia.client.screen;
 
 import de.zonlykroks.isotopia.menu.SetpointMenu;
+import de.zonlykroks.kroklib.client.ContainerPainter;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
@@ -42,7 +43,7 @@ public class SetpointScreen<M extends SetpointMenu> extends MachineScreen<M> {
 
 	@Override
 	protected void extractMachineBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		ScreenPainter.bar(graphics, leftPos + CONTROLS_X, topPos + 66, BAR_WIDTH, 6, barOffset(menu.current()), barColor);
+		ContainerPainter.bar(graphics, leftPos + CONTROLS_X, topPos + 66, BAR_WIDTH, 6, barOffset(menu.current()), barColor);
 		int marker = leftPos + CONTROLS_X + 1 + barOffset(menu.target());
 		graphics.fill(marker, topPos + 64, marker + 1, topPos + 74, 0xFFFFFFFF);
 	}
